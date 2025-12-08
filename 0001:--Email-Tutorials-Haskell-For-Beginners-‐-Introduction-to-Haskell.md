@@ -1,5 +1,3 @@
-# **📘 Introduction to Haskell — A Reader-Friendly Tutorial for Email Subscribers**
-
 [LigerLearn Video 1](https://youtu.be/Cys_I7TC8Jw?si=U3EMTvtGzJDVYPr4)
 
 ---
