@@ -238,4 +238,4 @@ You don’t need to use literate Haskell as a beginner, but it’s useful to **r
   A variant of Haskell source where the file is primarily documentation, and code is explicitly marked (often with `>` at the start of a line).
 
 
-[Quizz & Progress Badge NFT](https://coxygen.co/universities/quiz/start-quiz.php?id=80)
+[Quizz & Progress Badge NFT](https://coxygen.co/universities/quiz/start-quiz.php?id=79)
