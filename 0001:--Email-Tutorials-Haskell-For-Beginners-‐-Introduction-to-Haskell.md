@@ -66,10 +66,4 @@ The **Glasgow Haskell Compiler (GHC)** is the dominant and most widely used comp
 
 ---
 
-# **9. Where to Learn More**
-
-The video excerpt you provided comes from a longer beginner-friendly introduction to Haskell. For those who want to explore beyond this summary, the original material recommends watching the full clip and exploring the **Introduction to Functional Programming with Haskell** course available on the Liyar Learn channel. Additionally, the creators mention a detailed paper documenting the history of Haskell for readers interested in the deeper academic background behind the language.
-
----
-
 [Quizz & Progress Badge NFT](https://coxygen.co/universities/quiz/start-quiz.php?id=61)
