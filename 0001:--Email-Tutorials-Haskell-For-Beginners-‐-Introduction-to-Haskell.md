@@ -1,6 +1,6 @@
 # **📘 Introduction to Haskell — A Reader-Friendly Tutorial for Email Subscribers**
 
-[LigerLearn Video 2](https://youtu.be/7tu20mXh9kI?si=G-VUIWMBpDSJtHbJ)
+[LigerLearn Video 1](https://youtu.be/Cys_I7TC8Jw?si=U3EMTvtGzJDVYPr4)
 
 ---
 
@@ -74,4 +74,4 @@ The video excerpt you provided comes from a longer beginner-friendly introductio
 
 ---
 
-[Quizz & Progress Badge NFT]()
+[Quizz & Progress Badge NFT](https://coxygen.co/universities/quiz/start-quiz.php?id=61)
