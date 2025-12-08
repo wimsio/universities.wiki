@@ -188,4 +188,4 @@ Apostrophe: `'`
 * **Operator**
   A symbolic function normally used infix, e.g. `(+)`, `(-)`, `(==)`.
 
-[Quizz & Progress Badge NFT](https://coxygen.co/universities/quiz/start-quiz.php?id=88)
+[Quizz & Progress Badge NFT](https://coxygen.co/universities/quiz/start-quiz.php?id=78)
