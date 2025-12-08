@@ -3,17 +3,17 @@
 
 ## 📑 Table of Contents
 
-20.1. What Are Type Synonyms?
-20.2. How `String` Is Defined in Haskell
-20.3. Using Type Synonyms in Type Signatures
-20.4. Making Dates More Readable with Type Synonyms
-20.5. Readability vs. Type Safety
-20.6. When to Prefer Custom Types Instead
-20.7. (Bonus) Literate Haskell and `.lhs` Files
-20.8. Glossary of Terms
+19.1. What Are Type Synonyms?
+19.2. How `String` Is Defined in Haskell
+19.3. Using Type Synonyms in Type Signatures
+19.4. Making Dates More Readable with Type Synonyms
+19.5. Readability vs. Type Safety
+19.6. When to Prefer Custom Types Instead
+19.7. (Bonus) Literate Haskell and `.lhs` Files
+19.8. Glossary of Terms
 
 
-## **20.1. What Are Type Synonyms?**
+## **19.1. What Are Type Synonyms?**
 
 In everyday language, a *synonym* is a different word with the same meaning.
 A **type synonym** in Haskell works exactly the same way: it is **another name for an existing type**.
@@ -27,7 +27,7 @@ Type synonyms are created with the `type` keyword. They:
 They are a **documentation and readability tool**, not a new data structure.
 
 
-## **20.2. How `String` Is Defined in Haskell**
+## **19.2. How `String` Is Defined in Haskell**
 
 You’ve already been using a very common type synonym: `String`.
 
@@ -48,7 +48,7 @@ So the declaration can be read in plain English as:
 > “We are creating a type synonym called `String`, which is another name for a list of `Char`.”
 
 
-## **20.3. Using Type Synonyms in Type Signatures**
+## **19.3. Using Type Synonyms in Type Signatures**
 
 Once a type synonym is defined, you can use:
 
@@ -70,7 +70,7 @@ greet :: String -> String
 Both functions will be implemented and called in the same way. The synonym only affects how **we humans read the code**, not how the compiler stores it.
 
 
-## **20.4. Making Dates More Readable with Type Synonyms**
+## **19.4. Making Dates More Readable with Type Synonyms**
 
 Suppose you represent a date as a triple of `Int`s:
 
@@ -109,7 +109,7 @@ is much clearer to someone reading your code. It tells you that:
 Type synonyms therefore act like **labels** that make your function interfaces easier to understand.
 
 
-## **20.5. Readability vs. Type Safety**
+## **19.5. Readability vs. Type Safety**
 
 Type synonyms **do not** change the underlying representation.
 
@@ -159,7 +159,7 @@ So:
 as long as they are all just `(Int, Int, Int)`.
 
 
-## **20.6. When to Prefer Custom Types Instead**
+## **19.6. When to Prefer Custom Types Instead**
 
 To avoid the problems described above, a better approach is often to create **custom types** (e.g. with `data` or `newtype`) that:
 
@@ -179,7 +179,7 @@ The key takeaway:
 > but rely on **custom types** when you need stronger guarantees about correctness.
 
 
-## **20.7. (Bonus) Literate Haskell and `.lhs` Files**
+## **19.7. (Bonus) Literate Haskell and `.lhs` Files**
 
 The transcript also briefly mentions **literate programming** and **literate Haskell**.
 
@@ -211,7 +211,7 @@ Literate Haskell isn’t commonly used in everyday codebases, but:
 You don’t need to use literate Haskell as a beginner, but it’s useful to **recognize it when you see it**.
 
 
-## **20.8. Glossary of Terms**
+## **19.8. Glossary of Terms**
 
 * **Type synonym**
   A new name for an existing type, created with the `type` keyword. It does **not** create a new type, only a new alias.
