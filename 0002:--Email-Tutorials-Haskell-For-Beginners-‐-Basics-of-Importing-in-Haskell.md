@@ -72,10 +72,4 @@ Another common mistake is attempting to use types or functions without importing
 
 ---
 
-# **2.7. Where to Learn More**
-
-This lesson is adapted from a short beginner-friendly video clip. The original material invites learners to explore the full video for a broader walkthrough and encourages viewers to continue with the *Introduction to Functional Programming with Haskell* course provided on the Liyar Learn channel. As you move forward, you’ll encounter more sophisticated import patterns and learn how modules are structured internally, giving you deeper control over how your Haskell programs are organized.
-
----
-
 [Quizz & Progress Badge NFT](https://coxygen.co/universities/quiz/start-quiz.php?id=62)
