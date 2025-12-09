@@ -2,16 +2,16 @@
 
 ## 📑 Table of Contents
 
-22.1. From Cartesian Products to Product Types
-22.2. Tuples as Product Types in Haskell
-22.3. Why a Date as `(Int, Int, Int)` Is a Bad Idea
-22.4. Type Synonyms for Readability
-22.5. Type Synonyms vs Type Safety
-22.6. Data Type Renamings with `newtype`
-22.7. Why `newtype` Is Safer Than Synonyms
-22.8. When to Use: Tuple vs Type Synonym vs `newtype`
-22.9. Glossary of Terms
-22.10. Multiple Choice Questions (with Answers)
+* 22.1. From Cartesian Products to Product Types
+* 22.2. Tuples as Product Types in Haskell
+* 22.3. Why a Date as `(Int, Int, Int)` Is a Bad Idea
+* 22.4. Type Synonyms for Readability
+* 22.5. Type Synonyms vs Type Safety
+* 22.6. Data Type Renamings with `newtype`
+* 22.7. Why `newtype` Is Safer Than Synonyms
+* 22.8. When to Use: Tuple vs Type Synonym vs `newtype`
+* 22.9. Glossary of Terms
+* 22.10. Multiple Choice Questions (with Answers)
 
 ## **22.1. From Cartesian Products to Product Types**
 
