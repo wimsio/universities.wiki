@@ -3,14 +3,14 @@
 
 ## 📑 Table of Contents
 
-18.1. Three Possible Positions for Function Names
-18.2. Prefix Functions – The Default in Haskell
-18.3. Infix Functions – Placing the Function Between Arguments
-18.4. Backticks: Turning Any Prefix Function into Infix
-18.5. When Backticks Make Code More Readable
-18.6. Backticks with Functions of More Than Two Arguments
-18.7. Common Beginner Mistakes
-18.8. Glossary of Terms
+* 18.1. Three Possible Positions for Function Names
+* 18.2. Prefix Functions – The Default in Haskell
+* 18.3. Infix Functions – Placing the Function Between Arguments
+* 18.4. Backticks: Turning Any Prefix Function into Infix
+* 18.5. When Backticks Make Code More Readable
+* 18.6. Backticks with Functions of More Than Two Arguments
+* 18.7. Common Beginner Mistakes
+* 18.8. Glossary of Terms
 
 
 ## **18.1. Three Possible Positions for Function Names**
