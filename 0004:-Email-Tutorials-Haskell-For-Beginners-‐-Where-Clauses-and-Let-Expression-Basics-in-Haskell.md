@@ -2,14 +2,14 @@
 
 ## 📑 Table of Contents
 
-4.1. Describing a List with a Function
-4.2. Using `length` and `show` to Build the Description
-4.3. Introducing `where` Clauses to Organize Logic
-4.4. Visibility and Privacy of `where` Bindings
-4.5. Indentation Rules and Whitespace for `where`
-4.6. Introducing `let` Expressions
-4.7. Structure, Scope, and Indentation in `let` Expressions
-4.8. Comparing `where` Clauses and `let` Expressions as a Beginner
+* 4.1. Describing a List with a Function
+* 4.2. Using `length` and `show` to Build the Description
+* 4.3. Introducing `where` Clauses to Organize Logic
+* 4.4. Visibility and Privacy of `where` Bindings
+* 4.5. Indentation Rules and Whitespace for `where`
+* 4.6. Introducing `let` Expressions
+* 4.7. Structure, Scope, and Indentation in `let` Expressions
+* 4.8. Comparing `where` Clauses and `let` Expressions as a Beginner
 
 ## 4.1. Describing a List with a Function
 
