@@ -165,4 +165,4 @@ For now, you do not need to use every style extensively. Knowing **what they are
   The program that translates your Haskell source code into an executable program. It ignores comments (except pragmas) and uses the rest to build your program.
 
 
-[Quizz & Progress Badge NFT](https://coxygen.co/universities/quiz/start-quiz.php?id=76)
+[Quizz & Progress Badge NFT](https://coxygen.co/universities/quiz/start-quiz.php?id=75)
