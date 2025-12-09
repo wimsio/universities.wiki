@@ -2,15 +2,15 @@
 
 ## 📑 Table of Contents
 
-5.1. What Is a Product Type in Haskell?
-5.2. Declaring a Custom Product Type with `data`
-5.3. Type Constructors vs Data (Value) Constructors
-5.4. Creating Values of a Custom Product Type
-5.5. Why These Are Called “Product” Types
-5.6. Naming Conventions and Shared Names
-5.7. Data Constructors as Functions in GHCi
-5.8. Type Safety, Readability, and Remaining Limitations
-5.9. Summary: The Pattern for Defining Product Types
+* 5.1. What Is a Product Type in Haskell?
+* 5.2. Declaring a Custom Product Type with `data`
+* 5.3. Type Constructors vs Data (Value) Constructors
+* 5.4. Creating Values of a Custom Product Type
+* 5.5. Why These Are Called “Product” Types
+* 5.6. Naming Conventions and Shared Names
+* 5.7. Data Constructors as Functions in GHCi
+* 5.8. Type Safety, Readability, and Remaining Limitations
+* 5.9. Summary: The Pattern for Defining Product Types
 
 ## 5.1. What Is a Product Type in Haskell?
 
