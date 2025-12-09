@@ -214,4 +214,4 @@ These evaluations show how combining AND, OR, and NOTâ€”with nested parenthesesâ
   Any expression whose final result is a `Bool`.
 
 
-[Quizz & Progress Badge NFT](https://coxygen.co/universities/quiz/start-quiz.php?id=71)
+[Quizz & Progress Badge NFT](https://coxygen.co/universities/quiz/start-quiz.php?id=70)
