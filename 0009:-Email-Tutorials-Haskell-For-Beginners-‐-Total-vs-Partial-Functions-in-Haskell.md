@@ -3,13 +3,13 @@
 
 ## 📑 Table of Contents
 
-9.1. Functions as Mappings Between Types
-9.2. What Makes a Function *Partial*?
-9.3. `head` and `last`: Classic Partial Functions
-9.4. Why Partial Functions Are Dangerous in Practice
-9.5. Total Functions: The Ideal You Should Aim For
-9.6. Designing Your Own Functions to Be Total
-9.7. Glossary of Terms for This Lesson
+* 9.1. Functions as Mappings Between Types
+* 9.2. What Makes a Function *Partial*?
+* 9.3. `head` and `last`: Classic Partial Functions
+* 9.4. Why Partial Functions Are Dangerous in Practice
+* 9.5. Total Functions: The Ideal You Should Aim For
+* 9.6. Designing Your Own Functions to Be Total
+* 9.7. Glossary of Terms for This Lesson
 
 
 ## 9.1. Functions as Mappings Between Types
