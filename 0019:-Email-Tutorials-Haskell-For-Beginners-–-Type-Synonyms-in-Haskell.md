@@ -3,14 +3,14 @@
 
 ## 📑 Table of Contents
 
-19.1. What Are Type Synonyms?
-19.2. How `String` Is Defined in Haskell
-19.3. Using Type Synonyms in Type Signatures
-19.4. Making Dates More Readable with Type Synonyms
-19.5. Readability vs. Type Safety
-19.6. When to Prefer Custom Types Instead
-19.7. (Bonus) Literate Haskell and `.lhs` Files
-19.8. Glossary of Terms
+* 19.1. What Are Type Synonyms?
+* 19.2. How `String` Is Defined in Haskell
+* 19.3. Using Type Synonyms in Type Signatures
+* 19.4. Making Dates More Readable with Type Synonyms
+* 19.5. Readability vs. Type Safety
+* 19.6. When to Prefer Custom Types Instead
+* 19.7. (Bonus) Literate Haskell and `.lhs` Files
+* 19.8. Glossary of Terms
 
 
 ## **19.1. What Are Type Synonyms?**
