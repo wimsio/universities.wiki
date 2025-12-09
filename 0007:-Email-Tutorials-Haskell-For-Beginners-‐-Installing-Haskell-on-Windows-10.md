@@ -2,15 +2,15 @@
 
 ## 📑 Table of Contents
 
-7.1. Goal: Setting Up Your Haskell Environment on Windows
-7.2. Installing Haskell and GHC Using GHCup
-7.3. Installing Optional Tools: HLS and Stack
-7.4. Verifying Your Installation from PowerShell
-7.5. Writing Your First Haskell Program (`hello.hs`)
-7.6. Compiling and Running with `ghc`
-7.7. Running Code Interactively with `ghci`
-7.8. When to Prefer `ghci` over Compiling
-7.9. Glossary of Terms for This Lesson
+* 7.1. Goal: Setting Up Your Haskell Environment on Windows
+* 7.2. Installing Haskell and GHC Using GHCup
+* 7.3. Installing Optional Tools: HLS and Stack
+* 7.4. Verifying Your Installation from PowerShell
+* 7.5. Writing Your First Haskell Program (`hello.hs`)
+* 7.6. Compiling and Running with `ghc`
+* 7.7. Running Code Interactively with `ghci`
+* 7.8. When to Prefer `ghci` over Compiling
+* 7.9. Glossary of Terms for This Lesson
 
 ## 7.1. Goal: Setting Up Your Haskell Environment on Windows
 
