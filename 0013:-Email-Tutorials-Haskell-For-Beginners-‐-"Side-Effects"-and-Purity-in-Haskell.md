@@ -2,13 +2,13 @@
 
 ## 📑 Table of Contents
 
-13.1. What Do “Purity” and “No Side Effects” Mean?
-13.2. An Impure Function Example (in Python)
-13.3. Side Effects as Mutations of State
-13.4. Pure Functions: Same Inputs, Same Outputs
-13.5. Referential Transparency
-13.6. Benefits of Purity: Easier Reasoning and Parallelism
-13.7. Glossary of Terms for This Lesson
+* 13.1. What Do “Purity” and “No Side Effects” Mean?
+* 13.2. An Impure Function Example (in Python)
+* 13.3. Side Effects as Mutations of State
+* 13.4. Pure Functions: Same Inputs, Same Outputs
+* 13.5. Referential Transparency
+* 13.6. Benefits of Purity: Easier Reasoning and Parallelism
+* 13.7. Glossary of Terms for This Lesson
 
 ## 13.1. What Do “Purity” and “No Side Effects” Mean?
 
