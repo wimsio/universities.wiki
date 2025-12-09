@@ -2,13 +2,13 @@
 
 ## 📑 Table of Contents
 
-3.1. Why This Topic Matters for Beginners
-3.2. Custom Types: Day, Month, and Year
-3.3. The Problem in GHCi: “No instance for Show …”
-3.4. The Quick Fix: Adding `deriving Show`
-3.5. A Partial Explanation: What `deriving Show` Tells the Compiler
-3.6. How to Use `deriving Show` For Now
-3.7. Looking Ahead: Type Classes in a Future Module
+* 3.1. Why This Topic Matters for Beginners
+* 3.2. Custom Types: Day, Month, and Year
+* 3.3. The Problem in GHCi: “No instance for Show …”
+* 3.4. The Quick Fix: Adding `deriving Show`
+* 3.5. A Partial Explanation: What `deriving Show` Tells the Compiler
+* 3.6. How to Use `deriving Show` For Now
+* 3.7. Looking Ahead: Type Classes in a Future Module
 
 ## 3.1. Why This Topic Matters for Beginners
 
