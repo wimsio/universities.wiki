@@ -232,4 +232,4 @@ Algebraic data types are one of the core strengths of Haskell and many other fun
   Designing types that closely capture your domain concepts, so invalid states are hard or impossible to represent.
 
 
-[Quizz & Progress Badge NFT](https://coxygen.co/universities/quiz/start-quiz.php?id=77)
+[Quizz & Progress Badge NFT](https://coxygen.co/universities/quiz/start-quiz.php?id=76)
