@@ -442,4 +442,8 @@ D. Because it uses registers and jumps.
 
 **Answer:** **C**
 
-[Quiz and Onchain Progress NFT](https://coxygen.co/universities/quiz/start-quiz.php?id=83)
+COMPLETE TWO QUIZZES BELOW:
+
+[A-Quiz and Onchain Progress NFT](https://coxygen.co/universities/quiz/start-quiz.php?id=86)
+
+[B-Quiz and Onchain Progress NFT](https://coxygen.co/universities/quiz/start-quiz.php?id=83)
