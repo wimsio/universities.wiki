@@ -3,13 +3,13 @@
 
 ## 📑 **Table of Contents**
 
-20.1. Cartesian Products in Mathematics
-20.2. Product Types in Haskell
-20.3. Tuples as Built-In Product Types
-20.4. Modeling Data with Tuples: The Date Example
-20.5. Limitations of Tuples for Real-World Data
-20.6. Why Custom Types Are Better
-20.7. Glossary of Terms
+* 20.1. Cartesian Products in Mathematics
+* 20.2. Product Types in Haskell
+* 20.3. Tuples as Built-In Product Types
+* 20.4. Modeling Data with Tuples: The Date Example
+* 20.5. Limitations of Tuples for Real-World Data
+* 20.6. Why Custom Types Are Better
+* 20.7. Glossary of Terms
 
 
 ## **20.1. Cartesian Products in Mathematics**
