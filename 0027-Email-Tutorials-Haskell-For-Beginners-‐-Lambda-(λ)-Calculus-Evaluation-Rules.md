@@ -438,5 +438,5 @@ D. `x` and `λx. x`
 
 **Answer:** **B**
 
-[Quiz and Onchain Progress NFT](https://coxygen.co/universities/quiz/start-quiz.php?id=85)
+[Quiz and Onchain Progress NFT](https://coxygen.co/universities/quiz/start-quiz.php?id=84)
 
