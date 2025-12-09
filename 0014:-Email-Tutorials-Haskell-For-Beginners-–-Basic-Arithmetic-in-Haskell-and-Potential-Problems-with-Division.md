@@ -3,15 +3,15 @@
 
 ## 📑 Table of Contents
 
-14.1. Built-in Arithmetic Operators in Haskell
-14.2. Simple Arithmetic with `Int`
-14.3. Division with `/` and the “No instance for Fractional Int” Error
-14.4. Why Division with `Int` Is Not Allowed by Default
-14.5. Using `Double` for Fractional Division
-14.6. Getting an `Int` Result: The `div` Function
-14.7. Negation as a Prefix Operator
-14.8. Exponentiation with `(^)`
-14.9. Glossary of Terms for This Lesson
+* 14.1. Built-in Arithmetic Operators in Haskell
+* 14.2. Simple Arithmetic with `Int`
+* 14.3. Division with `/` and the “No instance for Fractional Int” Error
+* 14.4. Why Division with `Int` Is Not Allowed by Default
+* 14.5. Using `Double` for Fractional Division
+* 14.6. Getting an `Int` Result: The `div` Function
+* 14.7. Negation as a Prefix Operator
+* 14.8. Exponentiation with `(^)`
+* 14.9. Glossary of Terms for This Lesson
 
 
 ## 14.1. Built-in Arithmetic Operators in Haskell
