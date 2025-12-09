@@ -3,13 +3,13 @@
 
 ## 📑 Table of Contents
 
-16.1. Why Comments Matter in Haskell
-16.2. Line Comments with `--`
-16.3. Nested (Block) Comments with `{-` and `-}`
-16.4. Compiler Pragmas Inside Special Block Comments
-16.5. Documentation Comments for Tools (e.g. `-- |`)
-16.6. When and How You’ll Use These Comment Types
-16.7. Glossary of Terms for This Lesson
+* 16.1. Why Comments Matter in Haskell
+* 16.2. Line Comments with `--`
+* 16.3. Nested (Block) Comments with `{-` and `-}`
+* 16.4. Compiler Pragmas Inside Special Block Comments
+* 16.5. Documentation Comments for Tools (e.g. `-- |`)
+* 16.6. When and How You’ll Use These Comment Types
+* 16.7. Glossary of Terms for This Lesson
 
 
 ## 16.1. Why Comments Matter in Haskell
