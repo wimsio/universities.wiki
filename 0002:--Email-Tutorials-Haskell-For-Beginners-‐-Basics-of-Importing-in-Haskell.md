@@ -2,13 +2,13 @@
 
 ## **📑 Table of Contents**
 
-2.1. Introduction: Why Imports Matter in Haskell
-2.2. Modules: How Haskell Organizes Code
-2.3. A First Example: Importing the `Int8` Type
-2.4. Understanding the `import` Declaration
-2.5. Why Imports Must Be at the Top of the File
-2.6. Common Mistakes and Error Behavior
-2.7. Where to Learn More
+* 2.1. Introduction: Why Imports Matter in Haskell
+* 2.2. Modules: How Haskell Organizes Code
+* 2.3. A First Example: Importing the `Int8` Type
+* 2.4. Understanding the `import` Declaration
+* 2.5. Why Imports Must Be at the Top of the File
+* 2.6. Common Mistakes and Error Behavior
+* 2.7. Where to Learn More
 
 # **2.1. Introduction: Why Imports Matter in Haskell**
 
