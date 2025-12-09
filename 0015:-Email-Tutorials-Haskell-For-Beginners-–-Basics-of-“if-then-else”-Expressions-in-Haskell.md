@@ -124,4 +124,4 @@ These constructs are often clearer, more expressive, and better suited to functi
   A built-in Haskell function that checks whether an integer is odd, returning a `Bool`.
 
 
-[Quizz & Progress Badge NFT](https://coxygen.co/universities/quiz/start-quiz.php?id=75)
+[Quizz & Progress Badge NFT](https://coxygen.co/universities/quiz/start-quiz.php?id=74)
