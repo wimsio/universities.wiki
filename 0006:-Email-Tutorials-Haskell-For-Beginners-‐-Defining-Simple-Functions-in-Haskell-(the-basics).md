@@ -2,15 +2,15 @@
 
 ## 📑 Table of Contents
 
-6.1. Function Type Signatures: The General Template
-6.2. Bindings: Connecting Names, Parameters, and Logic
-6.3. A First Example: Adding Two `Int` Values
-6.4. Calling Functions with Juxtaposition (No Brackets, No Commas)
-6.5. How Haskell’s Style Differs from C and Java
-6.6. A Second Example: Adding Three `Double` Values
-6.7. When and Why You Need Brackets
-6.8. Ignoring Unused Parameters with `_`
-6.9. Glossary of Terms for This Lesson
+* 6.1. Function Type Signatures: The General Template
+* 6.2. Bindings: Connecting Names, Parameters, and Logic
+* 6.3. A First Example: Adding Two `Int` Values
+* 6.4. Calling Functions with Juxtaposition (No Brackets, No Commas)
+* 6.5. How Haskell’s Style Differs from C and Java
+* 6.6. A Second Example: Adding Three `Double` Values
+* 6.7. When and Why You Need Brackets
+* 6.8. Ignoring Unused Parameters with `_`
+* 6.9. Glossary of Terms for This Lesson
 
 ## 6.1. Function Type Signatures: The General Template
 
