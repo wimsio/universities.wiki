@@ -3,14 +3,14 @@
 
 ## 📑 Table of Contents
 
-11.1. Boolean Values in Haskell
-11.2. Equality and Inequality Operators
-11.3. Comparison Operators
-11.4. Logical AND (`&&`) and Logical OR (`||`)
-11.5. Truth Tables and Combined Expressions
-11.6. Boolean Negation with `not`
-11.7. A Walkthrough of a More Complex Boolean Expression
-11.8. Glossary of Terms for This Lesson
+* 11.1. Boolean Values in Haskell
+* 11.2. Equality and Inequality Operators
+* 11.3. Comparison Operators
+* 11.4. Logical AND (`&&`) and Logical OR (`||`)
+* 11.5. Truth Tables and Combined Expressions
+* 11.6. Boolean Negation with `not`
+* 11.7. A Walkthrough of a More Complex Boolean Expression
+* 11.8. Glossary of Terms for This Lesson
 
 
 ## 11.1. Boolean Values in Haskell
