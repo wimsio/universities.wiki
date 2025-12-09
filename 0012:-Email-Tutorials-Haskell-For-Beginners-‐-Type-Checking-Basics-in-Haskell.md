@@ -2,14 +2,14 @@
 
 ## 📑 Table of Contents
 
-12.1. Why Do We Declare Types?
-12.2. What Is Type Checking?
-12.3. A Simple Type Mismatch Example
-12.4. Type Safety and Preventing Whole Classes of Errors
-12.5. Haskell’s Reputation: “Difficult” Because It’s Strongly Typed
-12.6. No Implicit Casts and Conversions
-12.7. Learning to Read and Appreciate Type Errors
-12.8. Glossary of Terms for This Lesson
+* 12.1. Why Do We Declare Types?
+* 12.2. What Is Type Checking?
+* 12.3. A Simple Type Mismatch Example
+* 12.4. Type Safety and Preventing Whole Classes of Errors
+* 12.5. Haskell’s Reputation: “Difficult” Because It’s Strongly Typed
+* 12.6. No Implicit Casts and Conversions
+* 12.7. Learning to Read and Appreciate Type Errors
+* 12.8. Glossary of Terms for This Lesson
 
 ## 12.1. Why Do We Declare Types?
 
