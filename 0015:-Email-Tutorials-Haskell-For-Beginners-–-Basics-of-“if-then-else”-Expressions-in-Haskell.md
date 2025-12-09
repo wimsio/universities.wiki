@@ -3,12 +3,12 @@
 
 ## 📑 Table of Contents
 
-15.1. What an `if` Expression Is in Haskell
-15.2. Structure of an `if then else` Expression
-15.3. A Simple Function Example
-15.4. Rules and Important Notes About `if` in Haskell
-15.5. Why Haskell Rarely Uses `if` Compared to Other Languages
-15.6. Glossary of Terms for This Lesson
+* 15.1. What an `if` Expression Is in Haskell
+* 15.2. Structure of an `if then else` Expression
+* 15.3. A Simple Function Example
+* 15.4. Rules and Important Notes About `if` in Haskell
+* 15.5. Why Haskell Rarely Uses `if` Compared to Other Languages
+* 15.6. Glossary of Terms for This Lesson
 
 
 ## 15.1. What an `if` Expression Is in Haskell
