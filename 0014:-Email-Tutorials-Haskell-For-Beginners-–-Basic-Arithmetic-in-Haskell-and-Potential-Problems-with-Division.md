@@ -108,4 +108,4 @@ computes “2 to the power of 3,” which results in 8. Just like addition or mu
   A property of Haskell meaning that it enforces types strictly and does not perform hidden or implicit conversions between types.
 
 
-[Quizz & Progress Badge NFT](https://coxygen.co/universities/quiz/start-quiz.php?id=74)
+[Quizz & Progress Badge NFT](https://coxygen.co/universities/quiz/start-quiz.php?id=73)
