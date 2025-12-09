@@ -3,14 +3,14 @@
 
 ## 📑 Table of Contents
 
-17.1. Recap: Sum Types and Product Types
-17.2. The `Status` Type – A Simple Algebraic Data Type
-17.3. Counting Possible Values of `Status`
-17.4. A More Complex Example: Type `A` as Both Sum and Product
-17.5. Counting Values for a Combined Sum-and-Product Type
-17.6. What Are Algebraic Data Types (ADTs)?
-17.7. Why Algebraic Data Types Make Your Code Better
-17.8. Glossary of Terms for This Lesson
+* 17.1. Recap: Sum Types and Product Types
+* 17.2. The `Status` Type – A Simple Algebraic Data Type
+* 17.3. Counting Possible Values of `Status`
+* 17.4. A More Complex Example: Type `A` as Both Sum and Product
+* 17.5. Counting Values for a Combined Sum-and-Product Type
+* 17.6. What Are Algebraic Data Types (ADTs)?
+* 17.7. Why Algebraic Data Types Make Your Code Better
+* 17.8. Glossary of Terms for This Lesson
 
 
 ## 17.1. Recap: Sum Types and Product Types
