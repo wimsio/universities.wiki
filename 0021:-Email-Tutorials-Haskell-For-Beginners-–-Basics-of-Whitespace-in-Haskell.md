@@ -2,13 +2,13 @@
 
 ## 📑 **Table of Contents**
 
-21.1. Why Whitespace Matters in Haskell
-21.2. A Common Beginner Error: Misaligned Code
-21.3. Understanding Whitespace Errors
-21.4. Practical Whitespace Guidelines
-21.5. Why Haskell Enforces Whitespace Rules
-21.6. Glossary of Terms
-21.7. Quiz
+* 21.1. Why Whitespace Matters in Haskell
+* 21.2. A Common Beginner Error: Misaligned Code
+* 21.3. Understanding Whitespace Errors
+* 21.4. Practical Whitespace Guidelines
+* 21.5. Why Haskell Enforces Whitespace Rules
+* 21.6. Glossary of Terms
+* 21.7. Quiz
 
 ## **21.1. Why Whitespace Matters in Haskell**
 
