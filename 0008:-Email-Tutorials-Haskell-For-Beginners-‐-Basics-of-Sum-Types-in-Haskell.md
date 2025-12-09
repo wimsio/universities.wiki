@@ -2,14 +2,14 @@
 
 ## 📑 Table of Contents
 
-8.1. From Product Types to Sum Types
-8.2. Sum Types and Union Types: The Big Idea
-8.3. `Bool` as the Simplest Sum Type
-8.4. Understanding the `Bool` Definition in Haskell
-8.5. Defining Your Own Sum Type: `Month`
-8.6. Enumeration Types and Nullary Constructors
-8.7. Why Sum Types Are Better Than Using `Int`
-8.8. Glossary of Terms for This Lesson
+* 8.1. From Product Types to Sum Types
+* 8.2. Sum Types and Union Types: The Big Idea
+* 8.3. `Bool` as the Simplest Sum Type
+* 8.4. Understanding the `Bool` Definition in Haskell
+* 8.5. Defining Your Own Sum Type: `Month`
+* 8.6. Enumeration Types and Nullary Constructors
+* 8.7. Why Sum Types Are Better Than Using `Int`
+* 8.8. Glossary of Terms for This Lesson
 
 
 ## 8.1. From Product Types to Sum Types
