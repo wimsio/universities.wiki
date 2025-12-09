@@ -83,4 +83,4 @@ As you gain experience, you become better at reading these messages and quickly 
 * **Runtime**
   The phase when the compiled program is actually executing and manipulating values in memory.
 
-[Quizz & Progress Badge NFT](https://coxygen.co/universities/quiz/start-quiz.php?id=72)
+[Quizz & Progress Badge NFT](https://coxygen.co/universities/quiz/start-quiz.php?id=71)
