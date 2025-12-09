@@ -109,4 +109,4 @@ These properties are a big part of what makes Haskell’s approach to functional
 * **Functional programming**
   A programming style that treats functions as first-class values and emphasizes pure functions, immutability, and declarative code.
 
-[Quizz & Progress Badge NFT](https://coxygen.co/universities/quiz/start-quiz.php?id=73)
+[Quizz & Progress Badge NFT](https://coxygen.co/universities/quiz/start-quiz.php?id=72)
