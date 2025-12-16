@@ -88,4 +88,33 @@ To summarize, creating your own product type in Haskell follows a straightforwar
 
 This simple pattern allows you to move from unstructured tuples to meaningful, self-describing types that reflect the concepts in your problem domain.
 
+## Glossary of Terms (LigerLearn Video 5)
+
+* **Product type** — A custom type made by *combining multiple component types together* (like a structured bundle).
+* **Component (field/value)** — One of the parts stored inside a product type (e.g., day, month, year).
+* **Tuple** — An anonymous fixed-size group of values (e.g., `(Int, Int, Int)`).
+* **`data` keyword** — Used to define a new algebraic data type in Haskell.
+* **Type name** — The name of the type you define (e.g., `DateTC` / `Date`).
+* **Type constructor (TC)** — The name used at the type level (in type signatures) to refer to the type.
+* **Data constructor (DC) / Value constructor** — The name used at the value level to build actual values of the type.
+* **Construct (a value)** — Create a value of a type by applying a data constructor to arguments.
+* **Arguments (constructor arguments)** — The values you pass to a data constructor (e.g., three `Int`s).
+* **`deriving Show`** — Asks the compiler to automatically generate a `Show` instance so values can be printed.
+* **Show (type class)** — Provides a way to convert values into printable `String` form.
+* **Type signature (`::`)** — A declaration that states the type of a value or function.
+* **Namespace** — A naming “space” that avoids collisions; Haskell separates type names and value names.
+* **Separate namespaces (types vs values)** — The reason `data Date = Date ...` is allowed (same spelling for type and constructor).
+* **Naming convention (capitalized)** — Type constructors and data constructors must start with a capital letter.
+* **Idiomatic Haskell** — Common, natural style used by experienced Haskell programmers (e.g., `data Date = Date ...`).
+* **GHCi** — Interactive environment for running expressions and inspecting values.
+* **`:t` / `:type`** — GHCi command that shows the type of a *value/expression* (like a constructor).
+* **Constructor-as-function** — The idea that a data constructor behaves like a function (takes inputs, returns a value of the type).
+* **Cartesian product** — Math idea behind “product” types: all combinations of components form possible values.
+* **3-tuple analogy** — `Date` with three `Int`s is structurally similar to `(Int, Int, Int)` but more meaningful.
+* **Type safety** — Using types to prevent certain kinds of mistakes; stronger when types encode intent/constraints.
+* **Readability (self-describing types)** — Custom names like `Date` communicate meaning better than raw tuples.
+* **Invalid value** — A value that fits the type (e.g., `Int`) but doesn’t make sense in the domain (e.g., month = 31).
+* **Constraint / validation limitation** — A weakness of using plain `Int` fields: the type doesn’t enforce real-world rules yet.
+
+
 [Quizz & Progress Badge NFT](https://coxygen.co/universities/quiz/start-quiz.php?id=65)
