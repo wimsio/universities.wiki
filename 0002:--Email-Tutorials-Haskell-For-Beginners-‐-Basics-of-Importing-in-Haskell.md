@@ -59,4 +59,30 @@ If you accidentally place an import statement after another declaration—such a
 
 Another common mistake is attempting to use types or functions without importing the necessary module. If this happens, Haskell will report that a name is “not in scope,” reminding you that the required module has not been imported.
 
+## Glossary of Terms (LigerLearn Video 2)
+
+* **Import (import declaration)** — A statement that brings definitions from another module into scope (e.g., `import Data.Int`).
+* **Imports “in scope”** — Imported names become available for use in the current file.
+* **Scope** — The region of code where a name (type/function/value) is visible and usable.
+* **Not in scope** — A compiler error meaning a name isn’t available (often because you forgot an import).
+* **Module** — A named container that groups related Haskell code (types, functions, typeclasses, etc.).
+* **Module export** — A definition a module makes available for other modules/files to use.
+* **Module system** — The overall mechanism Haskell uses to organize code into modules and connect them via imports.
+* **Reusability** — Writing code once (in a module) so it can be used across many files/projects.
+* **Organization (code structure)** — Splitting a program into smaller, clearer units (modules/files).
+* **Data.Int** — A standard Haskell module that provides fixed-width integer types like `Int8`.
+* **Int8** — A signed 8-bit integer type (typically ranges from **-128 to +127**).
+* **Fixed-width integer** — An integer type with a specific number of bits (8, 16, 32, 64…).
+* **8 bits** — The storage size for `Int8` (a “byte”).
+* **Compiler** — A program (like GHC) that checks and translates Haskell code.
+* **Top of file rule** — Haskell requires imports to appear before other definitions/expressions in a source file.
+* **Module declaration** — An optional header that names the current file’s module (usually placed before imports).
+* **Dependency** — External code your file relies on (brought in via imports).
+* **Selective import** — Importing only specific names from a module (more precise than importing everything).
+* **Qualified import** — Importing a module under a prefix so names are referenced with that prefix.
+* **Hiding names** — Importing a module while excluding certain exported names.
+* **Common mistake (imports placement)** — Putting an `import` after a function/type definition, causing a compiler error.
+* **Unexpected location error** — A compiler error that occurs when `import` appears where it’s not allowed.
+
+
 [Quizz & Progress Badge NFT](https://coxygen.co/universities/quiz/start-quiz.php?id=62)
