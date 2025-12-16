@@ -59,4 +59,4 @@ If you accidentally place an import statement after another declaration—such a
 
 Another common mistake is attempting to use types or functions without importing the necessary module. If this happens, Haskell will report that a name is “not in scope,” reminding you that the required module has not been imported.
 
-# No Quizz & Progress Badge NFT FOR THIS INTRODUCTION
+[Quizz & Progress Badge NFT](https://coxygen.co/universities/quiz/start-quiz.php?id=62)
