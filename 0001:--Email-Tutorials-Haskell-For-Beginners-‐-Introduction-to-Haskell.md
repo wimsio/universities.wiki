@@ -46,4 +46,39 @@ The language evolved steadily, driven by ongoing research, leading to major stan
 
 The **Glasgow Haskell Compiler (GHC)** is the dominant and most widely used compiler for Haskell. It serves as the tool that translates your high-level Haskell code into machine-level instructions that a computer can execute. GHC is known for its performance, powerful optimizations, and rich type-system features. It plays a central role in the Haskell ecosystem and is the compiler you would use throughout any practical Haskell course. Its continuous development reflects Haskell’s active research community and commitment to pushing the boundaries of functional programming.
 
+## Glossary of Terms (LigerLearn Video 1)
+
+* **Haskell** — A general-purpose programming language known for strong typing, purity, and laziness.
+* **Programming Language** — A formal system for writing instructions that a computer can execute.
+* **General-purpose** — Suitable for many kinds of software (not limited to one specific domain).
+* **Domain-specific language (DSL)** — A language designed for a narrow task (e.g., SQL for databases).
+* **Statically typed** — Types are checked at compile time (before the program runs).
+* **Compile time** — The stage when source code is translated and checked before execution.
+* **Run time (execution time)** — The stage when the program is actually running.
+* **Type** — A category describing what kind of value something is (e.g., number, text).
+* **Type checking** — Verifying that values are used consistently with their types.
+* **Purely functional** — Programming style where computation is done by functions without side effects.
+* **Immutability** — Values do not change once created; “updates” create new values instead.
+* **Function (mathematical sense)** — Same inputs always produce the same output.
+* **Side effect** — An action beyond returning a value (e.g., printing, reading files, modifying state).
+* **I/O (Input/Output)** — Interactions with the outside world (keyboard, screen, files, network).
+* **Type inference** — The compiler automatically figures out types without explicit annotations.
+* **Type annotation** — Writing the type explicitly in code.
+* **Lazy evaluation** — Expressions are evaluated only when their results are needed.
+* **Eager (strict) evaluation** — Expressions are evaluated immediately.
+* **Infinite data structure** — A concept enabled by laziness where a structure can be unbounded (computed on demand).
+* **Compiler** — A program that translates source code into executable form.
+* **GHC (Glasgow Haskell Compiler)** — The most widely used compiler for Haskell.
+* **Optimization** — Compiler improvements that make code run faster or use fewer resources.
+* **Ecosystem** — The surrounding tools, libraries, and community supporting a language.
+* **Haskell Curry** — Logician after whom Haskell is named; influenced functional programming ideas.
+* **Academic research** — University/research-driven development (as opposed to purely industry-driven).
+* **Miranda** — An earlier functional language mentioned as influential and proprietary.
+* **Proprietary software** — Software owned and controlled by a vendor; not freely open to modify/distribute.
+* **Standard** — A formal specification of a language’s rules and features.
+* **Haskell 98** — A major standard release that stabilized the language definition.
+* **Haskell 2010** — A later standard revision continuing that stability.
+* **Language extensions** — Optional extra features beyond the core standard, often supported by compilers like GHC.
+
+
 **_NO QUIZ AND NFT BADGE FOR THIS INTRODUCTION_**
