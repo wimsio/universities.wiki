@@ -300,3 +300,5 @@ C. `newtype` gives a new distinct type, preventing mixing up different concepts 
 D. `newtype` automatically converts invalid data into valid data.
 
 **Answer:** C
+
+[Quizz & Progress Badge NFT](https://coxygen.co/universities/quiz/start-quiz.php?id=91)
