@@ -1,4 +1,4 @@
-[LigerLearn Video 6](https://www.youtube.com/watch?v=XXXXXXXXXXX) <!-- YouTube id not provided; replace with actual if needed -->
+[LigerLearn Video 6](https://youtu.be/2yCIrzn7hZs?si=VO3Kbcg1nJUTmHzl) 
 
 ## 📑 Table of Contents
 
