@@ -43,4 +43,37 @@ When using a `let` expression, you begin with the `let` keyword and then list yo
 
 Although `where` clauses and `let` expressions have different syntax, they serve broadly similar purposes: both introduce a **private scope** where you can define local bindings and use them to simplify your main expression. One visible difference is the order in which things appear. In a `let` expression, the bindings appear first (after `let`), and the final expression appears after `in`. In a `where` clause, the main expression appears first, and the supporting bindings come later in the `where` block. Another important distinction is that a `where` block is a syntactic construct attached to a declaration, whereas a `let` expression is itself an expression and can therefore be used anywhere an expression is allowed. As a beginner, a practical guideline is to use `where` clauses by default to tidy up complex function bodies, and to reach for `let` expressions in situations where a `where` clause cannot be attached naturally. Over time, as you grow more comfortable with Haskell, you can adjust your personal style, but this simple rule of thumb is a solid starting point.
 
+## Glossary of Terms (LigerLearn Video 4)
+
+* **List** — An ordered collection of values in Haskell (e.g., a list of `Int`s).
+* **`Int`** — A standard integer type.
+* **`String`** — Text data (in Haskell, a list of characters).
+* **Function** — A named piece of code that takes input(s) and produces an output.
+* **Input (argument)** — The value you pass into a function.
+* **Output (result)** — The value a function returns.
+* **`length`** — A function that returns how many elements are in a list.
+* **`show`** — A function that converts a value into a printable `String`.
+* **Type conversion (via `show`)** — Turning a value like an `Int` into a `String` representation.
+* **Prelude** — The default standard library automatically available in most Haskell files/contexts.
+* **String concatenation** — Joining text pieces together into one `String` (commonly using `++`).
+* **`where` clause** — A block attached to a definition that introduces local helper bindings.
+* **Binding** — Associating a name with a value (or expression).
+* **Local binding** — A binding that exists only inside a limited region (like inside a function).
+* **Intermediate result** — A step value stored in a local name to simplify the main expression.
+* **Scope** — The region where a name can be used.
+* **Visibility** — Whether a name can be accessed from a given place in the code.
+* **Private (to a function)** — Names defined in `where`/`let` are not usable outside that function/expression.
+* **Type signature** — A declaration of a value/function’s type (optional for many local bindings).
+* **Whitespace / Indentation** — Spaces and alignment that affect how Haskell parses code structure.
+* **Indentation rule** — The requirement that related lines align correctly so the compiler understands blocks.
+* **Parse error** — A syntax error, often caused by incorrect indentation/structure.
+* **`let` expression** — An expression that introduces local bindings and then uses them via `in`.
+* **`in` keyword** — Separates `let` bindings from the expression that uses them.
+* **Declaration (inside `let`)** — A name/value definition written under `let`.
+* **Expression** — Code that evaluates to a value (e.g., the part after `in`).
+* **Syntactic construct** — A language form with special syntax rules (e.g., `where` attached to a declaration).
+* **Namespace** — The set of names available in a given context; local bindings avoid “polluting” it.
+* **Rule of thumb** — A practical beginner guideline (e.g., prefer `where` for tidy function bodies, use `let` when you need an expression form).
+
+
 [Quizz & Progress Badge NFT](https://coxygen.co/universities/quiz/start-quiz.php?id=64)
