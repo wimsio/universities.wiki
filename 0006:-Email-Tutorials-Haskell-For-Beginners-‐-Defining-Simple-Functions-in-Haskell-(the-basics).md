@@ -77,4 +77,36 @@ Another important detail covered in this lesson is how to handle **unused parame
 * **Underscore (`_`)**
   A special placeholder used in patterns to indicate that a parameter or part of a value is intentionally ignored. It improves clarity when certain inputs are not needed in the function body.
 
+## Glossary of Terms (LigerLearn Video 6)
+
+* **Function** — A definition that takes input(s) and produces an output.
+* **Type signature** — A declaration that states a function’s input types and output type.
+* **Double colon (`::`)** — Symbol that introduces a type signature (e.g., `f :: Int -> Int`).
+* **Parameter type** — The type of an input in a function signature.
+* **Return type / Result type** — The final type in a function signature; what the function produces.
+* **Arrow (`->`)** — Separates types in a function signature; read as “takes … and returns …”.
+* **Template (function signature)** — `name :: t1 -> t2 -> ... -> result`.
+* **Binding** — The line that gives parameter names and defines the function body.
+* **Left-hand side (LHS)** — The part of a binding with the function name and parameter names.
+* **Right-hand side (RHS)** — The expression after `=` that computes the result.
+* **Equals sign (`=`)** — Separates the LHS (name/parameters) from the RHS (body).
+* **Parameter** — A named input variable in the binding (e.g., `a b`).
+* **Argument** — The actual value you pass when calling the function (e.g., `add 202 6`).
+* **Function call / Function application** — Using a function with arguments to get a result.
+* **Juxtaposition** — Writing function name and arguments next to each other with spaces (no commas).
+* **Whitespace significance** — Spaces help define structure and function application in Haskell.
+* **`Int`** — Integer type for whole numbers.
+* **`Double`** — Floating-point type for decimal numbers.
+* **Addition operator (`+`)** — Built-in operator that adds two numeric values.
+* **Brackets / Parentheses (`(...)`)** — Used to group expressions and remove ambiguity.
+* **Grouping** — Forcing part of an expression to be treated as a single unit (often via parentheses).
+* **Ambiguity** — When code could be interpreted in more than one way without grouping.
+* **Too many arguments error** — Common error when you forget parentheses and Haskell parses extra applications.
+* **Compile-time error** — An error detected before running the program.
+* **C / Java style (contrast)** — Languages that typically use parentheses/commas for arguments and types inline.
+* **Unused parameter** — A parameter that is accepted but not referenced in the function body.
+* **Underscore (`_`)** — A placeholder meaning “ignore this value” in a binding/pattern.
+* **Warning (unused variable)** — A compiler message when you name something but never use it.
+
+
 [Quizz & Progress Badge NFT](https://coxygen.co/universities/quiz/start-quiz.php?id=66)
