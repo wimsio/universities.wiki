@@ -46,4 +46,4 @@ The language evolved steadily, driven by ongoing research, leading to major stan
 
 The **Glasgow Haskell Compiler (GHC)** is the dominant and most widely used compiler for Haskell. It serves as the tool that translates your high-level Haskell code into machine-level instructions that a computer can execute. GHC is known for its performance, powerful optimizations, and rich type-system features. It plays a central role in the Haskell ecosystem and is the compiler you would use throughout any practical Haskell course. Its continuous development reflects Haskell’s active research community and commitment to pushing the boundaries of functional programming.
 
-[Quizz & Progress Badge NFT](https://coxygen.co/universities/quiz/start-quiz.php?id=61)
+**_NO QUIZ AND NFT BADGE FOR THIS INTRODUCTION_**
