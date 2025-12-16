@@ -38,4 +38,28 @@ At this stage, you are not expected to fully understand the machinery behind typ
 
 The instructor makes it clear that a complete understanding of what `deriving Show` does must wait until the concept of **type classes** is introduced properly in a later module. At that point, you will learn exactly what a type class is, how instances are defined, and why `Show` is just one example among many. For now, the goal is to keep your learning flow smooth: by accepting this temporary, partial explanation and using `deriving Show` as instructed, you gain the practical ability to explore your code in GHCi while deferring the deeper theory to a more appropriate time in your learning journey.
 
+
+## Glossary of Terms (LigerLearn Video 3)
+
+* **GHCi** — GHC’s interactive REPL where you load code, run expressions, and see results immediately.
+* **REPL** — “Read–Eval–Print Loop”; an interactive environment that reads input, evaluates it, and prints results.
+* **Custom type (user-defined type)** — A new type you define yourself (not built-in), like `Day`, `Month`, `Year`.
+* **Day / Month / Year** — Example custom types used to represent date parts with clearer meaning than raw integers.
+* **Value (term)** — A concrete piece of data of some type (e.g., `d1 :: Day`).
+* **Inspect (in GHCi)** — Asking GHCi to print a value so you can see it.
+* **Compile / Compilation** — The process of checking and translating Haskell source code (often via GHC).
+* **Error message** — Output indicating something went wrong (e.g., missing `Show` instance).
+* **“No instance for Show …”** — A compiler/GHCi error meaning there is no `Show` implementation for that type.
+* **Type class** — A Haskell feature that defines a set of functions (capabilities) a type can support.
+* **Show (type class)** — A type class for converting values into a printable string representation.
+* **Show instance** — The implementation of `Show` for a specific type (e.g., `Show Day`).
+* **deriving** — A keyword that asks the compiler to automatically generate instances for certain type classes.
+* **`deriving Show`** — A clause that tells the compiler to auto-generate a `Show` instance for your type.
+* **Auto-generated code** — Code produced by the compiler for you (instead of you writing it manually).
+* **Human-readable string** — Text form meant for display (what GHCi prints).
+* **String** — A sequence of characters (text) used for output/display.
+* **Reload (GHCi)** — Loading the file again after changes so new definitions/instances take effect.
+* **Beginner “chicken-and-egg” problem** — An early-learning issue where an error references concepts (type classes) not taught yet.
+
+
 [Quizz & Progress Badge NFT](https://coxygen.co/universities/quiz/start-quiz.php?id=63)
