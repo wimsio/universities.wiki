@@ -81,4 +81,4 @@ The **Glasgow Haskell Compiler (GHC)** is the dominant and most widely used comp
 * **Language extensions** — Optional extra features beyond the core standard, often supported by compilers like GHC.
 
 
-**_NO QUIZ AND NFT BADGE FOR THIS INTRODUCTION_**
+[Quizz & Progress Badge NFT](https://coxygen.co/universities/quiz/start-quiz.php?id=93)
