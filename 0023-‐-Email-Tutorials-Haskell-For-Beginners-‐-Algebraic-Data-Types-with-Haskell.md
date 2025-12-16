@@ -281,3 +281,4 @@ D. It means division.
 
 **Answer:** **C**
 
+[Quizz & Progress Badge NFT](https://coxygen.co/universities/quiz/start-quiz.php?id=92)
