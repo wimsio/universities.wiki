@@ -1,4 +1,4 @@
-🎥 Video: [Functors Applicatives and Monads in Haskell - Part 1 ](https://youtu.be/xCut-QT2cpI)
+[Functors Applicatives and Monads in Haskell - Part 1 ](https://youtu.be/xCut-QT2cpI)
 
 
 ## 📚 Table of Contents
@@ -277,10 +277,6 @@ Functors are the first step toward Applicatives and Monads.
 **`<$>`** – Infix version of `fmap`.
 **Base case** – The constructor that actually holds `a` (like `Tip a` or `Just a`).
 **Recursive case** – A constructor that holds sub-structure (like `Branch`).
-
-## 📖 Recommended Reading
-
-[Buy Book](https://www.amazon.com/ProgrammingHaskellGrahamHutton/dp/0521692695)
 
 ## 🎓 Final Step: Quiz & Progress Badge
 
