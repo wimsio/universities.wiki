@@ -1,4 +1,4 @@
-🎥 Video: [Functors, Applicatives and Monads in Haskell – Part 3](https://youtu.be/f1Y7vLakykk)
+[Functors, Applicatives and Monads in Haskell – Part 3](https://youtu.be/f1Y7vLakykk)
 
 ## 📚 Table of Contents
 
@@ -341,10 +341,6 @@ Monads shine when your function returns a wrapped type already (like Maybe failu
 **Monadic function** – A function of type `a -> m b`.
 **Flattening** – Avoiding `m (m a)` by collapsing it to `m a`.
 **Tree Monad** – Replaces each leaf with a whole tree, recursively.
-
-## 📖 Recommended Reading
-
-[Buy Book](https://www.amazon.com/ProgrammingHaskellGrahamHutton/dp/0521692695)
 
 ## 🎓 Final Step: Quiz & Progress Badge
 
