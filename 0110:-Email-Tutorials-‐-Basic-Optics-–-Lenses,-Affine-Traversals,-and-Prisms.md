@@ -543,13 +543,9 @@ An isomorphism represents a reversible conversion between two equivalent represe
 
 **Correct answer: B**
 
-## 📖 Recommended Reading
-
-[Buy Book](https://www.amazon.com/ProgrammingHaskellGrahamHutton/dp/0521692695)
-
 ## 🎓 Final Step: Quiz & Progress Badge
 
-[Start Quiz)](https://coxygen.co/universities/quiz/startquiz.php?id=110)
+[Start Quiz](https://coxygen.co/universities/quiz/startquiz.php?id=110)
 
 
 
