@@ -170,4 +170,4 @@ Together, they allow you to “do more with your types.”
 
 ## 🎓 Final Step: Quiz & Progress Badge
 
-[Start Quiz)](https://coxygen.co/universities/quiz/startquiz.php?id=112)
+[Start Quiz](https://coxygen.co/universities/quiz/startquiz.php?id=112)
