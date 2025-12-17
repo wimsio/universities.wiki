@@ -348,4 +348,4 @@ Monads shine when your function returns a wrapped type already (like Maybe failu
 
 ## 🎓 Final Step: Quiz & Progress Badge
 
-[Start Quiz)](https://coxygen.co/universities/quiz/startquiz.php?id=109)
+[Start Quiz](https://coxygen.co/universities/quiz/startquiz.php?id=109)
