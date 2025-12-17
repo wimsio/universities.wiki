@@ -1,6 +1,5 @@
 [AFP 8 – Monads II: Maybe, List and State – Graham Hutton](https://youtu.be/9injd7JE6vU?si=iBpVxpQrTrbV0eX3)
 
-
 ## 📚 Table of Contents
 
 1. **Email 800 – Recap: What We Discovered Last Time**
@@ -306,7 +305,6 @@ It underpins interpreters, compilers, and even I/O.
 **List monad** – models nondeterminism.
 **State monad** – models stateful computation in a pure way.
 **State transformer** – a function from state to result and new state.
-
 
 ## 📖 Recommended Reading
 
