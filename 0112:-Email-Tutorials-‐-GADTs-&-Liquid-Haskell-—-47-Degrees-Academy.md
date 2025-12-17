@@ -1,4 +1,4 @@
-* 🎥 [GADTs & Liquid Haskell](https://www.youtube.com/live/TPpmmkmUaws?si=RQPeQsbH-E4nDcrv)
+[GADTs & Liquid Haskell](https://www.youtube.com/live/TPpmmkmUaws?si=RQPeQsbH-E4nDcrv)
 
 ## 📚 Table of Contents
 
