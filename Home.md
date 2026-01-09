@@ -135,7 +135,7 @@ Once more, you are all welcome to the Haskell Plutus for Universities/Colleges.
    3. [Haskell Plutus Modules Tutorials](https://haskell-plutus.gitbook.io/coxygen-global)  
 3. **Cardano Ecosystem** – 20%  
    1. [Cardano Architecture (YouTube)](https://www.youtube.com/watch?v=PKzkzqUB8e0)  
-   2. [Cardano Blockchain Certified Associate](https://learn.academy.cardanofoundation.org/landing)  
+   2. [Cardano Blockchain Certified Associate](https://www.pearsonvue.com/us/en/cardanofoundation.html)  
    3. [CIP-1694 Celiwe Ngwenya](https://cardanoafrica.live/docs/CIP-1694%20Johannesburg%202023%20by%20Celiwe%20Ngwenya.pdf)  
    4. [CIP-1694 Questions – Bernard Sibanda](https://cardanoafrica.live/docs/CIP-1694%20Johannesburg%202023%20%20Questions%20-%20Bernard%20Sibanda.pdf)  
    5. [CIP-1694 Answers – Bernard Sibanda](https://cardanoafrica.live/docs/CIP-1694%20Johannesburg%202023%20Answers%20-%20Bernard%20Sibanda.pdf)  
