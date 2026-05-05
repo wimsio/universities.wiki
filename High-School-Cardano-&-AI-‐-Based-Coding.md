@@ -169,6 +169,21 @@ Students completing this programme will not only meet academic requirements but 
 
 ---
 
+South African President - on blockchain & 4IR technologies
+
+https://youtube.com/shorts/8lx6Ai_lhNg?si=iZNyIigsmyRl5QlK
+
+WIMS Cardano Girls Support
+
+https://www.youtube.com/watch?v=M9r7xaGMigw
+https://www.youtube.com/watch?v=pAEJ0yO4D7Q&t=5s
+https://www.youtube.com/watch?v=UJG7TAUoLMM
+https://www.youtube.com/watch?v=bLDy7BLlHWs
+https://www.youtube.com/watch?v=AXUsVPE0Czk
+https://www.youtube.com/watch?v=AayenxfEVr0
+
+---
+
 By Bernard Sibanda 10-01-2025 - [cto@wims.io](mailto:cto@wims.io), [cto@coxygen.co](mailto:cto@coxygen.co), +27 73 182 0631 dicord : @wims5274, X: @wimscardano, telegram : @coxygenglobal
 
 NOTE : Content above may be changed at anytime without notice. Please keep checking here for updates.
