@@ -69,6 +69,7 @@ By the end of Year 1, students should be able to:
 * Evaluate Boolean expressions.
 * Build simple calculators for speed, distance, and time.
 * Create static websites.
+* Use scratch and alice
 
 ## 3.2 🟡 Year 2: Structures and Motion
 
@@ -83,6 +84,8 @@ By the end of Year 2, students should be able to:
 * Explain why some algorithms are more efficient than others.
 * Use Haskell for server-side logic.
 * Understand SQL and basic database operations.
+* Java, python, delphi, C# research compare these and abstract principles of programming:
+data structures, decision making, iteration, modules, algorithm design, syntax variations. 
 
 ## 3.3 🔵 Year 3: Calculus and Abstraction
 
