@@ -29,6 +29,8 @@ Cardano infrastructure is built using Haskell, a functional programming language
 
 AI usage skills need to be learned and used correctly to enjoy learning fast and productively BUT not to replace traditional tried and tested pedagogical activities!
 
+Created interesting open source games from what they learn and share with peers.
+
 In summary, this programme is designed to build a strong foundation for future engineering and computational careers.
 
 # 2. 🎯 Programme Overview
