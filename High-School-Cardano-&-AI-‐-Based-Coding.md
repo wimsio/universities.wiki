@@ -174,12 +174,11 @@ Students completing this programme will not only meet academic requirements but 
 
 # 8. 🎓 To Do:
 
-High School Learners are to create content and exercises with solutions based on final year examinations and Cardano Coxygen students are to 
-write haskell functions to solve this.
+High school learners are to create content and exercises with solutions based on final-year examinations, and Cardano & Coxygen students are to write Haskell functions to solve these exercises.
 
-Together learners and students are to code simple maths, physics simulations games based on Cardano technologies like wallets, onchain, nft tokens, tokens, and smart contracts. Code must follow professional standards: good documentations etc. 
+Together, learners and students will code simple math and physics simulation games based on Cardano technologies such as wallets, on-chain components, NFT tokens, fungible tokens, and smart contracts. The code must follow professional standards, including good documentation.
 
-Productive effort will be evaluated and credit in form of badges or prizes or recognition or trophies will be awarded!
+Productive effort will be evaluated, and credit in the form of badges, prizes, recognition, or trophies will be awarded!
 
 ---
 
