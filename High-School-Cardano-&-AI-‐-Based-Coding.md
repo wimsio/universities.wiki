@@ -172,6 +172,15 @@ This programme produces students who are:
 
 Students completing this programme will not only meet academic requirements but will also gain practical engineering skills relevant to modern technology and the global blockchain ecosystem.
 
+# 8. 🎓 To Do:
+
+High School Learners are to create content and exercises with solutions based on final year examinations and Cardano Coxygen students are to 
+write haskell functions to solve this.
+
+Together learners and students are to code simple maths, physics simulations games based on Cardano technologies like wallets, onchain, nft tokens, tokens, and smart contracts. Code must follow professional standards: good documentations etc. 
+
+Productive effort will be evaluated and credit in form of badges or prizes or recognition or trophies will be awarded!
+
 ---
 
 South African President - on blockchain & 4IR technologies
