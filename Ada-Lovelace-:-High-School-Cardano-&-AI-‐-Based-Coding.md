@@ -1,6 +1,7 @@
 
 <img width="640" height="441" alt="image" src="https://github.com/user-attachments/assets/3cbc9846-ac3d-4d0c-acce-a0eb36b250ad" />
 
+## Fun with Coding Maths & Physics Games - Haskell
 
 # 📘 Coxygen Global Pty Ltd By Bernard Sibanda(CTO) 5 May 2026
 
