@@ -38,6 +38,21 @@ Created interesting open source games from what they learn and share with peers.
 
 In summary, this programme is designed to build a strong foundation for future engineering and computational careers.
 
+E.g. 
+
+```
+--f(x) = x + 6
+
+add :: Int -> Int
+add x = x + 6
+
+main::IO()
+main = do
+  putStrLn "Is it true that if x = 89 then the answer will be 100?"
+  let answer = add 89
+  print $ answer == 100
+```
+
 # 2. 🎯 Programme Overview
 
 This programme is designed as a four-year high school track, with an optional three-year version (by combining Years 1 and 2) to accommodate systems such as the South African high school structure. 
