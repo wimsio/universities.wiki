@@ -7,9 +7,9 @@ Who is Ada Lovelace? She was a brilliant Mathematician who was the first compute
 
 What is Haskell? It is the most "Maths oriented" and Logic based programming language used by Cardano since 2016. Check this: [The Haskell Road to Logic, Maths and Programming](https://staff.fnwi.uva.nl/d.j.n.vaneijck2/courses/14/fsa/lab/volume4ne1and2.pdf)
 
-# 📘 Coxygen Global Pty Ltd By Bernard Sibanda(CTO) 5 May 2026
+### 📘 Coxygen Global Pty Ltd By Bernard Sibanda(CTO) 5 May 2026
 
-## 🌍 High School Cardano & AI - Based Coding Programme
+### 🌍 High School Cardano & AI - Based Coding Programme
 
 ### 🧠 Maths → Physics → Cardano (Haskell, Logic, Verification, and Plutus)
 
