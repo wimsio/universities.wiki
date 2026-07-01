@@ -1,6 +1,6 @@
 # Cardano: A Structured Overview of the Protocol
 
-### South African Commercial training tutorial with Aiken, Plutus Haskell, Lucid, JavaScript, HTML, CSS, PHP, and MySQL
+### Tutorial with Aiken, Plutus Haskell, Lucid, JavaScript, HTML, CSS, PHP, and MySQL
 
 ## Table of Contents
 
