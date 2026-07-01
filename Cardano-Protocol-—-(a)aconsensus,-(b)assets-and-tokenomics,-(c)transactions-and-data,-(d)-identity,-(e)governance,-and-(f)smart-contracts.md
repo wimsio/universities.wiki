@@ -1509,6 +1509,8 @@ The safe design is this:
 6. The learner later presents the credential to an employer.
 7. The employer hashes the presented credential and checks whether the hash matches the on-chain proof.
 
+## 21.2 Formal Methods - 'are mathematically rigorous techniques for the specification, development, analysis, and verification of software and hardware systems.'(Wikipedia)
+
 ## 22.2 Example credential JSON kept off-chain
 
 ```json
@@ -2668,3 +2670,4 @@ The most important development lesson is this: the blockchain should settle valu
 1. [[Aiken Language Tour - Validators](https://aiken-lang.org/language-tour/validators)](https://aiken-lang.org/language-tour/validators)
 1. [[Cardano Docs - Stake Pool Keys and Certificates](https://docs.cardano.org/stake-pool-operators/creating-keys-and-certificates)](https://docs.cardano.org/stake-pool-operators/creating-keys-and-certificates)
 1. [[CIP-1694 On-chain Governance](https://github.com/cardano-foundation/CIPs/blob/master/CIP-1694/README.md)](https://github.com/cardano-foundation/CIPs/blob/master/CIP-1694/README.md)
+1. [[Formal Methods](https://en.wikipedia.org/wiki/Formal_methods)](https://en.wikipedia.org/wiki/Formal_methods)
