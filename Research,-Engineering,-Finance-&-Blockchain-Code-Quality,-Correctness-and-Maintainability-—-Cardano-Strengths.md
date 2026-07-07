@@ -19,8 +19,7 @@
 17. [Conclusion](#17--conclusion)
 18. [Glossary of Terms](#18--glossary-of-terms)
 19. [References](#19--references)
-
-
+20. [Appendix](#20--appendix)
 
 ## 1. 🚀 Why does code quality matter now?
 
@@ -736,7 +735,7 @@ A validator is smart contract code that decides whether a transaction is allowed
 
 [23] Stray et al., **“Developer Productivity With and Without GitHub Copilot: A Longitudinal Mixed-Methods Case Study.”** arXiv, 2025. Accessed 7 July 2026. https://arxiv.org/abs/2509.20353
 
-### Appendix 
+## 20.Appendix 
 
 # 💻 Code Examples Appendix [S1] 
 
