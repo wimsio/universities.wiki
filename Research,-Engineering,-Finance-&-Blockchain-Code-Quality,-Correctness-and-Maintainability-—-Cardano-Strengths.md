@@ -106,7 +106,7 @@ This is important because Haskell’s mathematical design supports a style of pr
 
 ### Question: Is Haskell “better” than languages like PHP, JavaScript, or Python?
 
-No language is better for every purpose. PHP, JavaScript, Python, Java, Rust, Go, and Haskell all have valid uses. PHP is practical for shared hosting and web development. JavaScript is essential for web interfaces. Python dominates many AI and data science workflows. Rust is excellent for memory-safe systems programming. Haskell is especially valuable where correctness, mathematical reasoning, strong types, refactoring safety, and pure functional design matter.
+No language is better for every purpose. PHP, JavaScript, Python, Java, Rust, Go, and Haskell all have valid uses. PHP is practical for shared hosting and web development. JavaScript is essential for web interfaces. Python dominates many AI and data science workflows. Rust is excellent for memory-safe systems programming. Haskell is especially valuable where correctness, mathematical reasoning, strong types, refactoring safety, and pure functional design matter. Study the example code in the Appendix below[S1].
 
 ### Question: What are Haskell’s strengths?
 
@@ -735,3 +735,183 @@ A validator is smart contract code that decides whether a transaction is allowed
 [22] Annenkov and Elsman, **“Certified Compilation of Financial Contracts.”** arXiv, 2021. Accessed 7 July 2026. https://arxiv.org/abs/2108.03076
 
 [23] Stray et al., **“Developer Productivity With and Without GitHub Copilot: A Longitudinal Mixed-Methods Case Study.”** arXiv, 2025. Accessed 7 July 2026. https://arxiv.org/abs/2509.20353
+
+### Appendix 
+
+# 💻 Code Examples Appendix [S1] 
+
+This appendix contains the code examples used in the article **“Research, Engineering, Finance & Blockchain Code Quality, Correctness and Maintainability — Cardano Strengths.”**
+
+## 1. PHP cosine distance
+
+```php
+<?php
+
+function cosine_distance(array $a, array $b): float
+{
+    $n = min(count($a), count($b));
+
+    if ($n === 0) {
+        return 1.0;
+    }
+
+    $dot = 0.0;
+    $aa  = 0.0;
+    $bb  = 0.0;
+
+    for ($i = 0; $i < $n; $i++) {
+        $x = (float) $a[$i];
+        $y = (float) $b[$i];
+
+        $dot += $x * $y;
+        $aa  += $x * $x;
+        $bb  += $y * $y;
+    }
+
+    if ($aa <= 0.0 || $bb <= 0.0) {
+        return 1.0;
+    }
+
+    return 1.0 - ($dot / (sqrt($aa) * sqrt($bb)));
+}
+```
+
+## 2. Haskell cosine distance
+
+```haskell
+module CosineDistance where
+
+import Data.List (foldl')
+
+cosineDistance :: [Double] -> [Double] -> Double
+cosineDistance xs ys
+  | null pairs        = 1.0
+  | aa <= 0 || bb <= 0 = 1.0
+  | otherwise         = 1.0 - (dot / (sqrt aa * sqrt bb))
+  where
+    pairs :: [(Double, Double)]
+    pairs = zip xs ys
+
+    step :: (Double, Double, Double) -> (Double, Double) -> (Double, Double, Double)
+    step (d, sa, sb) (x, y) =
+      (d + x * y, sa + x * x, sb + y * y)
+
+    (dot, aa, bb) = foldl' step (0.0, 0.0, 0.0) pairs
+```
+
+## 3. QuickCheck property for cosine distance bounds
+
+```haskell
+module CosineDistanceSpec where
+
+import Test.QuickCheck
+import CosineDistance (cosineDistance)
+
+nonZero :: [Double] -> Bool
+nonZero xs = any (/= 0.0) xs
+
+finiteList :: [Double] -> Bool
+finiteList = all (\x -> not (isNaN x) && not (isInfinite x))
+
+prop_cosineDistanceBounds :: [Double] -> [Double] -> Property
+prop_cosineDistanceBounds xs ys =
+  let pairs = zip xs ys
+      xs'   = map fst pairs
+      ys'   = map snd pairs
+      d     = cosineDistance xs ys
+      eps   = 1.0e-9
+  in not (null pairs)
+     && nonZero xs'
+     && nonZero ys'
+     && finiteList xs'
+     && finiteList ys'
+     ==> d >= (0.0 - eps) && d <= (2.0 + eps)
+```
+
+## 4. Safer money types in Haskell
+
+```haskell
+module Money where
+
+newtype Lovelace = Lovelace Integer
+  deriving (Eq, Ord, Show)
+
+mkLovelace :: Integer -> Maybe Lovelace
+mkLovelace n
+  | n >= 0    = Just (Lovelace n)
+  | otherwise = Nothing
+
+addLovelace :: Lovelace -> Lovelace -> Lovelace
+addLovelace (Lovelace a) (Lovelace b) =
+  Lovelace (a + b)
+
+subtractLovelace :: Lovelace -> Lovelace -> Maybe Lovelace
+subtractLovelace (Lovelace a) (Lovelace b)
+  | a >= b    = Just (Lovelace (a - b))
+  | otherwise = Nothing
+```
+
+## 5. Simplified Plutus-style escrow validator pattern
+
+```haskell
+{-# LANGUAGE DataKinds #-}
+{-# LANGUAGE NoImplicitPrelude #-}
+{-# LANGUAGE TemplateHaskell #-}
+
+module EscrowValidator where
+
+import PlutusTx
+import PlutusTx.Prelude
+import Plutus.V2.Ledger.Api
+import Plutus.V2.Ledger.Contexts
+
+data EscrowDatum = EscrowDatum
+  { clientPkh     :: PubKeyHash
+  , freelancerPkh :: PubKeyHash
+  , deadline      :: POSIXTime
+  }
+
+data EscrowRedeemer
+  = ClientAccepts
+  | ClientRejects
+  | FreelancerCancels
+
+PlutusTx.unstableMakeIsData ''EscrowDatum
+PlutusTx.unstableMakeIsData ''EscrowRedeemer
+
+{-# INLINABLE mkEscrowValidator #-}
+mkEscrowValidator :: EscrowDatum -> EscrowRedeemer -> ScriptContext -> Bool
+mkEscrowValidator dat red ctx =
+  case red of
+    ClientAccepts ->
+      traceIfFalse "client signature missing" signedByClient
+
+    ClientRejects ->
+      traceIfFalse "client signature missing" signedByClient
+
+    FreelancerCancels ->
+      traceIfFalse "deadline not reached" deadlineReached
+      && traceIfFalse "freelancer signature missing" signedByFreelancer
+  where
+    info :: TxInfo
+    info = scriptContextTxInfo ctx
+
+    signedByClient :: Bool
+    signedByClient = txSignedBy info (clientPkh dat)
+
+    signedByFreelancer :: Bool
+    signedByFreelancer = txSignedBy info (freelancerPkh dat)
+
+    deadlineReached :: Bool
+    deadlineReached = contains (from (deadline dat)) (txInfoValidRange info)
+```
+
+## 6. LiquidHaskell non-negative integer example
+
+```haskell
+{-@ type Nat = {v:Int | 0 <= v} @-}
+
+{-@ addNat :: Nat -> Nat -> Nat @-}
+addNat :: Int -> Int -> Int
+addNat x y = x + y
+```
