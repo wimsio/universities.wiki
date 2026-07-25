@@ -1,8 +1,5 @@
-# Haskell Codebase for Web, Android and iOS
-
 <img width="455" height="328" alt="image" src="https://github.com/user-attachments/assets/bf6d1f70-0d07-4a3a-ac03-6a8fc0e54c47" />
 <img width="455" height="328" alt="image" src="https://github.com/user-attachments/assets/74ac8353-e035-4e80-95ec-dd38730e99f2" />
-
 
 ## Building Cross-Platform Applications with Miso and Lynx
 
