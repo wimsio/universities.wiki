@@ -5,6 +5,7 @@
 **Developer:** Bernard Sibanda
 **Project:** Coxy Wallet / Coxy Financial Platform  
 **Source specification:** [Coxy Product Specification](https://github.com/wimsio/universities/wiki/Coxy-Product-Specification)  
+
 **Licence:** MIT License for Coxy application code, subject to third-party component licences  
 **Roadmap horizon:** August 2026 through 2030 and continuous expansion thereafter  
 **Delivery model:** Capability-gated, security-gated, evidence-driven, modular, and partner-aware  
