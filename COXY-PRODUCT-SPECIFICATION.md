@@ -133,16 +133,21 @@ flowchart TB
     AI -.-> P
 ```
 
-| Mode | Product purpose | Required capabilities |
-||||
-| **Silver** | Silver gives students and new users a simple Cardano wallet and an educational environment. It deliberately hides unnecessary complexity while still using production-quality wallet security. | Coxy-managed Cardano wallet, recovery, ADA and native assets, minting where currently supported, transactions, staking basics, learning content, transaction explanations, AI assistance, and AI-supported warnings. |
-| **Gold** | Gold serves experienced Cardano users and users who already hold funds in another compatible wallet or hardware device. | Everything in Silver, advanced Cardano controls, CIP-30 provider support, external CIP-30 wallet connections, capability negotiation, hardware signer adapters such as Trezor, governance support, advanced dApp use, advanced transaction inspection, and multiple account/session handling. |
-| **Diamond** | Diamond serves business, identity, RWA, regulated-asset, and privacy-oriented use cases. | Everything in Gold, CIP-0170 identity, KERI/KEL/ACDC, credential verification, optional vLEI, KYC/AML adapters, policy engine, CIP-113 programmable-asset support behind maturity gates, RWA controls, Midnight privacy adapters, selective disclosure, and business identity workflows. |
-| **Platinum** | Platinum is the global financial mode. It combines Coxy's identity and policy system with multiple chains, stablecoins, fiat and institutional integrations. | Everything in Diamond, Bitcoin/Ethereum and future chain adapters, stablecoin services, fiat accounts through licensed providers, FX, cross-border remittances, settlement routing, bank integration, Travel Rule support, reconciliation, RealFi adapters, treasury features, liquidity/routing services, and global portfolio views. |
-
-A stablecoin is not restricted to Platinum merely because advanced stablecoin services are a Platinum capability. Gold must already recognize and transfer Cardano stablecoins in the same way that it recognizes other supported Cardano assets. Diamond adds compliance-aware and programmable stablecoin/RWA workflows. Platinum adds cross-chain stablecoin holdings, fiat conversion, payments, treasury, settlement, and remittance routing.
 
 
+
+| Mode | Product Purpose | Required Capabilities |
+|------|------------------|----------------------|
+| **🥈 Silver** | Silver gives students and new users a simple Cardano wallet and an educational environment. It deliberately hides unnecessary complexity while still using production-quality wallet security. | Coxy-managed Cardano wallet, recovery, ADA and native assets, minting where currently supported, transactions, staking basics, learning content, transaction explanations, AI assistance, and AI-supported security warnings. |
+| **🥇 Gold** | Gold serves experienced Cardano users and users who already hold funds in another compatible wallet or hardware device. It extends the simple Silver experience with professional Cardano functionality while allowing users to retain control of assets held in external wallets. | Everything in Silver, advanced Cardano controls, CIP-30 provider support, external CIP-30 wallet connections, wallet capability negotiation, hardware signer adapters such as Trezor, governance support, advanced dApp use, advanced transaction inspection, and multiple account and wallet-session handling. |
+| **💎 Diamond** | Diamond serves business, identity, Real-World Asset (RWA), regulated-asset, compliance, and privacy-oriented use cases. It builds on Gold without replacing the underlying wallet architecture and adds identity, policy, programmable-asset, and privacy capabilities as independently controlled modules. | Everything in Gold, CIP-0170 identity, KERI, KEL, ACDC, credential verification, optional vLEI support, KYC and AML provider adapters, the shared Coxy Policy Engine, CIP-113 programmable-asset support behind appropriate maturity and security gates, RWA controls, Midnight privacy adapters, selective disclosure, and business identity workflows. |
+| **🏆 Platinum** | Platinum is Coxy's global financial mode. It combines Coxy's identity, privacy, policy, compliance, and programmable-asset systems with multiple blockchain networks, stablecoins, fiat services, banking integrations, cross-border payments, RealFi, and institutional financial services. | Everything in Diamond, Bitcoin, Ethereum, and future blockchain adapters, advanced stablecoin services, fiat accounts through appropriately licensed providers, foreign exchange services, cross-border remittances, settlement routing, financial-institution and banking integrations, Travel Rule support, reconciliation, RealFi adapters, treasury features, liquidity and routing services, and consolidated global portfolio views. |
+
+**Important stablecoin architecture note:** Stablecoins are not restricted to Platinum merely because advanced stablecoin services are a Platinum capability. Gold must already recognize, display, receive, and transfer supported Cardano stablecoins in the same way that it handles other supported Cardano assets.
+
+Diamond extends stablecoin functionality with identity-aware, compliance-aware, privacy-aware, programmable, and RWA-oriented workflows. This can include credential requirements, KYC and AML policy checks, programmable transfer rules, selective disclosure, issuer controls, and other regulated-asset functionality.
+
+Platinum adds the global financial layer. This includes cross-chain stablecoin holdings, fiat conversion, foreign exchange, payments, treasury management, settlement routing, banking integration, liquidity management, and domestic or cross-border remittance services.
 
 # 4. 🏗️ Platform Architecture
 
@@ -445,8 +450,9 @@ The root `shared/` directory must remain deliberately small. It is not a place f
 
 The following catalogue defines the intended ownership boundary for the principal modules. Every listed module uses the standard atomic directory layout from Section 5 even when a particular subdirectory is intentionally empty. For example, `banking/onchain/README.md` explicitly states that banking has no direct on-chain contract rather than omitting the directory and leaving future developers unsure whether it was forgotten.
 
+
 | Module | Modes | Atomic responsibility |
-||||
+|--------|-------|----------------------|
 | `wallet-core` | Silver+ | This module owns Coxy-managed wallet creation, restoration, encrypted client storage, account discovery, lock/unlock state, and public account information. It never contains Identity, banking, RWA, AI, or external-wallet business logic. |
 | `wallet-session` | Silver+ | This module owns the normalized session contract used by every feature that needs wallet state or a signing request. It isolates higher-level modules from whether the signer is Coxy, an external CIP-30 wallet, or a hardware-backed account. |
 | `portfolio` | Silver+ | This module aggregates normalized balances and positions from chain, stablecoin, RWA, and financial adapters. It does not sign transactions or directly query arbitrary third-party services; it consumes provider contracts and cached projections. |
@@ -1681,24 +1687,24 @@ Coxy maintains runbooks for compromised release keys, malicious dependency disco
 The full four-mode vision is a multi-disciplinary programme. The following roles do not all need to be full-time at once, but every responsibility requires a named owner before its module enters production.
 
 | Resource | Responsibility |
-|||
-| **Product lead** | The product lead owns mode definitions, customer journeys, release scope, partner requirements, and the boundary between educational and advanced capabilities. |
-| **Architecture lead** | The architecture lead enforces module contracts, dependency direction, shared-core stability, versioning, and architecture decision records. |
-| **Cardano wallet engineers** | These engineers own key derivation, transaction construction, staking/governance, CIP-30, metadata, native assets, provider integration, and Cardano regression tests. |
-| **Browser-extension engineers** | These engineers own Manifest V3, content/injected/service-worker boundaries, permissions, signing approvals, extension updates, and dApp security. |
-| **Vanilla web engineers** | These engineers build HTML/CSS/JavaScript interfaces and Web Components for the four modes without introducing a large application framework. |
-| **PHP backend engineers** | These engineers own APIs, provider adapters, authorization, background jobs, reconciliation, and server-side validation. |
-| **MySQL/data engineer** | This engineer owns schema design, indexes, migrations, backup/restore, replicas, archival, and query performance. |
-| **On-chain engineers** | These engineers own Cardano validators/minting policies and future chain-specific contract artifacts, formal properties, and audit remediation. |
-| **Identity/KERI engineers** | These engineers own KERI client integration, KEL discovery, ACDC credentials, trust roots, CIP-0170, and vLEI interoperability. |
-| **Privacy engineer** | This engineer owns the Midnight adapter, proof/disclosure workflows, privacy threat model, and boundary between public and private data. |
-| **Security engineers** | These engineers own vault review, secure coding, cryptographic review, threat models, CI security checks, penetration testing coordination, and incident response. |
-| **QA/test engineers** | These engineers own regression, integration, property, end-to-end, failure-injection, compatibility, and release acceptance testing. |
-| **DevOps/SRE** | These engineers own CI/CD, environments, secret management, monitoring, backups, provider health, failover, release infrastructure, and disaster recovery. |
-| **Compliance/legal specialists** | These specialists map KYC/AML/CFT, sanctions, Travel Rule, privacy, consumer disclosure, RWA, banking, and remittance requirements to actual jurisdictions and partner responsibilities. |
-| **Financial-integration engineers** | These engineers own bank, AD/ADLA, PSP, CASP, FX, remittance, liquidity, ISO 20022 mapping, and reconciliation adapters. |
-| **AI engineers** | These engineers own the Assistant/Guardian model gateway, redaction, evaluation, prompt-injection defenses, deterministic-rule integration, and model monitoring. |
-| **UX/content specialists** | These specialists preserve Silver simplicity, create advanced disclosures, explain issuer powers, and ensure financial/identity workflows are understandable. |
+|----------|----------------|
+| Product lead | The product lead owns mode definitions, customer journeys, release scope, partner requirements, and the boundary between educational and advanced capabilities. |
+| Architecture lead | The architecture lead enforces module contracts, dependency direction, shared-core stability, versioning, and architecture decision records. |
+| Cardano wallet engineers | These engineers own key derivation, transaction construction, staking/governance, CIP-30, metadata, native assets, provider integration, and Cardano regression tests. |
+| Browser-extension engineers | These engineers own Manifest V3, content/injected/service-worker boundaries, permissions, signing approvals, extension updates, and dApp security. |
+| Vanilla web engineers | These engineers build HTML/CSS/JavaScript interfaces and Web Components for the four modes without introducing a large application framework. |
+| PHP backend engineers | These engineers own APIs, provider adapters, authorization, background jobs, reconciliation, and server-side validation. |
+| MySQL/data engineer | This engineer owns schema design, indexes, migrations, backup/restore, replicas, archival, and query performance. |
+| On-chain engineers | These engineers own Cardano validators/minting policies and future chain-specific contract artifacts, formal properties, and audit remediation. |
+| Identity/KERI engineers | These engineers own KERI client integration, KEL discovery, ACDC credentials, trust roots, CIP-0170, and vLEI interoperability. |
+| Privacy engineer | This engineer owns the Midnight adapter, proof/disclosure workflows, privacy threat model, and boundary between public and private data. |
+| Security engineers | These engineers own vault review, secure coding, cryptographic review, threat models, CI security checks, penetration testing coordination, and incident response. |
+| QA/test engineers | These engineers own regression, integration, property, end-to-end, failure-injection, compatibility, and release acceptance testing. |
+| DevOps/SRE | These engineers own CI/CD, environments, secret management, monitoring, backups, provider health, failover, release infrastructure, and disaster recovery. |
+| Compliance/legal specialists | These specialists map KYC/AML/CFT, sanctions, Travel Rule, privacy, consumer disclosure, RWA, banking, and remittance requirements to actual jurisdictions and partner responsibilities. |
+| Financial-integration engineers | These engineers own bank, AD/ADLA, PSP, CASP, FX, remittance, liquidity, ISO 20022 mapping, and reconciliation adapters. |
+| AI engineers | These engineers own the Assistant/Guardian model gateway, redaction, evaluation, prompt-injection defenses, deterministic-rule integration, and model monitoring. |
+| UX/content specialists | These specialists preserve Silver simplicity, create advanced disclosures, explain issuer powers, and ensure financial/identity workflows are understandable. |
 
 ## 30.1 Infrastructure resources
 
@@ -1849,6 +1855,7 @@ The Coxy application code should be released under the MIT License unless a spec
 The root repository should contain the following standard notice:
 
 ```text
+
 MIT License
 
 Copyright (c) 2026 Coxy contributors
@@ -1871,10 +1878,6 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
-
-A `THIRD_PARTY_NOTICES.md` file should list third-party components and their licences. This is particularly important for identity, cryptography, hardware-wallet, blockchain, and testing dependencies.
-
-
 
 # 36. 📚 Glossary
 
@@ -2107,7 +2110,6 @@ https://www.bis.org/cpmi/publ/d230.htm
 
 **[S19] BIS/CPMI — Building Block 15: Harmonising API protocols for data exchange**  
 https://www.bis.org/cpmi/cross_border/bb15.htm
-
 
 
 ## Closing Product Statement
