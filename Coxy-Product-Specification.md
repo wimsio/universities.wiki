@@ -1,5 +1,5 @@
 
-<img width="1753" height="757" alt="image" src="https://github.com/user-attachments/assets/0f1e7ae8-6198-469e-88b9-7971d8b4d3c3" />
+<img width="1753" height="500" alt="image" src="https://github.com/user-attachments/assets/0f1e7ae8-6198-469e-88b9-7971d8b4d3c3" />
 
 
 **Document type:** Product, architecture, engineering, security, integration, and delivery specification  
@@ -112,28 +112,10 @@ AI may explain, summarize, detect unusual patterns, classify risks, recommend ac
 Threat modeling, test vectors, dependency review, logging, audit trails, reproducible builds, penetration testing, contract auditing, recovery testing, and incident response are not end-stage tasks. Every module definition includes security and testing obligations from the beginning.
 
 
-
 # 3. 🏅 Four Coxy Modes
 
-```mermaid
-flowchart TB
-    AI["🤖 AI Assistant + AI Guardian"]
-    S["🥈 Silver<br/>Training + New Users"]
-    G["🥇 Gold<br/>Professional Cardano + External Wallets + Hardware Signers"]
-    D["💎 Diamond<br/>Identity + Compliance + Programmable Assets + Privacy"]
-    P["🏆 Platinum<br/>Global Finance + Multi-Chain + Stablecoins + Banking + Remittances + RealFi"]
 
-    S --> G
-    G --> D
-    D --> P
-
-    AI -.-> S
-    AI -.-> G
-    AI -.-> D
-    AI -.-> P
-```
-
-
+<img width="576" height="797" alt="3" src="https://github.com/user-attachments/assets/b2d06b36-59a9-4eaf-83cc-dd4155f82dc8" />
 
 
 | Mode | Product Purpose | Required Capabilities |
@@ -153,52 +135,15 @@ Platinum adds the global financial layer. This includes cross-chain stablecoin h
 
 ## 4.1 High-level architecture
 
-```mermaid
-flowchart TB
-    UI["Coxy User Experience\nSilver | Gold | Diamond | Platinum"]
-    AI["AI Layer\nAssistant | Guardian"]
-    MM["Mode Manager + Feature Flags"]
-    CORE["Shared Coxy Core\nSession | Portfolio | Tx Plan | Events | Policy | Audit"]
-    MODS["Atomic Add-ons\nIdentity | Programmable Assets | Privacy | RWA | Banking | Remittance | RealFi"]
-    WAL["Wallet Session Layer\nCoxy Native | CIP-30 External"]
-    SIGN["Signer Layer\nCoxy Vault | Hardware | External Wallet"]
-    CHAIN["Chain Router\nCardano | Midnight | Bitcoin | Ethereum | Future"]
-    FIN["Financial Provider Layer\nBanks | AD/ADLA | FX | Remittance | Stablecoin | Liquidity"]
-    DATA["Module-Owned MySQL + Indexes + Caches"]
-    NET["Blockchain Networks + Financial Networks"]
-
-    UI --> MM
-    AI --> CORE
-    MM --> CORE
-    CORE --> MODS
-    CORE --> WAL
-    WAL --> SIGN
-    MODS --> CHAIN
-    MODS --> FIN
-    CORE --> DATA
-    CHAIN --> NET
-    FIN --> NET
-```
+<img width="846" height="753" alt="4 1" src="https://github.com/user-attachments/assets/64b04990-a3d3-4a43-ba13-214605a3278e" />
 
 ## 4.2 Required security zones
 
 Coxy must maintain explicit security zones rather than storing every sensitive capability in a single vault.
 
-```mermaid
-flowchart LR
-    Z1["Zone 1\nCoxy Cardano Vault\nSeed + Cardano keys"]
-    Z2["Zone 2\nExternal Wallet Session\nNo external private keys"]
-    Z3["Zone 3\nIdentity Vault\nKERI client secrets"]
-    Z4["Zone 4\nIssuer Administration\nMint/freeze/seize authority"]
-    Z5["Zone 5\nBanking Credentials\nProvider tokens + consent"]
-    Z6["Zone 6\nAI Context\nRedacted non-secret data only"]
 
-    Z1 -. "capability only" .-> Z6
-    Z2 -. "public/session data" .-> Z6
-    Z3 -. "verification result only" .-> Z6
-    Z4 -. "policy status only" .-> Z6
-    Z5 -. "redacted status only" .-> Z6
-```
+<img width="784" height="758" alt="4 2" src="https://github.com/user-attachments/assets/cf6740a8-1912-4627-bb42-dd3436f6f567" />
+
 
 The zones can cooperate, but secrets do not cross them. For example, the Identity module may request a Cardano transaction signature from a WalletSession, but it does not receive the Cardano seed. The remittance module may receive a verified KYC status from the Compliance module, but it does not receive the customer's complete KYC document set unless a specific regulated workflow requires and authorizes that disclosure.
 
@@ -696,20 +641,7 @@ The extension must use Manifest V3, bundle executable code locally, minimize ext
 
 ## 9.2 Coxy as a CIP-30 consumer
 
-```mermaid
-flowchart LR
-    APP["Coxy Web App"] --> DISC["Wallet Discovery\nwindow.cardano"]
-    DISC --> L["Lace"]
-    DISC --> E["Eternl"]
-    DISC --> Y["Yoroi"]
-    DISC --> N["NuFi"]
-    DISC --> O["Other compatible provider"]
-    L --> W["Cip30WalletSession"]
-    E --> W
-    Y --> W
-    N --> W
-    O --> W
-```
+<img width="1019" height="542" alt="9 2" src="https://github.com/user-attachments/assets/d1a5d7e1-9eeb-474d-8431-3a937a79111d" />
 
 Coxy MUST NOT hard-code business logic for individual wallet brands. The connector discovers providers, validates the CIP-30 shape, negotiates extensions/capabilities, and normalizes addresses, CBOR, UTxOs, errors, network IDs, and partial-signing behavior. Wallet-specific workarounds, if unavoidable, live inside a compatibility adapter and are accompanied by integration tests.
 
@@ -749,19 +681,9 @@ The hardware module owns device discovery, connection state, compatible transact
 
 Diamond is where Coxy becomes more than a conventional Cardano wallet. It combines Gold's Cardano interoperability with verifiable digital identity, credentials, configurable compliance policy, programmable assets, real-world asset workflows, and privacy-preserving proof or disclosure mechanisms. The modules are independent but become more valuable when composed through the shared Policy Engine.
 
-```mermaid
-flowchart TB
-    ID["Identity\nCIP-0170 + KERI + ACDC"] --> POL["Coxy Policy Engine"]
-    KYC["KYC / AML / Sanctions Adapters"] --> POL
-    PRIV["Midnight / Selective Disclosure"] --> POL
-    POL --> PA["Programmable Assets\nCIP-113 Adapter"]
-    POL --> RWA["RWA Workflows"]
-    POL --> TX["Transaction Plan"]
-    TX --> SIGN["Wallet / Hardware Signer"]
-```
+<img width="912" height="483" alt="10" src="https://github.com/user-attachments/assets/0dc43431-b217-4ae7-93f1-7a12c10fe35d" />
 
 Diamond's essential design principle is that identity proves who or what is authorized, policy determines whether an operation may proceed, privacy determines which information must be disclosed, and the on-chain programmable-asset script provides authoritative enforcement when a token requires transfer-time rules. The user interface may preflight a transaction to avoid unnecessary fees, but an off-chain green check is never a substitute for on-chain enforcement where the asset's security model requires it.
-
 
 
 # 11. 🏆 Platinum Mode — Global Finance, RealFi, Multi-Chain, Stablecoins, Banking, and Remittances
@@ -772,25 +694,13 @@ Platinum must not pretend that US dollars or South African rand are cryptocurren
 
 ## 11.1 Platinum capability model
 
-```mermaid
-flowchart TB
-    P["🏆 Coxy Platinum"]
-    P --> A["Assets\nADA | BTC | ETH | Stablecoins | RWA"]
-    P --> M["Money\nZAR | USD | EUR | GBP via providers"]
-    P --> F["Finance\nRealFi | Lending | Credit | Treasury"]
-    A --> R["Settlement Router"]
-    M --> R
-    F --> R
-    R --> C["Compliance + Identity + Privacy"]
-    C --> B["Banks / AD / ADLA / PSP / CASP / FX / Remittance partners"]
-```
+<img width="933" height="618" alt="11 1" src="https://github.com/user-attachments/assets/95f722e2-6cd5-403e-bfc2-1cc4437ce403" />
 
 ## 11.2 Platinum is provider-driven
 
 Coxy should initially integrate licensed and authorized partners rather than attempting to become a bank or money-transfer operator merely because it has KYC technology. In South Africa, exchange-control matters are handled through Authorised Dealers or Authorised Dealers in foreign exchange with limited authority, and SARB's current materials describe ADLA categories that include money-remittance and independent value-transfer activities. Cross-border foreign-exchange transactions handled by these entities are reportable through the Financial Surveillance framework. [S14] [S15]
 
 The platform architecture must therefore be able to operate in multiple regulatory models. In one corridor, Coxy may provide only the technology and customer experience while a licensed provider is the regulated payment entity. In another market, a Coxy affiliate may later hold an appropriate authorization. The module contracts remain the same while the provider configuration, disclosures, limits, reporting, and legal responsibilities change by jurisdiction.
-
 
 
 # 12. 🤖 AI Assistant and AI Guardian
@@ -807,23 +717,13 @@ The Assistant receives a sanitized context object, never direct secret storage. 
 
 The Guardian combines deterministic checks with optional model-based analysis. Deterministic checks always run first and produce explainable flags. Examples include a new recipient, a transaction materially larger than recent transactions, a new dApp origin, a token with issuer seizure rights, an unknown smart contract, a changed destination after quote generation, a mismatched network, or a beneficiary created moments before a large cross-border transfer.
 
-```mermaid
-flowchart LR
-    TX["Transaction / Payment Intent"] --> D["Deterministic Rules"]
-    TX --> M["AI Pattern Analysis"]
-    D --> R["Risk Summary"]
-    M --> R
-    R --> U["User Review"]
-    U --> S["Signer / Secure Authorization"]
-```
+<img width="1314" height="209" alt="12 2" src="https://github.com/user-attachments/assets/6fd01c60-6804-4244-b8ee-8591c8d34bd5" />
 
 The AI Guardian cannot sign, approve, change the transaction, suppress a mandatory compliance check, or override a denial returned by a deterministic security or regulatory policy. If the AI system is offline, transaction signing remains available subject to deterministic security policy. AI failure must never make the wallet unusable.
 
 ## 12.3 AI module data policy
 
 The AI module stores prompt/response telemetry only when the user and deployment policy permit it. It must never persist seed phrases, private keys, raw biometric data, complete KYC documents, banking passwords, API secrets, hardware-wallet secrets, or unredacted issuer administration material. External AI providers must be accessed only through a server-side adapter with explicit data-minimization policy and tenant configuration. Coxy should be able to replace a model provider or use a local model without rewriting wallet modules.
-
-
 
 # 13. 🔐 Security Architecture
 
@@ -872,8 +772,6 @@ Every signing request must show semantic effects rather than a generic "Sign tra
 ## 13.5 Issuer administration security
 
 Mint, freeze, unfreeze, seize, forced-transfer, redemption, or policy-administration authority must not default to the same key used for ordinary consumer spending. High-value issuer functions should support multisignature, hardware signing, role credentials, dual control, policy thresholds, and an immutable audit record. The UI must clearly distinguish an ordinary transfer from an issuer administration action.
-
-
 
 # 14. 🪪 SSI, CIP-0170, KERI, ACDC, and vLEI
 
@@ -952,26 +850,7 @@ Coxy should initially act as a credential holder/presenter/verifier and integrat
 
 ## 14.5 Identity lifecycle
 
-```mermaid
-sequenceDiagram
-    participant U as User/Organisation
-    participant K as KERI/KEL
-    participant C as Coxy
-    participant B as Cardano
-    participant V as Verifier
-
-    U->>K: Create or obtain KERI AID and credential
-    C->>K: Verify KEL and credential chain
-    C->>B: Publish AUTH_BEGIN metadata
-    U->>K: Anchor digest in KEL interaction event
-    C->>B: Publish ATTEST referencing AID, digest, sequence
-    V->>B: Read CIP-0170 metadata
-    V->>K: Verify KEL anchor and authority window
-    V-->>U: Return evidence-based verification result
-    C->>B: Publish AUTH_END when authority is revoked
-```
-
-
+<img width="936" height="380" alt="14 5" src="https://github.com/user-attachments/assets/0167c3a3-8115-47f7-8a2a-9d01b5f97348" />
 
 # 15. 🪙 Programmable Assets and CIP-113
 
@@ -1029,24 +908,13 @@ The wallet must display these powers before a user accepts or purchases an asset
 
 ## 15.3 Preflight versus enforcement
 
-```mermaid
-flowchart LR
-    I["User Transfer Intent"] --> P["Coxy Preflight\nIdentity + KYC + Policy + Limits"]
-    P -->|Denied| X["Stop before signing"]
-    P -->|Allowed| T["Build programmable-token transaction"]
-    T --> S["User signs"]
-    S --> O["On-chain validator executes"]
-    O -->|Valid| C["Confirmed"]
-    O -->|Invalid| F["Ledger rejects"]
-```
+<img width="1432" height="276" alt="15 3" src="https://github.com/user-attachments/assets/505e0587-a05d-4adf-98da-9b362b253be4" />
 
 The off-chain preflight improves user experience and prevents unnecessary fees, but the on-chain validator is authoritative for rules that are part of the token's security model. Coxy must assume that a user could attempt to move an asset through another wallet.
 
 ## 15.4 Policy templates
 
 Coxy can make programmable issuance understandable through templates such as Unrestricted Programmable Token, Verified Holders, KYC Required, RWA Basic, Regulated RWA, Stablecoin Control, and Custom Policy. A template does not become a legal claim. It is a technical configuration that a qualified issuer and its legal/compliance team must approve for the intended jurisdiction.
-
-
 
 # 16. 🌑 Privacy and Midnight
 
@@ -1076,8 +944,6 @@ A high-value Diamond use case is selective compliance proof. For example, a user
 ## 16.2 Privacy rules
 
 Coxy must never publish passports, identity numbers, residential addresses, complete KYC files, complete bank statements, or other sensitive personal data to Cardano metadata. Public chains should contain cryptographic commitments, digests, attestations, identifiers, or other specifically reviewed data. Private records remain encrypted off-chain or within a privacy-preserving protocol appropriate to the use case.
-
-
 
 # 17. 🧾 KYC, AML, CFT, Sanctions, and Policy Engine
 
@@ -1141,8 +1007,6 @@ South Africa's FIC Directive 9 Travel Rule requirements for crypto-asset transfe
 
 FATF updated Recommendation 16 payment-transparency standards in June 2025 with an emphasis on standardized information in cross-border payment messages and fraud/error protections. The Coxy payment model should be designed so originator and beneficiary information, where legally required, can be attached to the regulated payment message or delivered between participating institutions without putting that information on a public blockchain. [S17]
 
-
-
 # 18. 🏠 Real-World Assets
 
 The RWA module coordinates asset metadata, issuer identity, legal-document references, programmable-asset rules, compliance policy, corporate actions, redemption, valuations, and audit evidence. It does not itself determine whether a token legally represents ownership of a particular asset. The legal wrapper, issuer agreements, custody, registries, and jurisdiction-specific enforceability remain part of the RWA product and partner design.
@@ -1167,8 +1031,6 @@ RWA Module
 
 An issuer action such as forced transfer should require an explicit authority record, role authorization, reason/reference, approval threshold, cryptographic signatures, and an audit event. The action should optionally be attested through CIP-0170 so an auditor can verify who performed the action and whether the relevant credential was valid at that time.
 
-
-
 # 19. 🌐 Multi-Chain Architecture
 
 Platinum requires a chain abstraction before Bitcoin, Ethereum, or any future network is added. Chain-specific data structures must not spread throughout the portfolio, UI, remittance, or AI modules.
@@ -1188,8 +1050,6 @@ export class ChainAdapter {
 The `cardano-chain` module is the first implementation. `midnight-privacy` can expose chain-specific operations through its own adapter. `bitcoin-chain` and `ethereum-chain` are Platinum modules. Each chain module owns address validation, fee estimation, serialization, network configuration, provider selection, confirmation semantics, and chain-specific security tests.
 
 A normalized `AssetId` must include chain, network, namespace/contract/policy, and asset identifier. A symbol such as `USDC` is not a safe unique identifier because the same symbol can exist on multiple networks or bridges.
-
-
 
 # 20. 💵 Stablecoins and Fiat
 
@@ -1213,28 +1073,13 @@ export class FiatAccountProvider {
 
 Fiat balances shown in Coxy must clearly state the responsible regulated provider and legal nature of the balance. Coxy must not display a provider's off-chain balance as if it were a self-custodied blockchain asset.
 
-
-
 # 21. 🌍 Cross-Border Remittances and Banking
 
 Cross-border remittances are a core Platinum pillar because the identity, compliance, stablecoin, multi-chain, privacy, and settlement capabilities can be composed into a single consumer experience. The architecture must nevertheless recognize that technical KYC and privacy capabilities do not remove banking, exchange-control, licensing, safeguarding, reporting, and institutional requirements.
 
 ## 21.1 Remittance user flow
 
-```mermaid
-flowchart TB
-    I["User enters amount + beneficiary"] --> Q["Quote Engine"]
-    Q --> C["Compliance Orchestrator"]
-    C --> R["Settlement Router"]
-    R --> B1["Bank/FX Rail"]
-    R --> B2["Stablecoin Rail"]
-    R --> B3["Crypto Rail"]
-    B1 --> P["Destination payout"]
-    B2 --> P
-    B3 --> P
-    P --> REC["Reconciliation + reporting"]
-    REC --> U["User status + receipt"]
-```
+<img width="545" height="766" alt="21 1" src="https://github.com/user-attachments/assets/d38f84ec-d1ab-47a0-9d2e-4e88c858a9a8" />
 
 The user sees the source amount, destination amount, FX rate, all fees, estimated arrival window, beneficiary, payment method, provider, compliance status, and any required declarations before authorizing the transfer. The settlement route may be more complex internally, but the user must never be surprised by an undisclosed conversion or intermediary fee.
 
@@ -1273,8 +1118,6 @@ The CPMI's 2026 work continues to emphasize harmonized ISO 20022 data for cross-
 
 The Banking module provides provider-neutral account linking, balance retrieval, beneficiary validation, payment initiation, payment status, consent lifecycle, and account disconnect. It never stores a customer's online-banking password. OAuth/open-banking tokens or other provider credentials must be encrypted server-side and constrained to the scopes required by the integration.
 
-
-
 # 22. 🏦 RealFi and Financial Protocol Integrations
 
 RealFi is implemented as a financial-protocol adapter rather than being built into the wallet core. The same interface can later support lending, borrowing, liquidity, credit, RWA financing, or other financial protocols without modifying the core transaction engine.
@@ -1289,8 +1132,6 @@ export class FinancialProtocolAdapter {
 ```
 
 A RealFi module must expose protocol risk, smart-contract addresses, chain, collateral terms, rates, liquidation conditions where applicable, fees, and transaction effects in a normalized format that the AI Assistant and Guardian can explain. Coxy must not turn an opaque third-party protocol call into a one-click action without meaningful user review.
-
-
 
 # 23. 🗄️ MySQL Data Architecture
 
@@ -1373,8 +1214,6 @@ CREATE TABLE audit_events (
 ```
 
 Hash chaining can make later tampering more detectable, but it is not a substitute for access control, backups, write-once archival, or an external audit anchor for high-assurance workflows.
-
-
 
 # 24. 🔌 APIs, Providers, Events, and Integration Contracts
 
