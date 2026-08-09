@@ -1,5 +1,5 @@
 
-<img width="1753" height="410" alt="image" src="https://github.com/user-attachments/assets/0f1e7ae8-6198-469e-88b9-7971d8b4d3c3" />
+<img width="1753" height="400" alt="image" src="https://github.com/user-attachments/assets/0f1e7ae8-6198-469e-88b9-7971d8b4d3c3" />
 
 
 **Document type:** Product, architecture, engineering, security, integration, and delivery specification  
