@@ -8,7 +8,8 @@
 **Company:** Coxygen Global
 **Developer:** Bernard Sibanda
 **Project:** Coxy Wallet / Coxy Financial Platform  
-**Road Map** [Road Map](https://github.com/wimsio/universities/wiki/Coxy-Product-Specification) 
+**Road Map** [Road Map](https://github.com/wimsio/universities/wiki/Coxy-Product-Specification)
+
 **Application license:** MIT License  
 **Primary implementation stack:** Vanilla JavaScript, HTML, CSS, PHP, and MySQL  
 **Architecture style:** Modular, atomic, loosely coupled, provider-driven, event-aware, security-first, and horizontally scalable  
