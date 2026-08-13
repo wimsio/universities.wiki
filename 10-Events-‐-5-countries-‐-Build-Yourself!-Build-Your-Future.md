@@ -1,8 +1,6 @@
 
 <img  alt="banner" src="https://github.com/user-attachments/assets/27588dd3-c256-4b5a-8b9c-cfbfec55b439" />
 
-# Build Yourself! Build Your Future!
-
 ## Preparations Video Guidelines:
 
 * [Why?](https://drive.google.com/file/d/168uCraU8CMtd7p01U12r9zKfw2P7g1Yj/view?usp=sharing)
