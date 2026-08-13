@@ -3,6 +3,13 @@
 
 # Build Yourself! Build Your Future!
 
+## Preparations Video Guidelines:
+
+* [Why?](https://drive.google.com/file/d/168uCraU8CMtd7p01U12r9zKfw2P7g1Yj/view?usp=sharing)
+
+* [Guidelines]( https://drive.google.com/file/d/1C_xe2XyH6olrMatIH_pjseR6WSHZUq5l/view?usp=sharing)
+
+
 <img  alt="banner-cf" src="https://github.com/user-attachments/assets/dabceddd-95c6-459d-9247-e70c1592bc41" />
 
 
