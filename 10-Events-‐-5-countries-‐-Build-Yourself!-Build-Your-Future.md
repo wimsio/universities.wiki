@@ -19,7 +19,7 @@
 
 ## Description
 
-This is an exciting, hands-on training programme focused on the latest Cardano technologies, offering participants valuable skills, practical experience, and fantastic prizes.
+This is an exciting, hands-on training programme focused on the latest Cardano technologies, offering participants valuable skills, practical experience, and fantastic prizes. Giving participants Onchain Cardano Experience to achieve Cardano Vision 2030.
 
 Cardano Videos and Music
 
