@@ -183,15 +183,8 @@ A contest is created with a fixed category.
 
 Example:
 
-| Contest                      | Accepted Entry                                |
-| - |  |
-| AI Art Contest               | Images/Artwork                                |
-| AI Music Contest             | Audio/Music                                   |
-| AI Video Contest             | Video                                         |
-| AI Movie Clip Contest        | Movie clips                                   |
-| AI Inspirational Talk        | Spoken audio/video according to contest rules |
-| AI Advertising Contest       | Advertisements                                |
-| AI Product Marketing Contest | Product marketing content                     |
+<img alt="image" src="https://github.com/user-attachments/assets/ac299892-3550-4298-b5b7-3216c66df297" />
+
 
 If the organizer creates:
 
@@ -600,24 +593,9 @@ Therefore:
 
 Example:
 
-| Criterion             |         Score |
-|  | : |
-| cPanel Hosting        |             9 |
-| MySQL                 |             8 |
-| PHP                   |            10 |
-| HTML                  |             9 |
-| CSS                   |             8 |
-| Vanilla JavaScript    |             9 |
-| Real-World Problem    |            10 |
-| Plutus                |             8 |
-| Cardano Off-Chain     |             9 |
-| Cybersecurity         |             8 |
-| Version Control       |             7 |
-| Scalable Architecture |             9 |
-| Unit Tests            |             8 |
-| Explainer Video       |            10 |
-| UI/UX                 |             9 |
-| **Total**             | **131 / 150** |
+
+<img  alt="image" src="https://github.com/user-attachments/assets/eb1c8711-110f-4ec6-90b6-53950faeed38" />
+
 
 A voter cannot submit an incomplete ballot.
 
