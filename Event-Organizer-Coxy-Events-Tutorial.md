@@ -1,5 +1,5 @@
 
-<img width="1903" height="863" alt="image" src="https://github.com/user-attachments/assets/abec77a9-209f-4b79-9f41-e3c4697d21c6" />
+<img alt="image" src="https://github.com/user-attachments/assets/abec77a9-209f-4b79-9f41-e3c4697d21c6" />
 
 
 **Coxy Events Organizer features**
