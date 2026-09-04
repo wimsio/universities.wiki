@@ -194,9 +194,11 @@ In short, the Participant role is now much more than **“RSVP and Check-in.”*
 
 The Participant workflow covers account/profile management, event discovery, RSVP, attendance, Cardano proof, personal journals, public/private media, Gallery engagement, referrals, payments, event resources, and Marketplace buying/selling. 
 
+NB: Number 1 - 4 apply to the standalone and will not be listed here.
+
 ### A. Account, Signin and Profile
 
-**1. Participant Signup**
+**4. Participant Signup**
 
 1. Open **Participant → Signup**.
 2. Complete the Coxygen/Coxy Wallet onboarding flow.
@@ -206,9 +208,7 @@ The Participant workflow covers account/profile management, event discovery, RSV
 6. Return to Coxy Events.
 7. Your Participant account becomes available for joining events.
 
-Where enabled, the older standalone Coxy Events account route may remain available for compatibility. 
-
-**2. Participant Signin**
+**5. Participant Signin**
 
 1. Open the **Participant** menu.
 2. Select **Signin**.
@@ -216,40 +216,6 @@ Where enabled, the older standalone Coxy Events account route may remain availab
 4. Enter your wallet PIN only in the Coxy Wallet authentication interface.
 5. After successful authentication, Coxy Events returns you to the Participant page or event you were trying to access.
 6. Coxy Events uses the authenticated identity without receiving your wallet private keys. 
-
-**3. Use a standalone Participant account**
-
-If your deployment still supports the compatibility account:
-
-1. Open Participant Signin.
-2. Select/use the standalone email/password option.
-3. Enter the email associated with the local Coxy Events Participant account.
-4. Enter the local Coxy Events password.
-5. Sign in.
-6. Your account continues to operate independently of the central Coxygen identity. 
-
-**4. Link a standalone account to Coxygen**
-
-1. Sign in to your existing standalone Participant account.
-2. Open **Profile**.
-3. Choose the Coxygen account-linking option.
-4. Authenticate to Coxygen using the same Primary Email.
-5. Review the linking information.
-6. Explicitly confirm the link.
-7. Coxy Events associates the existing Participant account with that central identity.
-8. Simply having the same email does not automatically link the accounts. 
-
-**5. Linked-account email 2FA**
-
-When 2FA is required:
-
-1. Sign in normally.
-2. Coxy Events emails a six-digit verification code.
-3. Open the email.
-4. Enter the code on the Coxy Events verification page.
-5. Complete verification within **10 minutes**.
-6. If necessary, use Resend after the permitted delay.
-7. Too many incorrect attempts invalidate the challenge, so request a new code if needed. 
 
 **6. Participant Profile**
 
