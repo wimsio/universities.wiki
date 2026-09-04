@@ -1,1241 +1,1181 @@
 
-<img  alt="image" src="https://github.com/user-attachments/assets/c2ec9c89-2647-44b9-9f37-cca87bccde4d" />
+<img  alt="image" src="https://github.com/user-attachments/assets/dd6bfb27-111f-425b-8b38-1ffb537add07" />
 
 
-This tutorial explains how a **Participant** can use Coxy Events from beginning to end. It is written for beginners and explains how to create an account, sign in with Coxy Wallet, discover events, join events, check in, share information, take notes, upload photos, record audio and video, buy subscriptions, sell resources, use the Marketplace, receive notifications, and preserve event memories.
+**Coxy Events Participant feature**, including the Participant dashboard, attendance, media, Gallery interaction, Cardano features, history, referrals and Marketplace.
 
-# 📚 Table of Contents
+1. **Participant Signup** — Create a Participant identity through the Coxygen/Coxy Wallet onboarding flow. The older standalone Coxy Events account path remains available for compatibility where enabled.  
 
-1. 🚀 Introduction to Coxy Events
-2. 👤 Create a Participant Account
-3. 🔐 Sign in as a Participant
-4. 🏠 Understand the Participant Dashboard
-5. 🔎 Find an Event
-6. 🎟️ View an Event
-7. ✅ Join an Event
-8. 🆔 Understand Your Participant Referral ID
-9. 🤝 Invite Other Participants
-10. 💰 Understand Referral Rewards
-11. 📅 View Events You Joined
-12. 🔢 Find Your Event Check-in Nonce
-13. 📍 Check in at an Event
-14. 📝 Take Private Event Notes
-15. 📷 Take and Share Event Photos
-16. 🎤 Record and Share Audio Clips
-17. 🎥 Record and Share Video Clips
-18. 🌍 Understand Private and Public Event Content
-19. 💬 Share Private Information
-20. 📢 Publish Public Shared Text
-21. 💳 Understand Participant Subscriptions
-22. 🎧 Buy an Audio Subscription
-23. 🎥 Buy a Video Subscription
-24. 🛒 Sell Event Resources
-25. 🛍️ Buy Resources from the Marketplace
-26. 💝 Donate ADA to an Organizer
-27. 🖼️ Use the Community Gallery
-28. 🔎 Use Community Search
-29. ⭐ Rate and Comment on an Event
-30. ❓ Send an Event Enquiry
-31. 🔔 Use Notifications
-32. 📜 View Your Event History
-33. 🔗 Link Coxy Events with Coxygen
-34. 🔐 Protect Your Wallet and Private Information
-35. ✅ Recommended Participant Workflow
-36. 📖 Glossary of Terms
+2. **Participant Signin** — Sign in from the Participant menu and return automatically to the Participant/Event flow after Coxygen/Coxy Wallet authentication. The Coxy Events bridge uses the authenticated identity without receiving wallet secrets. 
 
+3. **Optional standalone account compatibility** — Existing Participant email/password accounts can continue to work independently of Coxygen when that compatibility path is retained. 
 
+4. **Optional Coxygen account linking** — A standalone Participant can explicitly link the local Coxy Events account to a matching Coxygen Primary Email rather than having accounts silently linked by email. 
 
-# 1. 🚀 Introduction to Coxy Events
+5. **Linked-account email 2FA** — Linked accounts can require a six-digit email code on new Coxy Events logins. Codes expire after ten minutes, incorrect attempts are limited and resend is rate-limited. 
 
-Coxy Events is an event and community platform that allows Participants to discover events, join them, record attendance, share memories, communicate with other community members, and use ADA for supported payments.
+6. **Participant Profile** — Maintain Participant identity information such as name, email, country, short bio and relevant account/profile settings. Standalone accounts retain locally editable profiles. 
 
-A Participant can use Coxy Events before, during, and after an event.
+7. **Primary Email verification** — Participant identity and event operations can use verified Primary Email as a trusted event-account identity. 
 
-Before an event, you can discover events and RSVP.
+8. **Event discovery** — Browse available events from **Gallery → Browse events**. 
 
-During an event, you can check in, take notes, upload photos, record audio, record video, and communicate with other Participants.
+9. **Event search** — Search events by text and Event ID. 
 
-After an event, you can continue viewing the community Gallery, your attendance history, public memories, Shared Text, Audio/Video clips, and Marketplace resources.
+10. **Category filtering** — Browse/filter events by event category. 
 
-Coxy Events therefore allows an event community to continue existing after the physical event has finished.
+11. **Country, month and year filtering** — Public browsing supports Event ID, country, category, month, year and search filters. 
 
+12. **Related events** — Participants can discover events related by category rather than only browsing the full event list. 
 
+13. **View Event** — Open a full public event page with the Organizer, date, time, location and other event information.
 
-# 2. 👤 Create a Participant Account
+14. **Join Event / RSVP** — Join from a public event card or event page. If authentication is required, the Participant is returned to the original event after Signup/Signin. 
 
-Open Coxy Events and select:
+15. **In-person / online / hybrid RSVP** — Hybrid events allow the Participant to select the supported attendance format while joining. 
 
-**Participant**
+16. **Private online meeting access** — Verified Participants who RSVP to an online/hybrid event can receive the private event link without exposing it through public event discovery. 
 
-If you do not already have an account, select the Participant signup option.
+17. **My Events** — Participant History shows the events the user has joined and their RSVP state.
 
-Enter the requested information.
+18. **Opt out** — A Participant can withdraw from a joined event before attendance without deleting historical attendance that may already exist. 
 
-This may include your name, surname, email address, country, and other profile information.
+19. **Who joined** — View the permitted names of other Participants who joined the same event. The History/event card exposes this as a dedicated action. 
 
-Use an email address that you can access.
+20. **Participant ID** — Joined-event records can display the Participant's event/account identifier alongside the RSVP.
 
-Your registration email is important because private information can be shared directly with your account using that email address.
+21. **Attendance history** — Keep a record of past events attended rather than losing the event after it has finished. 
 
-After registration, complete any required verification steps.
+22. **Event Check-in** — A joined Participant can Check in during the permitted event window. Current attendance rules use the event date/time and Organizer access configuration. 
 
+23. **Two-hour Check-in window** — The established event rules open normal Check-in around two hours before the scheduled start on the event's local date. 
 
+24. **Venue nonce support** — Event attendance can use the Organizer's rotating six-digit venue nonce. The Participant menu also exposes the Participant nonce view where the Organizer has enabled it. 
 
-# 3. 🔐 Sign in as a Participant
+25. **Optional GPS evidence** — Location can be captured during attendance, but GPS denial, missing GPS or being outside the reference radius does not automatically block an otherwise valid Check-in. 
 
-Coxy Events provides a fast Coxy Wallet sign-in option.
+26. **Check-in attendance photo** — Capture/upload attendance evidence during Check-in.
 
-Select:
+27. **Check-in photo privacy** — A signed-in Participant can keep their attendance image Private or make it Public in **Gallery → Attendees**. 
 
-**Participant → Sign in**
+28. **Replace Check-in photo** — Participants can replace their own Check-in photo later. 
 
-You will see:
+29. **Public → Private attendance-photo switch** — A Participant can withdraw public visibility from their own attendance image. Organizer moderation remains authoritative for images an Organizer has explicitly hidden. 
 
-**Sign in with Coxy Wallet**
+30. **Check-out** — Record when the Participant leaves the event and calculate attendance duration. 
 
-Enter your **7-digit Coxy Wallet PIN**.
+31. **Automatic missed Check-out handling** — Where configured, an attendance session can be finalized at the event deadline when the Participant does not manually Check out. 
 
-Coxy Events uses your Coxy Wallet account to provide a convenient sign-in experience and ADA payment functionality.
+32. **Gatekeeper-assisted Check-in** — A Gatekeeper can Check in an eligible Participant who does not have a suitable smartphone/device while preserving that Participant's attendance record. 
 
-You may also have another Participant authentication method available depending on your account configuration.
+33. **Onchain Check-in** — A signed-in Participant can use the Cardano-enabled Check-in flow where enabled. Coxy Events saves attendance evidence first and wallet signing occurs through Coxy Wallet. 
 
-After a successful sign-in, you are taken to the Participant Dashboard.
+34. **Two Clock-in Proof Tokens** — The current Preprod proof flow can mint exactly **2 Clock-in Proof Tokens** into the Participant wallet. 
 
+35. **Onchain Check-out** — Cardano-enabled Check-out can record a wallet-signed proof transaction as well as attendance duration. 
 
+36. **Two Clock-out Proof Tokens** — The current Preprod proof flow can mint exactly **2 Clock-out Proof Tokens**. 
 
-# 4. 🏠 Understand the Participant Dashboard
+37. **Attendance NFT path** — The existing Attendance NFT functionality remains separate from the newer Clock-in/Clock-out proof-token workflow; one does not simply overwrite the other. 
 
-The Participant Dashboard is your main starting point.
+38. **Coxy Contest integration** — A successful unique Onchain attendance transaction can qualify for the normal Contest transaction points when a Coxy Contest round is active. 
 
-From here, you can find events, view events you joined, see event-related information, access your profile, open your history, and use Participant community features.
+39. **Wallet-secret isolation** — Coxy Events does not receive the Participant's seed phrase, mnemonic or private keys when Cardano transactions are approved. 
 
-The top menu provides access to areas such as:
+40. **Event Notes / Journal** — Keep event-specific personal notes rather than mixing them with public social content. 
 
-**Participant**
+41. **Event Photos** — Upload Participant event-memory photographs with the available Private/Public visibility options.
 
-**Gallery**
+42. **Public Participant Photos** — Publish event photographs into **Gallery → Public**, distinct from attendance evidence. 
 
-Depending on your account and enabled features, the Participant menu can include options such as:
+43. **Private Participant Photos** — Keep personal/event-memory photos private rather than publishing them into Gallery.
 
-* Update profile.
-* Past events attended.
-* Search event.
-* Filter events by category.
-* Related events.
-* View Event.
-* Join an event.
-* Referral credits.
-* Venue nonce.
-* Check-in.
-* Event Notes, Photos, Audio & Video.
-* Shared information.
-* Rate and comment.
-* Enquire about an event.
-* View Gallery.
-* Subscriptions & sales.
+44. **Update own public photo** — A Participant can replace their own public photo while retaining the same Event ID and uploader identity. 
 
-The top navigation also provides:
+45. **Remove own public photo** — Remove a Participant-owned image from the Coxy Events Public Gallery. Server-side ownership checks prevent one Participant from deleting another Participant's media. 
 
-**Back**
+46. **Shared Text** — Publish event-scoped text publicly or keep text private. Public posts identify the Participant who shared them. 
 
-**Home**
+47. **Private Shared Information** — Private Participant information remains available only to the Participant/authorized sharing flow rather than automatically becoming public.
 
-**Coxygen Universities**
+48. **Shared-information inbox / sent views** — Private sharing includes Participant-side received/sent information views. 
 
-**Notifications**
+49. **Public Audio** — Upload audio for an event and publish it into Shared Audio/Video if the Organizer permits public Participant audio.
 
+50. **Private Audio** — Keep Participant audio private when public sharing is not wanted.
 
+51. **Public Video** — Upload Participant event video and publish it in Shared Audio/Video if public video is enabled for that event.
 
-# 5. 🔎 Find an Event
+52. **Private Video** — Keep Participant event video private.
 
-Use the Participant Dashboard to browse available events.
+53. **Large Participant media uploads** — The established Participant media stack supports up to **120 MB** for audio and video; audio supports up to 15 minutes and video up to 5 minutes with the established video dimension/aspect rules. 
 
-You can search using event information such as the event name or Event ID.
+54. **Participant-public-post Organizer controls** — Public Participant Text, Audio and Video remain subject to the Organizer's settings for that event; private content remains available even when a public type is disabled. 
 
-You can also filter events by category.
+55. **Remove own public Audio/Video** — Participant-owned Shared Audio/Video cards provide owner controls while other Participants' and Organizer media cannot be removed by that Participant. 
 
-For example, you may look for:
+56. **Public Gallery browsing** — Browse separate areas for **Attendees, Public Photos, Shared Text and Shared Audio/Video**. 
 
-> Technology
+57. **Gallery lightbox** — Photos can be opened individually and browsed in the Gallery rather than requiring a long full-size photo page.
 
-or search directly for an Event ID such as:
+58. **Public-media star ratings** — Public Participant/Organizer photos, public audio and public video support media ratings. Attendee/Check-in photos are deliberately excluded from this engagement system. 
 
-```text
-EVT-7EEFF28946
-```
+59. **Public-media reactions** — Participants can use the Gallery reaction controls such as hearts/emoji reactions on eligible public media. 
 
-Event cards provide useful information so that you can decide whether an event interests you.
+60. **Public-media comments** — Eligible public photos/audio/video support comments and stored comment totals. 
 
+61. **Authenticated engagement policy** — In the current Gallery policy, rating/comment/reaction actions are restricted to verified signed-in Participant/Organizer accounts to reduce anonymous/bot abuse, and upload owners must not rate their own media.
 
+62. **Event ratings** — Participants who qualify through attendance can give an event a **1–5 rating**. 
 
-# 6. 🎟️ View an Event
+63. **Event comments / feedback** — Rating includes event comments/feedback and remains separate from the Check-in action. 
 
-Select:
+64. **Event Enquiries** — Send a message/enquiry directly to the Organizer of a joined event. 
 
-**View Event**
+65. **Personal referral link** — Copy/share a Participant-specific referral link for an event when referrals are enabled. 
 
-The event page provides information such as the event title, category, date, time, venue, Organizer, images, and event description.
+66. **Referral credits/rewards** — Track rewards based on eligible referred people who actually Check in, rather than rewarding simple link clicks. 
 
-For an in-person event, you can use the Google Maps option to help locate the venue.
+67. **Referral reward display in My Events** — Participant History can display the number of checked-in referral rewards associated with a joined event. 
 
-You may also see related events.
+68. **ADA event-entry payments** — Where an Organizer makes an event ADA-paid, Participants can use the event payment flow before attendance.
 
-If donations are enabled, the event page can also provide the Organizer's ADA receiving wallet and a donation option.
+69. **ADA donations** — Events can also accept optional Participant donations independently of attendance when enabled. The RSVP module retains optional ADA entry and donation handling. 
 
-Read the event information carefully before joining.
+70. **Event subscriptions / add-ons** — Participant **Subscriptions & sales** includes event-specific Audio/Video add-ons and legacy paid event resources. 
 
+71. **Event Resources marketplace** — Browse/buy event-linked digital or premium resources separately from the general Marketplace.
 
+72. **General Coxy Marketplace buyer** — Browse community goods and services including event merchandise, gifts, clothing, graphics, caps, souvenirs, transport, catering, venue services, training materials and digital products. 
 
-# 7. ✅ Join an Event
+73. **Shopping Cart** — Add Marketplace products to a cart and check out seller-by-seller so funds and shipping remain correctly assigned. 
 
-When you find an event you want to attend, select the appropriate **Join** or RSVP action.
+74. **Card payments** — Buy through a seller's HTTPS hosted debit/credit-card checkout without entering raw card details into Coxy Events itself. 
 
-Confirm your participation.
+75. **ADA with Coxy Wallet** — Pay Marketplace sellers in ADA using the integrated Coxy Wallet approval flow. 
 
-Once your RSVP has been accepted or confirmed, the event becomes associated with your Participant account.
+76. **ADA with Lace/CIP-30** — Use Lace or another compatible Cardano browser wallet for ADA Marketplace payments. 
 
-You can then access event-specific features such as check-in information, event notes, referrals, and supported subscriptions.
+77. **BTC payments** — Pay sellers directly to their configured Bitcoin address and submit the transaction hash. 
 
-Joining an event does not necessarily mean you have attended it yet.
+78. **ETH payments** — Pay sellers directly to the configured Ethereum address and submit the transaction hash. 
 
-Attendance is recorded separately when you successfully check in.
+79. **Shipping details** — For physical products, provide shipping name, phone, address, city and country. 
 
+80. **My Orders** — View payment status, fulfilment status, seller/item details, shipping details, carrier and tracking link. 
 
+81. **Cancel unpaid orders** — Cancel an unpaid Marketplace order before shipment and release reserved stock. 
 
-# 8. 🆔 Understand Your Participant Referral ID
+82. **Participant Marketplace seller** — A verified signed-in Participant can also become a seller rather than only a buyer. 
 
-Coxy Events can provide a Participant with a referral ID.
+83. **Create Marketplace listing** — Set product/service title, category, type and description. 
 
-A referral ID is a unique identifier that can be associated with people you invite to an event.
+84. **Marketplace product images** — Add up to **8 images**, up to **15 MB each**, to a Participant's listing. 
 
-It contains letters and may look similar to:
+85. **Stock management** — Set a stock quantity or leave stock unlimited for services/digital goods. 
 
-```text
-AbCdEfGhJkLm
-```
+86. **Seller payment configuration** — Select which supported payment methods a Participant seller wants to accept and set the required receiving destination/price.
 
-Your referral ID should remain the same unless the system specifically creates another one for a different purpose.
+87. **Participant seller shipping charges** — Enable delivery and configure applicable shipping charges for physical products. 
 
-When sharing an event referral, Coxy Events can use the referral ID rather than exposing your email address publicly.
+88. **Publish / pause / edit listing** — Manage Participant-owned Marketplace items after publication. 
 
+89. **Delete own Marketplace listing** — Seller-owned delete controls are implemented for Participant Marketplace sellers. 
 
+90. **Marketplace order fulfilment as seller** — Process received sales and add shipment/carrier/tracking details. 
 
-# 9. 🤝 Invite Other Participants
+91. **Event-scoped themes** — Participants see the Organizer-selected theme for each event across event, RSVP, Check-in, feedback and Gallery views, without being able to edit the Organizer's theme. 
 
-If referrals are enabled for an event, you can share the event with other people using your referral information.
+92. **Coordinated Sign out** — Participant Sign out clears the Coxy Events authorization and the central Coxygen/Coxy Wallet session so another person using the same browser does not inherit the previous login. 
 
-The person you invite can follow the referral link and join the event.
+In short, the Participant role is now much more than **“RSVP and Check-in.”** It covers **identity/profile → event discovery → RSVP → referrals → attendance → Check-out → Cardano proof → personal journal → private/public sharing → Gallery social engagement → feedback/enquiries → attendance history → paid event resources → Marketplace buying and selling**.
 
-The important point is that simply sending someone a link does not normally complete the referral reward process.
+## Participant — step-by-step guide to using the current features
 
-The referred person must complete the required event actions.
+The Participant workflow covers account/profile management, event discovery, RSVP, attendance, Cardano proof, personal journals, public/private media, Gallery engagement, referrals, payments, event resources, and Marketplace buying/selling. 
 
+### A. Account, Signin and Profile
 
+**1. Participant Signup**
 
-# 10. 💰 Understand Referral Rewards
+1. Open **Participant → Signup**.
+2. Complete the Coxygen/Coxy Wallet onboarding flow.
+3. Enter the required identity/contact information.
+4. Verify your **Primary Email** when the verification message arrives.
+5. Complete Coxy Wallet creation/connectivity if required by onboarding.
+6. Return to Coxy Events.
+7. Your Participant account becomes available for joining events.
 
-An Organizer can configure an ADA referral reward for an event.
+Where enabled, the older standalone Coxy Events account route may remain available for compatibility. 
 
-For example:
+**2. Participant Signin**
 
-```text
-Referral reward:
-5 ADA
-```
+1. Open the **Participant** menu.
+2. Select **Signin**.
+3. Complete the Coxygen/Coxy Wallet authentication flow.
+4. Enter your wallet PIN only in the Coxy Wallet authentication interface.
+5. After successful authentication, Coxy Events returns you to the Participant page or event you were trying to access.
+6. Coxy Events uses the authenticated identity without receiving your wallet private keys. 
 
-The reward is associated with a successful referred Participant.
+**3. Use a standalone Participant account**
 
-The referral is normally credited when the referred Participant **checks in at the event**, not merely when they open the referral URL or RSVP.
+If your deployment still supports the compatibility account:
 
-This helps Organizers reward genuine event attendance rather than link clicks.
+1. Open Participant Signin.
+2. Select/use the standalone email/password option.
+3. Enter the email associated with the local Coxy Events Participant account.
+4. Enter the local Coxy Events password.
+5. Sign in.
+6. Your account continues to operate independently of the central Coxygen identity. 
 
-The system tracks the reward amount.
+**4. Link a standalone account to Coxygen**
 
-It does not mean that ADA is automatically transferred the moment the referral is recorded unless that specific payment process has been implemented by the Organizer.
+1. Sign in to your existing standalone Participant account.
+2. Open **Profile**.
+3. Choose the Coxygen account-linking option.
+4. Authenticate to Coxygen using the same Primary Email.
+5. Review the linking information.
+6. Explicitly confirm the link.
+7. Coxy Events associates the existing Participant account with that central identity.
+8. Simply having the same email does not automatically link the accounts. 
 
+**5. Linked-account email 2FA**
 
+When 2FA is required:
 
-# 11. 📅 View Events You Joined
+1. Sign in normally.
+2. Coxy Events emails a six-digit verification code.
+3. Open the email.
+4. Enter the code on the Coxy Events verification page.
+5. Complete verification within **10 minutes**.
+6. If necessary, use Resend after the permitted delay.
+7. Too many incorrect attempts invalidate the challenge, so request a new code if needed. 
 
-Open your Participant history or joined-events section.
+**6. Participant Profile**
 
-This allows you to see events you have joined.
+1. Sign in.
+2. Open **Participant → Profile**.
+3. Review your name.
+4. Review your email.
+5. Select/update your country.
+6. Enter/update your short bio.
+7. Update the other Participant-specific settings provided.
+8. Save changes.
+9. Standalone accounts can continue to maintain their local profile fields directly. 
 
-A joined event may provide actions such as:
+**7. Verify your Primary Email**
 
-**View Event**
+1. Complete Signup/Profile.
+2. Look for the Coxy verification email.
+3. Open the verification link.
+4. Allow the verification page to complete.
+5. Return to Coxy Events.
+6. Confirm that your account is shown as verified.
+7. Use that verified identity for RSVP, participation and other protected event functions. 
 
-**Gallery**
 
-**Notes & Photos**
 
-**Rate, comment**
+# B. Find and Join Events
 
-Your current and historical events remain connected to your Participant account.
+**8. Browse events**
 
+1. Open **Gallery**.
+2. Select **Browse events**.
+3. Browse the available public event cards.
+4. Open an event that interests you.
+5. Use **View Event** or **Join Event** depending on what you want to do. 
 
+**9. Search events**
 
-# 12. 🔢 Find Your Event Check-in Nonce
+1. Open Gallery → Browse events.
+2. Find the Search field.
+3. Enter an event title, keyword or Event ID.
+4. Apply the search.
+5. Review matching events.
+6. Clear the search to return to all events. 
 
-For eligible confirmed events, Coxy Events can display a six-digit venue nonce on the day of the event.
+**10. Filter by category**
 
-A nonce is a temporary code used as part of the attendance process.
+1. Open Gallery.
+2. Select **Event categories** or the Category filter.
+3. Choose the category.
+4. Apply the filter.
+5. Review events in that category. 
 
-For example:
+**11. Filter by country, month or year**
 
-```text
-483921
-```
+1. Open Gallery filters.
+2. Optionally enter an Event ID.
+3. Choose a country.
+4. Choose a category if required.
+5. Select a month.
+6. Select a year.
+7. Add search text if required.
+8. Apply the filters.
+9. Use Clear Filters when finished. 
 
-The nonce changes periodically.
+**12. Find related events**
 
-Coxy Events currently rotates the venue nonce approximately every ten minutes.
+1. Open an event.
+2. Look for **Related events**.
+3. Browse events associated with the same/similar category.
+4. Open the related event.
+5. Join it separately if interested. 
 
-Therefore, use the nonce currently displayed rather than an old screenshot or code that someone sent earlier.
+**13. View Event**
 
+1. Find an event in Gallery.
+2. Click **View Event**.
+3. Review the Organizer.
+4. Review date and time.
+5. Review location.
+6. Review attendance format.
+7. Read the description.
+8. Review event photos/videos and other public information where available.
+9. Select **Join Event** when ready. 
 
+**14. Join Event / RSVP**
 
-# 13. 📍 Check in at an Event
+1. Click **Join Event** from Gallery or the Event page.
+2. If signed out, complete Signup/Signin.
+3. Coxy Events returns you to the original event.
+4. Confirm your Participant information.
+5. Select the available attendance option.
+6. Complete the RSVP.
+7. Your event becomes available under **Participant → My Events**. 
 
-When you physically attend an event, use the normal **Check-in** feature.
+**15. Select in-person, online or hybrid attendance**
 
-Coxy Events records your attendance separately from your RSVP.
+For a hybrid event:
 
-You may need to provide event or venue verification information depending on the event's configuration.
+1. Press **Join Event**.
+2. Review the available attendance types.
+3. Choose **In person** or **Online**, as allowed by that event.
+4. Complete the RSVP.
+5. Your chosen attendance format is associated with the RSVP. 
 
-Check-in can also include an attendance photograph.
+**16. Access a private online meeting**
 
-### Private attendance photograph
+1. Join an online/hybrid event.
+2. Verify your Participant identity/email.
+3. Complete the RSVP.
+4. Open the joined event from My Events.
+5. The private online-event link becomes available to eligible verified Participants.
+6. Do not redistribute the private link publicly. 
 
-If you do not give Gallery consent, the attendance evidence remains protected and does not become a public Gallery image.
 
-### Public attendance photograph
 
-If you explicitly allow your attendance image to appear publicly, it may be shown under:
+# C. My Events and History
 
-**Gallery → Attendees**
+**17. My Events**
 
-The Organizer can moderate attendee Gallery images.
+1. Sign in.
+2. Open **Participant → My Events/History**.
+3. Review your joined events.
+4. Review RSVP status for each event.
+5. Use the available actions such as:
+   **View Event, Notes & Photos, Who joined, referral link, Opt out**.
+6. Past attended events remain available separately. 
 
-Your attendance record can remain available in your history after the event.
+**18. Opt out of an event**
 
+1. Open My Events.
+2. Locate the joined event.
+3. Click **Opt out**.
+4. Confirm the withdrawal.
+5. Your active RSVP is withdrawn.
+6. Existing historical attendance is not deleted if attendance has already occurred. 
 
+**19. See who joined**
 
-# 14. 📝 Take Private Event Notes
+1. Open My Events.
+2. Find the event.
+3. Click **Who joined**.
+4. Review the Participant names that the event permits you to see.
+5. Return to the event when finished. 
 
-Open:
+**20. Participant ID**
 
-**Participant → Event Notes, Photos, Audio & Video**
+1. Open My Events.
+2. Open the joined-event record.
+3. Locate the displayed **Participant ID**.
+4. Use it when you need to identify your event participation record.
+5. Do not confuse Participant ID with an Event ID or Cardano wallet address. 
 
-Select the relevant event.
+**21. Attendance History**
 
-You can write personal notes during or after an event.
+1. Open **Participant → My Events/History**.
+2. Scroll to **Past events attended**.
+3. Review your completed event records.
+4. Open a historical event when required.
+5. Keep the attendance history for your own participation records. 
 
-For example:
 
-> The speaker explained how Cardano UTxOs are consumed and recreated during a transaction.
 
-Your notes can be used as your personal event record.
+# D. Event Check-in
 
-Pay attention to the selected visibility when adding information.
+**22. Normal Event Check-in**
 
-Private notes should remain private.
+1. Join the event beforehand.
+2. On event day, sign in.
+3. Open the joined event.
+4. Select **Check-in** when the event window is open.
+5. Enter the required event-access information.
+6. Enter the venue nonce if required.
+7. Capture/upload attendance evidence.
+8. Capture GPS if desired/available.
+9. Submit Check-in.
+10. Confirm that attendance was saved. 
 
+**23. Two-hour Check-in window**
 
+1. Check the event's scheduled start time and timezone.
+2. On the event's local date, open your joined event.
+3. Normal Check-in becomes available approximately **two hours before the scheduled start**, according to the current event rules.
+4. If the button is not active yet, wait until the permitted attendance window opens.
+5. Do not rely solely on your device timezone; use the event's displayed local time. 
 
-# 15. 📷 Take and Share Event Photos
+**24. Venue nonce**
 
-You can upload photographs associated with an event.
+1. Open the event's attendance flow.
+2. Obtain the current six-digit venue nonce from the Organizer/Gatekeeper or Participant nonce display where enabled.
+3. Enter the code.
+4. Submit it as part of Check-in.
+5. The nonce rotates periodically, so use the current value rather than an old saved code. 
 
-There are two important choices.
+**25. Optional GPS evidence**
 
-### Private photo
+1. During Check-in, choose **Capture GPS**.
+2. Allow location access in your browser.
+3. Wait for the coordinates to be captured.
+4. Continue Check-in.
+5. If GPS is unavailable, denied or outside the reference radius, that alone does not automatically invalidate an otherwise eligible Check-in.
+6. The captured location is attendance evidence rather than an absolute gate. 
 
-A private photo is for your own protected event record.
+**26. Check-in attendance photo**
 
-Private media is stored separately from public Gallery content.
+1. Start Check-in.
+2. Take a photograph or select the requested attendance image.
+3. Review it.
+4. Follow the privacy/visibility option shown by the attendance form.
+5. Upload.
+6. Complete Check-in. 
 
-### Public photo
 
-A public event photo can appear in the community Gallery.
 
-Public photos are useful for preserving event memories.
+# E. Check-in Photo Privacy
 
-Before publishing a photo publicly, make sure it does not reveal sensitive information that should remain private.
+**27. Make a Check-in photo Public or Private**
 
-Coxy Events supports common web image formats such as JPG, PNG, and WebP.
+1. Sign in.
+2. Open the Participant attendance/photo privacy controls.
+3. Find the relevant attendance record.
+4. Choose:
+   **Private** to keep it out of Gallery, or
+   **Public** to allow it in **Gallery → Attendees**.
+5. Save. 
 
+**28. Replace your Check-in photo**
 
+1. Open the Check-in photo/privacy manager.
+2. Find the relevant event.
+3. Select the replace/update-photo action.
+4. Choose the new photograph.
+5. Upload.
+6. Confirm.
+7. The attendance record remains associated with the same event. 
 
-# 16. 🎤 Record and Share Audio Clips
+**29. Change Public back to Private**
 
-Participants can record Audio clips associated with an event.
+1. Open your Check-in photo settings.
+2. Locate the public attendance image.
+3. Choose **Private/Remove from public Gallery**.
+4. Save.
+5. The image stops appearing in Gallery → Attendees.
+6. If the Organizer has explicitly moderated/hidden an image, Participant settings cannot override that Organizer moderation decision. 
 
-Audio can be useful for:
 
-* Personal reflections.
-* Short interviews.
-* Event observations.
-* Learning notes.
-* Speaker summaries.
-* Community updates.
 
-A single Audio recording can be up to approximately **15 minutes**.
+# F. Check-out
 
-The free Participant allowance is currently:
+**30. Check out when leaving**
 
-```text
-5 Audio clips per event
-```
+1. Open your joined/active event.
+2. Select **Check-out**.
+3. Complete the requested confirmation/evidence.
+4. Submit.
+5. Coxy Events records your leaving time.
+6. Your attendance duration can then be calculated. 
 
-The Organizer can offer a paid Audio subscription that increases this allowance.
+**31. Missed Check-out**
 
-For example:
+If you forget to Check out:
 
-```text
-Free:
-5 Audio clips
+1. Your Check-in record remains.
+2. Where the event is configured for automatic closing, Coxy Events can finalize the attendance session at the event deadline.
+3. Review your attendance history later.
+4. Contact the Organizer if a correction is required. 
 
-Paid:
-25 Audio clips
+**32. Gatekeeper-assisted Check-in**
 
-Price:
-10 ADA
-```
+If you cannot use your own suitable device:
 
-The actual price and allowance can be configured by the Organizer.
+1. Tell the Gatekeeper the verified email used for your RSVP.
+2. The Gatekeeper opens Gate Mode.
+3. They confirm your eligibility.
+4. They enter the event nonce.
+5. They capture the required attendance photo.
+6. GPS may be captured when available.
+7. The Gatekeeper submits Check-in.
+8. The attendance record remains associated with you rather than becoming the Gatekeeper's attendance. 
 
 
 
-# 17. 🎥 Record and Share Video Clips
+# G. Cardano / Onchain Attendance
 
-Participants can also create event-linked Video clips.
+**33. Onchain Check-in**
 
-The free allowance is currently:
+1. Join the event.
+2. Wait until the attendance window is open.
+3. Open **Onchain Check-in**.
+4. Complete the attendance evidence requested by Coxy Events.
+5. Coxy Events saves the attendance/evidence first.
+6. The Coxy Wallet signing interface opens.
+7. Review the transaction.
+8. Enter your PIN only inside Coxy Wallet.
+9. Approve/sign.
+10. Submit the Cardano transaction.
+11. Confirm the resulting transaction/proof. 
 
-```text
-5 Video clips per event
-```
+**34. Mint two Clock-in Proof Tokens**
 
-A Video clip should meet the supported limits.
+During the current Preprod proof flow:
 
-The maximum duration is approximately:
+1. Complete Onchain Check-in.
+2. Open the wallet signing request.
+3. Review the proof-token transaction.
+4. Approve it.
+5. The transaction can mint exactly **2 Clock-in Proof Tokens** into your Participant wallet.
+6. Retain the transaction hash as blockchain evidence. 
 
-```text
-5 minutes
-```
+**35. Onchain Check-out**
 
-The maximum intended resolution is:
+1. When leaving the event, open **Onchain Check-out**.
+2. Complete the normal attendance Check-out requirements.
+3. Coxy Events records the attendance end time.
+4. Open Coxy Wallet when prompted.
+5. Review the transaction.
+6. Enter your wallet PIN.
+7. Sign and submit.
+8. The transaction provides the wallet-signed Check-out proof. 
 
-```text
-1920 × 1080
-```
+**36. Mint two Clock-out Proof Tokens**
 
-The preferred aspect ratio is:
+1. Complete the Onchain Check-out flow.
+2. Approve the requested wallet transaction.
+3. The current Preprod flow can mint exactly **2 Clock-out Proof Tokens**.
+4. Verify the result in the wallet/transaction explorer as appropriate. 
 
-```text
-16:9
-```
+**37. Attendance NFT**
 
-Coxy Events stores supported Video clips as MP4.
+The Attendance NFT is a separate Cardano path:
 
-If your browser cannot directly record a compatible MP4, Coxy Events can allow you to select an appropriate MP4 file instead.
+1. Complete eligible event attendance.
+2. Open the Attendance NFT feature when offered.
+3. Review the event/attendance NFT information.
+4. Open Coxy Wallet.
+5. Approve the required transaction.
+6. Complete minting.
+7. Do not confuse the Attendance NFT with the newer Clock-in/Clock-out Proof Tokens; they are separate features. 
 
-The Organizer can offer a separate Video subscription to increase your Video allowance.
+**38. Coxy Contest integration**
 
+1. Participate in an event using the eligible Onchain transaction workflow.
+2. Successfully complete the unique attendance transaction.
+3. If an eligible Coxy Contest round is active, the transaction may qualify for the normal Contest transaction points.
+4. Open the Coxy Contest area to review applicable contest activity. 
 
+**39. Protect your wallet secrets**
 
-# 18. 🌍 Understand Private and Public Event Content
+When using any Event/Cardano feature:
 
-Always check whether you are publishing something **privately** or **publicly**.
+1. Enter your PIN only in Coxy Wallet.
+2. Never enter your mnemonic/seed phrase into Coxy Events.
+3. Never send your private keys to an Organizer.
+4. Review a transaction before approving it.
+5. Coxy Events itself should not receive your seed phrase, mnemonic or private keys. 
 
-### Private
 
-Private content is intended only for you or an explicitly selected recipient.
 
-Examples include:
+# H. Event Journal and Personal Media
 
-* Personal notes.
-* Private images.
-* Private messages.
-* Private shared attachments.
+**40. Event Notes / Journal**
 
-### Public
+1. Open **Participant → Event Notes, Photos, Audio & Video/Journal**.
+2. Select the event.
+3. Enter your personal notes.
+4. Save.
+5. Return later to update or review them.
+6. Personal event notes remain separate from public social posts. 
 
-Public content may be visible to the wider Coxy Events community.
+**41. Upload Event Photos**
 
-Examples include:
+1. Open Participant Journal.
+2. Select the event.
+3. Choose the Photo area.
+4. Select an event-memory photo.
+5. Choose the available visibility option.
+6. Add the requested description/caption where available.
+7. Upload. 
 
-* Public event photographs.
-* Shared Text.
-* Public Audio clips.
-* Public Video clips.
-* Marketplace descriptions.
+**42. Publish a Public Participant Photo**
 
-Do not place passwords, wallet PINs, private keys, wallet seed phrases, or confidential personal information in public content.
+1. Upload an event-memory photograph.
+2. Select **Public**.
+3. Confirm the event.
+4. Upload/save.
+5. The photograph appears in **Gallery → Public** when allowed.
+6. This is separate from Check-in attendance evidence. 
 
+**43. Keep an Event Photo Private**
 
+1. Open the Participant Journal photo uploader.
+2. Select your photograph.
+3. Choose **Private**.
+4. Upload.
+5. The photo remains in your private Participant event-memory area and does not appear in the public Gallery. 
 
-# 19. 💬 Share Private Information
+**44. Update your own Public Photo**
 
-Open:
+1. Sign in.
+2. Open Gallery → Public.
+3. Find a photograph you uploaded.
+4. Select **Update**.
+5. Choose the replacement image.
+6. Upload.
+7. The same media record, Event ID and uploader identity are retained. 
 
-**Participant → Shared Information**
+**45. Remove your Public Photo**
 
-Private sharing allows you to send information to another person's registration email.
+1. Open Gallery → Public.
+2. Find your own photo.
+3. Select **Remove from Public**.
+4. Confirm.
+5. The image disappears from the Coxy Events public feed.
+6. You cannot remove another Participant's or Organizer's content because ownership is enforced server-side. 
 
-You can share things such as:
 
-* A title.
-* A message.
-* Links.
-* Supported attachments.
 
-Enter the recipient's correct email address.
+# I. Shared Text and Private Information
 
-Private shared content is intended only for that recipient.
+**46. Shared Text**
 
-The Organizer does not automatically see Participant-to-Participant private messages.
+1. Open **Participant → Shared Info** or the applicable publishing page.
+2. Select the event.
+3. Enter the text.
+4. Choose **Private** or **Public**.
+5. Submit.
+6. Public text appears in **Gallery → Shared Text** and identifies the Participant who shared it.
+7. Private text remains outside the public feed. 
 
-An Organizer only sees private information that was specifically addressed to the Organizer's own email address.
+**47. Private Shared Information**
 
+1. Open **Participant → Shared Info**.
+2. Select the private-sharing function.
+3. Enter the recipient where required.
+4. Select the event if applicable.
+5. Add a title/message.
+6. Attach supported private information if necessary.
+7. Send.
+8. The information does not automatically become public Gallery content. 
 
+**48. Received / Sent Shared Information**
 
-# 20. 📢 Publish Public Shared Text
+1. Open Participant Shared Info.
+2. Choose **Received** to review information others have shared with you.
+3. Choose **Sent** to review information you previously shared.
+4. Open the required item.
+5. Keep public publishing and private sharing separate. 
 
-The same Shared Information area also provides **Public Shared Text**.
 
-Public Shared Text is different from private messaging.
 
-It is visible to the community.
+# J. Participant Audio and Video
 
-You can use it to publish information such as:
+**49. Publish Public Audio**
 
-* Public wallet addresses.
-* Event notes.
-* Useful links.
-* Public educational information.
-* Presentation information.
-* Resource descriptions.
-* Token exchange information.
+1. Open Participant Journal/Shared Audio.
+2. Select the event.
+3. Record/select the audio file.
+4. Choose **Public**.
+5. Confirm the Organizer permits Participant Public Audio for that event.
+6. Upload.
+7. The clip appears in **Gallery → Shared Audio/Video**. 
 
-When possible, connect your post to the relevant Event ID.
+**50. Keep Audio Private**
 
-For example:
+1. Select the audio.
+2. Choose **Private**.
+3. Upload.
+4. The audio remains in your private Participant area rather than Gallery. 
 
-```text
-Event ID:
-EVT-7EEFF28946
+**51. Publish Public Video**
 
-Title:
-Cardano Workshop Notes
+1. Open the Participant Video uploader.
+2. Choose the event.
+3. Select the video.
+4. Choose **Public**.
+5. Ensure Public Video is permitted by that event's Organizer.
+6. Upload.
+7. The video appears in **Gallery → Shared Audio/Video** when active. 
 
-Shared Text:
-These are my notes and resources from today's workshop.
-```
+**52. Keep Video Private**
 
-Your name and surname are displayed with public information so that people can see who published it.
+1. Select the event and video.
+2. Choose **Private**.
+3. Upload.
+4. It remains private and does not enter the public Shared Audio/Video feed. 
 
-This helps discourage misuse of public sharing.
+**53. Large Participant media uploads**
 
+Current established limits include:
 
+1. Keep audio/video files within **120 MB**.
+2. Keep audio within the current **15-minute** limit.
+3. Keep video within the current **5-minute** limit.
+4. Follow the video dimensions/aspect requirements shown by the uploader.
+5. Upload.
+6. Correct the file if the uploader reports that a limit has been exceeded. 
 
-# 21. 💳 Understand Participant Subscriptions
+**54. Organizer restrictions on Public Posts**
 
-Subscriptions are configured **per event**.
+If Public Text/Audio/Video is unavailable:
 
-This means buying a subscription for one event does not automatically increase your allowance for every other event.
+1. Check that you selected the correct event.
+2. The Organizer may have disabled that public-content type.
+3. Choose **Private** if you still need to save the content for yourself.
+4. Contact the Organizer if you believe public posting should be enabled.
+5. Do not attempt to bypass the event's public-post configuration. 
 
-Coxy Events currently separates:
+**55. Remove your Public Audio/Video**
 
-**Audio subscription**
+1. Open Gallery → Shared Audio/Video.
+2. Find media that you uploaded.
+3. Select **Remove from Public**.
+4. Confirm.
+5. It disappears from the public feed.
+6. You cannot remove Organizer content or another Participant's media. 
 
-and
 
-**Video subscription**
 
-The Organizer sets the ADA price and the increased allowance.
+# K. Gallery
 
-You pay using Coxy Wallet.
+**56. Browse the Public Gallery**
 
-After successful payment, the new allowance applies to that event.
+Open **Gallery** and choose one of the main public areas:
 
+1. **Attendees** — public attendance photos.
+2. **Public** — Participant and Organizer event photographs.
+3. **Shared Text** — public Participant posts.
+4. **Shared Audio/Video** — public Participant audio/video. 
 
+**57. Use the Gallery lightbox**
 
-# 22. 🎧 Buy an Audio Subscription
+1. Find a photograph.
+2. Click/tap it.
+3. The image opens individually.
+4. Use the previous/next navigation where available.
+5. On supported mobile views, swipe through the media.
+6. Close the lightbox when finished. 
 
-Open:
 
-**Participant → Subscriptions & sales**
 
-Find the event.
+# L. Ratings, Reactions and Comments
 
-You should see information similar to:
+**58. Rate Public Media**
 
-```text
-Current Audio limit:
-5 clips
+1. Sign in with a verified Participant account.
+2. Open an eligible Public photo/audio/video.
+3. Choose the star rating.
+4. Submit.
+5. Your rating contributes to the public media rating.
+6. Attendee/Check-in photographs are intentionally excluded from this media-rating system. 
 
-Subscriber limit:
-25 clips
+**59. React to Public Media**
 
-Price:
-10 ADA
-```
+1. Sign in.
+2. Open an eligible media card.
+3. Choose one of the reaction buttons, such as ❤️, 👍, 😂 or 🔥 where displayed.
+4. Your reaction is recorded.
+5. Change the selected reaction if the interface allows it. 
 
-Select:
+**60. Comment on Public Media**
 
-**Buy Audio capacity · 10 ADA**
+1. Sign in.
+2. Open an eligible public photo/audio/video.
+3. Open **Comments**.
+4. Enter your comment.
+5. Submit.
+6. The media card/comment page updates its comment total. 
 
-The exact wording or price may differ according to the Organizer's settings.
+**61. Authenticated engagement policy**
 
-Coxy Wallet opens the payment process.
+To rate/react/comment:
 
-Review the payment carefully.
+1. Sign in as a verified Participant or Organizer.
+2. Use only your authenticated account.
+3. Anonymous visitors can browse but cannot submit these engagement actions.
+4. Do not rate/react to media you uploaded yourself where owner restrictions apply.
+5. Upload owners can still participate in conversation/comments where permitted. 
 
-Enter your Coxy Wallet PIN when required.
 
-Continue to the wallet transaction review.
 
-Approve the transaction only if the recipient and ADA amount are correct.
+# M. Rate the Event and Contact the Organizer
 
-After successful payment, your Audio allowance for that event increases.
+**62. Rate an Event**
 
+1. Attend the event.
+2. Open the Participant rating/feedback area.
+3. Select the eligible attended event.
+4. Choose a rating from **1 to 5**.
+5. Add comments if desired.
+6. Save your rating. 
 
+**63. Event comments / feedback**
 
-# 23. 🎥 Buy a Video Subscription
+1. Open the Rate Event page.
+2. Select the attended event.
+3. Choose the rating.
+4. Enter constructive feedback/comments.
+5. Submit.
+6. Event feedback remains separate from the Check-in process. 
 
-Video subscriptions work separately from Audio subscriptions.
+**64. Send an Event Enquiry**
 
-For example, an event may offer:
+1. Open your joined event.
+2. Select **Enquiry**.
+3. Enter your message/question.
+4. Submit it.
+5. The enquiry is sent to the owning Organizer.
+6. Use it for questions about event arrangements rather than public Gallery comments. 
 
-```text
-10 ADA
-for
-10 Video clips
-```
 
-Open:
 
-**Subscriptions & sales**
+# N. Referrals
 
-Locate the Video offer.
+**65. Get your personal referral link**
 
-Select the Video purchase option.
+1. Join an event whose Organizer enabled referrals.
+2. Open **My Events**.
+3. Find the event.
+4. Select **Copy referral link**.
+5. Share the link with people you want to invite.
+6. Each referral link is associated with your Participant/event identity. 
 
-Complete the transaction through Coxy Wallet.
+**66. Earn referral credits/rewards**
 
-After successful payment, the higher Video allowance becomes available for that event.
+1. Share your referral link.
+2. The referred person uses the link.
+3. They complete the required event participation flow.
+4. The reward normally depends on the referred person actually qualifying/checking in rather than merely clicking your URL.
+5. Coxy Events records the qualifying referral. 
 
-Purchasing a Video subscription does not automatically increase your Audio allowance.
+**67. Check referral rewards in My Events**
 
+1. Open Participant History/My Events.
+2. Find the relevant event.
+3. Review the referral/reward indicator.
+4. Check how many referred Participants satisfied the event's qualifying attendance requirements. 
 
 
-# 24. 🛒 Sell Event Resources
 
-Participants can also become sellers.
+# O. Event Payments and Donations
 
-This can make attending an event economically useful if you create valuable educational or community resources.
+**68. Pay an ADA event-entry fee**
 
-The simplest process has two parts.
+When an Organizer makes an event paid:
 
-## Step 1 — Create a public teaser
+1. Join the event.
+2. Open the event payment flow.
+3. Review the ADA amount.
+4. Confirm the receiving destination.
+5. Open Coxy Wallet.
+6. Review the transaction.
+7. Enter your PIN in Coxy Wallet.
+8. Sign/submit.
+9. Allow Coxy Events to record the transaction/payment state.
+10. Continue with attendance when eligible. 
 
-Open:
+**69. Make an ADA donation**
 
-**Shared Information**
+1. Open an event that has donations enabled.
+2. Select **Donate**.
+3. Enter/select the ADA amount.
+4. Open Coxy Wallet.
+5. Review the Organizer receiving address and amount.
+6. Approve/sign the transaction.
+7. Submit.
+8. Donation remains separate from any mandatory entry fee. 
 
-Publish Public Shared Text connected to the event.
 
-For example:
 
-> I created detailed notes and examples from today's Plutus workshop. The complete training package is available in the Marketplace.
+# P. Event Subscriptions and Premium Resources
 
-The public post remains free to read.
+**70. Event subscriptions / add-ons**
 
-## Step 2 — Create the paid product
+1. Open **Participant → Subscriptions & sales**.
+2. Select the event.
+3. Review available Audio/Video add-ons or other event-specific subscriptions.
+4. Choose the required add-on.
+5. Review the ADA price.
+6. Pay through the supported event payment flow.
+7. Return to the content area after successful access is recorded. 
 
-Open:
+**71. Buy an Event Resource**
 
-**Participant → Subscriptions & sales**
+1. Open **Event Resources for Sale**.
+2. Search by resource name or Event ID.
+3. Open the resource.
+4. Review its description and price.
+5. Purchase using the available event-resource payment process.
+6. After successful payment, access the protected notes/document/audio/link or other digital content.
+7. Event Resources remain separate from the general Coxy Marketplace. 
 
-Select the public Shared Text post.
 
-Choose the type of resource you are selling.
 
-Possible resource types include:
+# Q. General Coxy Marketplace — Buyer
 
-* Text or information.
-* Documents.
-* ZIP archives.
-* Audio.
-* MP4 Video.
-* Mixed bundles.
+**72. Browse Marketplace**
 
-Enter the price in ADA.
+1. Open **Gallery → Marketplace**.
+2. Browse the available community listings.
+3. Search/filter if needed.
+4. Listings can include event merchandise, gifts, clothing, graphics, caps, souvenirs, transport, catering, venue services, training material and digital products.
+5. Open a listing to see its full information. 
 
-For example:
+**73. Add items to Shopping Cart**
 
-```text
-Price:
-10 ADA
-```
+1. Open the product.
+2. Select the desired quantity/options.
+3. Click **Add to Cart**.
+4. Continue shopping if desired.
+5. Open Cart.
+6. Review products by seller.
+7. Checkout is handled seller-by-seller so payment and shipping stay associated with the correct seller. 
 
-Add the premium information.
+**74. Pay by debit/credit card**
 
-This can include:
+1. Choose a listing that supports card payment.
+2. Start Checkout.
+3. Select the card/hosted payment option.
+4. Coxy Events redirects/opens the seller's configured HTTPS payment-provider checkout.
+5. Enter card information only on the payment provider's secure page.
+6. Complete payment.
+7. Return to Coxy Events/order status.
+8. Coxy Events itself should not collect your raw card number. 
 
-* Paid text.
-* Paid links.
-* PDF documents.
-* Word documents.
-* Excel files.
-* Presentations.
-* ZIP files.
-* Audio.
-* Supported MP4 Video.
-* Mixed resources.
+**75. Pay ADA with Coxy Wallet**
 
-Then publish the sale listing.
+1. Start Marketplace checkout.
+2. Choose **ADA / Coxy Wallet**.
+3. Review seller and total amount.
+4. Open the Coxy Wallet approval interface.
+5. Review outputs.
+6. Enter your PIN.
+7. Approve/sign.
+8. Submit.
+9. Wait for the order/payment status to update. 
 
-The product can now appear in the Marketplace.
+**76. Pay ADA using Lace/CIP-30**
 
-Publishing public information alone does **not** automatically create a Marketplace sale.
+1. Open/unlock Lace or another compatible Cardano browser wallet.
+2. Start Marketplace checkout.
+3. Choose **ADA / CIP-30 wallet**.
+4. Select/connect the wallet.
+5. Review the transaction in the wallet extension.
+6. Approve/sign.
+7. Submit.
+8. Return to the order and confirm payment status. 
 
-You must create the sale listing separately.
+**77. Pay with BTC**
 
+1. Choose BTC if the seller enabled it.
+2. Copy/review the seller's Bitcoin address.
+3. Send the required BTC from your wallet.
+4. Copy the resulting transaction hash.
+5. Return to Coxy Events.
+6. Submit the transaction hash as payment evidence.
+7. Wait for seller/system confirmation. 
 
+**78. Pay with ETH**
 
-# 25. 🛍️ Buy Resources from the Marketplace
+1. Choose ETH.
+2. Review the seller's Ethereum address.
+3. Send the required ETH.
+4. Copy the transaction hash.
+5. Submit the hash through the Marketplace order.
+6. Wait for payment verification. 
 
-Open:
+**79. Enter shipping details**
 
-**Gallery → Marketplace**
+For a physical item:
 
-You can search Marketplace resources using information such as:
+1. Open Checkout.
+2. Enter your shipping name.
+3. Enter phone number.
+4. Enter street/delivery address.
+5. Enter city.
+6. Select country.
+7. Review any shipping charge.
+8. Submit the order. 
 
-* Resource name.
-* Seller.
-* Event.
-* Event ID.
+**80. My Orders**
 
-A listing shows the free public information before purchase.
+1. Open Marketplace → **My Orders**.
+2. Select an order.
+3. Review:
 
-Paid information remains locked until the purchase succeeds.
+   * Item
+   * Seller
+   * Payment status
+   * Fulfilment status
+   * Shipping details
+   * Carrier
+   * Tracking information
+4. Follow the tracking link where available.
+5. Keep the order page for transaction/fulfilment history. 
 
-The basic process is:
+**81. Cancel an unpaid order**
 
-**Step 1. Search for a resource.**
+1. Open My Orders.
+2. Find an order that is still unpaid and eligible for cancellation.
+3. Choose **Cancel**.
+4. Confirm.
+5. The order is cancelled.
+6. Reserved stock can be released.
+7. Paid/shipped orders must follow the seller's applicable fulfilment/refund process rather than the unpaid-order cancel action. 
 
-**Step 2. Open the resource.**
 
-**Step 3. Review the ADA price and seller information.**
 
-**Step 4. Pay using Coxy Wallet.**
+# R. Participant Marketplace — Seller
 
-**Step 5. Unlock the paid content.**
+**82. Become a Marketplace seller**
 
-After payment, supported premium text, links, or files become available to you.
+1. Sign in with a verified Participant account.
+2. Open **Participant → Market** or **Sell an item**.
+3. Complete any required seller/payment settings.
+4. Open the listing form.
+5. Create your first product/service.
+6. Participant accounts can therefore act as both buyers and sellers. 
 
+**83. Create a Marketplace listing**
 
+1. Open **Sell on Coxy Marketplace**.
+2. Enter the product/service title.
+3. Choose a category.
+4. Choose the type, such as physical/digital/service where supported.
+5. Enter the description.
+6. Configure pricing.
+7. Add images.
+8. Configure stock.
+9. Select payment methods.
+10. Configure shipping if necessary.
+11. Publish. 
 
-# 26. 💝 Donate ADA to an Organizer
+**84. Upload Marketplace product images**
 
-Some events allow Participants to donate ADA.
+1. Open the listing form.
+2. Select product images.
+3. Add up to **8 images**.
+4. Keep each image within **15 MB**.
+5. Review them.
+6. Save/publish the listing. 
 
-The event can display the Organizer's ADA receiving wallet.
+**85. Manage stock**
 
-Before making a payment, verify that the wallet belongs to the Organizer shown on the event.
+1. Open your listing.
+2. Enter the available stock quantity for a limited physical product.
+3. For an unlimited service/digital item, use the available unlimited/no-stock-limit option.
+4. Save.
+5. Update the quantity as sales occur or inventory changes. 
 
-You may see an action such as:
+**86. Configure seller payment methods**
 
-**Donate 5 ADA**
+1. Open seller/listing payment settings.
+2. Enable only payment methods you can actually receive.
+3. Configure the appropriate receiving destination/provider.
+4. Set the required price for the method.
+5. Available integrations may include:
 
-Select the donation action.
+   * Hosted card payment
+   * ADA/Coxy Wallet
+   * ADA/CIP-30
+   * BTC
+   * ETH
+6. Save.
+7. Test the receiving configuration before depending on it for real sales. 
 
-Coxy Wallet opens the transaction process.
+**87. Configure shipping charges**
 
-Review:
+1. Edit a physical-product listing.
+2. Enable delivery/shipping.
+3. Enter the applicable shipping charge.
+4. Add any required shipping information.
+5. Save.
+6. Buyers will see the applicable delivery amount during checkout. 
 
-* The recipient address.
-* The ADA amount.
-* Your wallet balance.
+**88. Publish, pause or edit a listing**
 
-Approve the transaction only when the details are correct.
+1. Open **My Shop**.
+2. Find your listing.
+3. Choose **Edit** to change its details.
+4. Save changes.
+5. Use **Pause/Deactivate** when temporarily unavailable.
+6. Use **Reactivate/Publish** when ready to sell again. 
 
+**89. Delete your Marketplace listing**
 
+1. Open My Shop.
+2. Find your own listing.
+3. Choose **Delete**.
+4. Confirm.
+5. The listing is removed according to the Marketplace rules.
+6. You can only delete listings owned by your Participant seller account. 
 
-# 27. 🖼️ Use the Community Gallery
+**90. Fulfil Marketplace orders as a seller**
 
-Open:
+1. Open seller Marketplace orders.
+2. Select a customer's order.
+3. Review payment status.
+4. Confirm/process the order.
+5. For a physical product, prepare shipment.
+6. Mark it as shipped.
+7. Add carrier information.
+8. Add the tracking number/link.
+9. Mark the order delivered/completed when appropriate. 
 
-**Gallery**
 
-The Gallery is divided into different areas.
 
-### 👥 Attendees
+# S. Event appearance and Sign out
 
-This section contains attendance images from Participants who gave public Gallery consent.
+**91. Event-scoped themes**
 
-### 📷 Public
+Participants do not configure event themes.
 
-This section contains public event photographs and memories.
+1. Open an event.
+2. Coxy Events automatically uses the theme selected by its Organizer.
+3. The theme can continue through Event, RSVP, Check-in, feedback and Gallery views.
+4. Opening another event can show that event's own theme.
+5. Participants cannot edit the Organizer's theme. 
 
-### 📢 Shared Text
+**92. Sign out safely**
 
-This section contains public community information.
+1. Open the **Participant** menu.
+2. Choose **Sign out**.
+3. Coxy Events clears the Participant authorization/session.
+4. The coordinated logout also clears the central Coxygen/Coxy Wallet browser session.
+5. Return to the signed-out Coxy Events state.
+6. This prevents another person using the same browser from inheriting your Participant/Coxy Wallet session. 
 
-### 🎤 Shared Audio/Video
+The practical Participant journey is therefore:
 
-This section contains public Audio and Video clips.
-
-### 🛒 Marketplace
-
-This section contains paid resources offered by Organizers and Participants.
-
-### 🔎 Search
-
-This section helps you find community information.
-
-Gallery content can remain available after an event finishes.
-
-This creates a permanent event-community archive unless the Organizer disables the public Gallery for that event.
-
-
-
-# 28. 🔎 Use Community Search
-
-Open:
-
-**Gallery → Search**
-
-Search can help you find community resources.
-
-You can search using information such as:
-
-* Event name.
-* Event ID.
-* Shared Text.
-* Marketplace listing.
-* Public Audio/Video information.
-
-For example:
-
-```text
-Plutus
-```
-
-or:
-
-```text
-EVT-7EEFF28946
-```
-
-Search is especially useful after many events and resources have accumulated.
-
-
-
-# 29. ⭐ Rate and Comment on an Event
-
-After attending an event, open your Participant history.
-
-Find the event.
-
-Select:
-
-**Rate, comment**
-
-Provide your rating and feedback.
-
-Try to make feedback useful to the Organizer.
-
-For example:
-
-> The smart contract examples were useful. More time for practical coding exercises would make the next workshop even better.
-
-Constructive feedback can help Organizers improve future events.
-
-
-
-# 30. ❓ Send an Event Enquiry
-
-If you need more information before attending an event, use the event enquiry feature.
-
-Open the relevant event.
-
-Find the enquiry action.
-
-Enter your question clearly.
-
-For example:
-
-> Do I need to bring my own laptop for the Plutus workshop?
-
-Submit the enquiry.
-
-The Organizer can review event enquiries from the Organizer Dashboard.
-
-
-
-# 31. 🔔 Use Notifications
-
-The top navigation contains:
-
-**Notifications**
-
-A red number indicates unread notifications.
-
-For example:
-
-```text
-Notifications 2
-```
-
-Notifications may tell you about activity such as:
-
-* Subscription purchases.
-* Marketplace purchases.
-* Shared-resource activity.
-* Commerce activity.
-* Other supported account events.
-
-Open Notifications regularly when you are actively participating in events or Marketplace activity.
-
-
-
-# 32. 📜 View Your Event History
-
-Open:
-
-**Participant → Past events attended**
-
-The Attendance History page shows events where your attendance was recorded.
-
-Each event card can provide actions such as:
-
-**View Event**
-
-**Gallery**
-
-**Rate, comment**
-
-**Notes & Photos**
-
-Your history gives you a convenient record of events you actually attended.
-
-This is different from simply viewing or joining an event.
-
-
-
-# 33. 🔗 Link Coxy Events with Coxygen
-
-Coxy Events can operate independently from your broader Coxygen profile.
-
-Linking is optional.
-
-After signing in, you may see an option such as:
-
-**Link Events with Coxygen**
-
-Use this only if you want supported event/profile activity linked with your Coxygen account.
-
-You do not need to link the services merely to use normal Coxy Events Participant features.
-
-
-
-# 34. 🔐 Protect Your Wallet and Private Information
-
-Your Coxy Wallet is used for important Cardano actions.
-
-Follow these basic security rules.
-
-**Never publish your wallet seed phrase.**
-
-**Never publish your private keys.**
-
-**Never share your Coxy Wallet PIN in Public Shared Text.**
-
-**Never send your PIN through private messages.**
-
-**Always check the ADA amount before approving a payment.**
-
-**Always check the receiving wallet before approving a payment.**
-
-**Do not assume that a public wallet address is trustworthy simply because somebody posted it. Check the identity of the person who published it.**
-
-Coxy Events displays the name of the person who published public information to make public sharing more accountable.
-
-
-
-# 35. ✅ Recommended Participant Workflow
-
-A beginner can follow this simple process.
-
-### Step 1 — Sign in
-
-Open Participant and sign in using your Coxy Wallet PIN.
-
-### Step 2 — Complete your profile
-
-Make sure your Participant information and email address are correct.
-
-### Step 3 — Find an event
-
-Browse or search for an event that interests you.
-
-### Step 4 — Read the event information
-
-Check the date, time, location, Organizer, and event requirements.
-
-### Step 5 — Join the event
-
-Complete the RSVP.
-
-### Step 6 — Share your referral
-
-If referrals are enabled, invite other people using your Participant referral information.
-
-### Step 7 — Attend the event
-
-On the event day, use the current venue nonce and normal Check-in process where required.
-
-### Step 8 — Create your personal event record
-
-Take notes and save private photographs, Audio, or Video.
-
-### Step 9 — Contribute to the community
-
-Publish appropriate photos, Shared Text, Audio, or Video when you want them to be publicly visible.
-
-### Step 10 — Buy more capacity if required
-
-If you reach your free Audio or Video allowance, purchase the appropriate event subscription with ADA.
-
-### Step 11 — Sell useful resources
-
-If you created valuable event material, publish a free Shared Text teaser and create a Marketplace listing.
-
-### Step 12 — Explore the Marketplace
-
-Purchase useful resources created by Organizers and other Participants.
-
-### Step 13 — Give feedback
-
-After the event, rate it and leave a helpful comment.
-
-### Step 14 — Return to the Gallery
-
-Continue viewing the people, memories, resources, Audio, Video, and Marketplace content associated with the event.
-
-
-
-# 36. 📖 Glossary of Terms
-
-### 🙋 Participant
-
-A Participant is a Coxy Events community member who can discover events, RSVP, attend events, create event memories, buy subscriptions, and use Marketplace features.
-
-### 👤 Organizer
-
-An Organizer owns and manages an event.
-
-The Organizer controls event configuration, attendance management, subscriptions, Gallery visibility, moderation, and other event settings.
-
-### 👮 Gatekeeper
-
-A Gatekeeper is a person authorized by an Organizer to help with event attendance management.
-
-### 🎟️ Event
-
-An Event is an activity created by an Organizer inside Coxy Events.
-
-Each event can have its own Participants, Gallery, subscriptions, Marketplace resources, attendance records, and settings.
-
-### 🆔 Event ID
-
-An Event ID is the unique public identifier assigned to an event.
-
-For example:
-
-```text
-EVT-7EEFF28946
-```
-
-It helps connect information to the correct event.
-
-### ✅ RSVP
-
-RSVP records your intention to attend an event.
-
-An RSVP is not the same as actual attendance.
-
-### 📍 Check-in
-
-Check-in records that you attended the event.
-
-### 🔢 Venue nonce
-
-A venue nonce is a temporary six-digit code used by supported event attendance processes.
-
-It changes periodically.
-
-### 🆔 Referral ID
-
-A referral ID identifies you when you invite another person to an event without requiring your email address to be exposed in the referral URL.
-
-### 🤝 Referral
-
-A referral occurs when another person reaches an event through your referral information.
-
-A successful referral reward may depend on the referred Participant actually checking in.
-
-### 💰 Referral reward
-
-A referral reward is an ADA amount configured by an Organizer for qualifying referrals.
-
-### 📝 Event note
-
-An Event note is information you record while attending or reviewing an event.
-
-It may be private depending on the selected visibility.
-
-### 📷 Public memory
-
-A public memory is a Participant-published event photograph that can appear in the Gallery.
-
-### 👥 Attendee image
-
-An attendee image is attendance evidence associated with a Participant who allowed it to appear publicly.
-
-### 🎤 Audio clip
-
-An Audio clip is an event-linked recording.
-
-The free Participant allowance is currently limited per event, and an Organizer can offer a paid higher allowance.
-
-### 🎥 Video clip
-
-A Video clip is an event-linked MP4 recording.
-
-Video clips are subject to duration, resolution, and allowance limits.
-
-### 🌍 Public content
-
-Public content can be seen by the wider Coxy Events community.
-
-### 🔒 Private content
-
-Private content is intended only for the authorized Participant or specified recipient.
-
-### 📢 Shared Text
-
-Shared Text is information published or shared through Coxy Events.
-
-It can be private or public depending on the selected sharing method.
-
-### 🎫 Subscription
-
-A subscription is an event-specific ADA purchase that increases a Participant's available capacity or entitlement.
-
-### 🎧 Audio subscription
-
-An Audio subscription increases the Participant's Audio clip allowance for a particular event.
-
-### 🎥 Video subscription
-
-A Video subscription increases the Participant's Video clip allowance for a particular event.
-
-### 🛒 Marketplace
-
-The Marketplace is where Organizers and Participants can sell premium digital resources for ADA.
-
-### 📰 Public teaser
-
-A public teaser is the free information shown before someone buys a Marketplace resource.
-
-### 🔓 Premium resource
-
-A premium resource is information or a file that becomes available after payment.
-
-It can include text, links, documents, Audio, Video, or a collection of resources.
-
-### 👨‍💻 Seller
-
-A Seller is an Organizer or Participant offering a resource through the Marketplace.
-
-### 🛍️ Buyer
-
-A Buyer is a Participant or other supported user purchasing a Marketplace resource.
-
-### ₳ ADA
-
-ADA is the native cryptocurrency of the Cardano blockchain.
-
-Coxy Events uses ADA for supported subscriptions, Marketplace transactions, donations, advertising, and other payments.
-
-### 👛 Coxy Wallet
-
-Coxy Wallet is the Cardano wallet integrated with Coxy Events for supported sign-in and ADA transactions.
-
-### 🔑 Wallet PIN
-
-The Coxy Wallet PIN is the seven-digit PIN used to access the appropriate wallet functionality.
-
-It should remain private.
-
-### 🧱 UTxO
-
-A UTxO is an unspent Cardano transaction output.
-
-Wallets consume UTxOs when constructing new Cardano transactions.
-
-### 🖼️ Gallery
-
-The Gallery is Coxy Events' community archive for attendees, public memories, Shared Text, Audio/Video, Marketplace resources, and event discovery.
-
-### 🔎 Community Search
-
-Community Search helps users find public event resources across Coxy Events.
-
-### ⭐ Rating
-
-A rating is a Participant's evaluation of an event.
-
-### 💬 Feedback
-
-Feedback is a written comment about an event.
-
-### ❓ Enquiry
-
-An enquiry is a question that a Participant sends to an Event Organizer.
-
-### 🔔 Notification
-
-A Notification tells you about relevant activity associated with your Coxy Events account.
-
-### 🛡️ Moderation
-
-Moderation is the process used by an Event Organizer to review reported public content and control what remains publicly visible.
-
-### 📣 Advertisement
-
-An Advertisement is paid promotional content displayed in Coxy Events' advertising areas.
-
-### 👁️ Impression
-
-An impression means an advertisement was displayed.
-
-### 🖱️ Advert click
-
-An advert click means a visitor selected an advertisement.
-
-
-# 🎉 Conclusion
-
-A Coxy Events Participant does much more than simply RSVP for an event.
-
-You can **discover events, attend them, prove attendance, invite others, take personal notes, preserve photographs, record Audio and Video, communicate privately, contribute public information, buy additional media capacity, sell valuable resources, purchase resources from other community members, donate ADA, rate events, and remain connected to the event community after the event ends**.
-
-For a new Participant, the easiest sequence to remember is:
-
-**Sign in → Find Event → Join → Attend → Check in → Capture memories → Share → Subscribe if needed → Buy or sell resources → Give feedback → Return to the Gallery.**
+**Signup/Signin → Verify Profile → Browse Events → Join/RSVP → Share Referral → Check in → Optional Onchain Proof → Participate → Journal/Photos/Audio/Video → Check out → Rate Event → Review History → Use Gallery → Buy Event Resources/Marketplace Items → Optionally Sell in Marketplace → Sign out.**
