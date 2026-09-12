@@ -234,6 +234,12 @@ https://cardanoafrica.live/
 
 https://cardano.wims.io/
 
+### h. Financial Support/Stipend and Other part-time work
+
+If you are already receiving stipend from government or other organization please disclose as that organization has specific outcomes to be met like some need registers, reports on their students performances, etc. Also let those organizations sponsoring you know Tobb, Coxygen, Cardano based in Johannesburg 7 Gold Reef Road, Ormonde is where you are doing your WIL/IE and they must communicate directly with us.
+
+Also we had students doing part-time work to suppliment their income in other non IT areas and as such could not commit well to the activities resulting in low marks. To assist with this, communicate with us and together we will try to find solutions which do not compromise your studies.
+
 ## 9. Entrepreneurship
 
 Students are strongly encouraged to develop an **entrepreneurial mindset**.
