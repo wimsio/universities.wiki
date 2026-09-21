@@ -264,7 +264,7 @@ AUDIT, RESERVE AND ACCOUNTING LAYER
 
 # 9. Canonical Stablecoin Model
 
-<img width="1698" height="926" alt="ChatGPT Image Sep 21, 2026, 10_45_15 AM-3" src="https://github.com/user-attachments/assets/449bf578-1807-480a-9f8b-50a658d16cf8" />
+<img  alt="ChatGPT Image Sep 21, 2026, 10_45_15 AM-3" src="https://github.com/user-attachments/assets/449bf578-1807-480a-9f8b-50a658d16cf8" />
 
 Ntokazi Protocol should initially support existing approved stablecoins rather than immediately attempting to become an unlicensed stablecoin issuer.
 
@@ -947,7 +947,7 @@ GET  /governance/configuration
 
 # 36. External APIs
 
-<img width="1698" height="926" alt="ChatGPT Image Sep 21, 2026, 10_45_22 AM-6" src="https://github.com/user-attachments/assets/d5b28245-c1ed-4cde-904b-f429c42970db" />
+<img  alt="ChatGPT Image Sep 21, 2026, 10_45_22 AM-6" src="https://github.com/user-attachments/assets/d5b28245-c1ed-4cde-904b-f429c42970db" />
 
 The first production architecture should anticipate the following external integrations.
 
@@ -1318,7 +1318,7 @@ These rules are significantly more important than a machine-learning risk score.
 
 # 44. Signing Infrastructure
 
-<img width="1698" height="926" alt="ChatGPT Image Sep 21, 2026, 10_45_24 AM-7" src="https://github.com/user-attachments/assets/14f67a9e-c406-4e48-bee5-be186d422572" />
+<img  alt="ChatGPT Image Sep 21, 2026, 10_45_24 AM-7" src="https://github.com/user-attachments/assets/14f67a9e-c406-4e48-bee5-be186d422572" />
 
 Production signing must be separated from the public application.
 
@@ -1437,7 +1437,6 @@ Audit logs must be tamper evident.
 # 49. Governance
 
 <img  alt="ChatGPT Image Sep 21, 2026, 10_45_25 AM-8" src="https://github.com/user-attachments/assets/29d9fbaa-bfb9-4587-b598-5e001d49af65" />
-<img width="1698" height="926" alt="ChatGPT Image Sep 21, 2026, 10_45_27 AM-9" src="https://github.com/user-attachments/assets/33719ff6-0ab1-431b-b545-7141cf890c92" />
 
 Ntokazi Protocol will eventually require protocol governance.
 
