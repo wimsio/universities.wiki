@@ -1,6 +1,7 @@
-<img  alt="ChatGPT Image Sep 21, 2026, 10_45_12 AM-1" src="https://github.com/user-attachments/assets/f0fda911-eae9-4195-858b-0f8b16f0a786" />
+<img  alt="ChatGPT Image Sep 22, 2026, 05_27_03 PM-1" src="https://github.com/user-attachments/assets/29418ba9-60ed-475a-9ba1-148c38b9ad8e" />
 
-## Coxygen Universal Settlement Protocol
+
+## Coxygen Universal Settlement Protocol CUSP(Ntokazi)
 
 ### Zero-Fee User Experience, Cross-Chain and Cross-Border Universal Stablecoin Settlement with Programmable Compliance, Privacy, Decentralized Attestation, Selective Disclosure, AI-Assisted Cybersecurity and Decentralized Peer-to-Peer Bridging
 
@@ -119,7 +120,7 @@ Merchants will be able to request settlement in the currency and network they pr
 
 A merchant may request South African rand while a customer owns USDC on Ethereum. Another merchant may request a euro-denominated stablecoin on Cardano while a customer holds another supported stable asset on Solana.
 
-<img alt="ChatGPT Image Sep 21, 2026, 10_45_13 AM-2" src="https://github.com/user-attachments/assets/521abd52-141a-47fb-93c7-332e18d4a4c9" />
+<img  alt="ChatGPT Image Sep 22, 2026, 05_27_05 PM-2" src="https://github.com/user-attachments/assets/cdb56e3f-cf20-44a6-bd8d-2742ffff747d" />
 
 Ntokazi Protocol will calculate whether an acceptable route exists and present the customer with the complete amount before execution.
 
@@ -264,7 +265,7 @@ AUDIT, RESERVE AND ACCOUNTING LAYER
 
 # 9. Canonical Stablecoin Model
 
-<img  alt="ChatGPT Image Sep 21, 2026, 10_45_15 AM-3" src="https://github.com/user-attachments/assets/449bf578-1807-480a-9f8b-50a658d16cf8" />
+<img  alt="ChatGPT Image Sep 22, 2026, 05_27_07 PM-3" src="https://github.com/user-attachments/assets/ec5757d5-3de5-4808-a12c-f6875bdef988" />
 
 Ntokazi Protocol should initially support existing approved stablecoins rather than immediately attempting to become an unlicensed stablecoin issuer.
 
@@ -311,9 +312,9 @@ Bridge accounting must maintain this invariant continuously rather than only dur
 
 Cardano will be an important settlement and policy layer because its eUTXO architecture allows transaction validity to be expressed using explicit transaction inputs and outputs.
 
-The recommended smart-contract implementation language will be **Aiken**.
+The  smart-contract implementation language will be **Plutus Haskell**.
 
-Aiken is specifically designed for Cardano validators and compiles to Untyped Plutus Core.
+Plutus Haskell is specifically designed for Cardano validators and compiles to Untyped Plutus Core.
 
 The Cardano component will contain validators for:
 
@@ -485,7 +486,7 @@ without treating an ordinary blockchain wallet address as a complete legal ident
 
 # 19. Midnight Privacy Layer
 
-<img  alt="ChatGPT Image Sep 21, 2026, 10_45_17 AM-4" src="https://github.com/user-attachments/assets/3dd55ddb-68d1-4310-a5d0-b6706e401903" />
+<img  alt="ChatGPT Image Sep 22, 2026, 05_27_09 PM-4" src="https://github.com/user-attachments/assets/7f81a87c-7a20-4ef0-bbe8-eed50d357668" />
 
 Midnight will provide privacy-preserving smart contracts for private credentials and selective disclosure.
 
@@ -634,7 +635,7 @@ Ntokazi Protocol should not use a model where all customer bridge assets enter o
 
 Instead Ntokazi Protocol will use an **intent and solver architecture**.
 
-<img  alt="ChatGPT Image Sep 21, 2026, 10_45_21 AM-5" src="https://github.com/user-attachments/assets/a3c2cb6f-0c93-4b59-9e38-43b23e641c46" />
+<img  alt="ChatGPT Image Sep 22, 2026, 05_27_11 PM-5" src="https://github.com/user-attachments/assets/b9544bfb-a510-43bb-827f-ef626f7f7bb4" />
 
 A user creates an intent such as:
 
@@ -984,7 +985,7 @@ The recommended core stack is:
 
 ```text
 cardano-node
-Aiken
+Plutus Haskell
 Ogmios
 Kupo
 Mesh SDK
@@ -1318,7 +1319,7 @@ These rules are significantly more important than a machine-learning risk score.
 
 # 44. Signing Infrastructure
 
-<img  alt="ChatGPT Image Sep 21, 2026, 10_45_24 AM-7" src="https://github.com/user-attachments/assets/14f67a9e-c406-4e48-bee5-be186d422572" />
+<img  alt="ChatGPT Image Sep 22, 2026, 05_27_13 PM-6" src="https://github.com/user-attachments/assets/3078e64d-2b40-4af5-89aa-4e515a006c90" />
 
 Production signing must be separated from the public application.
 
@@ -1681,7 +1682,7 @@ No real funds should be handled.
 Build:
 
 ```text
-Aiken contracts
+Plutus Haskell contracts
 Cardano node infrastructure
 Ogmios
 Kupo
@@ -1720,7 +1721,8 @@ The team must explicitly test key rotation and credential revocation.
 
 # 58. Phase 4 — Midnight Privacy
 
-<img  alt="ChatGPT Image Sep 21, 2026, 10_45_29 AM-10" src="https://github.com/user-attachments/assets/0c88ff7e-65bf-42ff-bd54-db98593844bc" />
+<img  alt="ChatGPT Image Sep 22, 2026, 05_27_15 PM-7" src="https://github.com/user-attachments/assets/d57ecaf0-1cb8-4ab2-9e05-ca0d0a1c031a" />
+
 
 **Duration: 12 to 16 weeks**
 
@@ -1902,7 +1904,7 @@ The core team should contain approximately:
 ```text
 1 programme director
 1 protocol architect
-2 Cardano/Aiken engineers
+2 Cardano/Plutus Haskell engineers
 2 EVM engineers
 1 Solana engineer
 2 Midnight/zero-knowledge engineers
@@ -2062,7 +2064,7 @@ integer handling
 denial-of-service conditions
 ```
 
-For Cardano specifically the team should follow established eUTXO design patterns and explicitly test against double-satisfaction issues. Aiken's documentation includes security-oriented design patterns addressing these classes of eUTXO concerns.
+For Cardano specifically the team should follow established eUTXO design patterns and explicitly test against double-satisfaction issues. Plutus Haskell has security-oriented design patterns addressing these classes of eUTXO concerns.
 
 # 71. Data Protection
 
@@ -2319,7 +2321,7 @@ Ntokazi Protocol/
 │   └── shared/
 │
 ├── contracts/
-│   ├── aiken/
+│   ├── plutus-haskell/
 │   ├── compact/
 │   ├── solidity/
 │   └── solana/
@@ -2563,7 +2565,7 @@ That is the fundamental purpose of CUSP.
 
 # 85. Conclusion
 
-<img  alt="ChatGPT Image Sep 21, 2026, 10_45_12 AM-1" src="https://github.com/user-attachments/assets/0cf5fed5-91dd-479a-980e-b96c39808e7d" />
+<img  alt="ChatGPT Image Sep 22, 2026, 05_27_17 PM-8" src="https://github.com/user-attachments/assets/a8ae5729-c1ba-4e62-b00f-c2aab27696f2" />
 
 Ntokazi Protocol has the potential to become substantially more important than a cross-chain bridge.
 
