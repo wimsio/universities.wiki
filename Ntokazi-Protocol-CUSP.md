@@ -948,7 +948,8 @@ GET  /governance/configuration
 
 # 36. External APIs
 
-<img  alt="ChatGPT Image Sep 21, 2026, 10_45_22 AM-6" src="https://github.com/user-attachments/assets/d5b28245-c1ed-4cde-904b-f429c42970db" />
+<img  alt="ChatGPT Image Sep 22, 2026, 05_27_19 PM-9" src="https://github.com/user-attachments/assets/656d681f-e3d1-481b-bc37-b44df03cc6cb" />
+
 
 The first production architecture should anticipate the following external integrations.
 
@@ -1437,7 +1438,7 @@ Audit logs must be tamper evident.
 
 # 49. Governance
 
-<img  alt="ChatGPT Image Sep 21, 2026, 10_45_25 AM-8" src="https://github.com/user-attachments/assets/29d9fbaa-bfb9-4587-b598-5e001d49af65" />
+<img  alt="ChatGPT Image Sep 22, 2026, 05_27_21 PM-10" src="https://github.com/user-attachments/assets/1b3d5a2f-4f46-4363-82d5-a415ea282a16" />
 
 Ntokazi Protocol will eventually require protocol governance.
 
@@ -2041,8 +2042,7 @@ The objective is to determine whether the protocol fails safely.
 
 # 70. Smart Contract Audit Requirement
 
-<img  alt="ChatGPT Image Sep 21, 2026, 10_45_15 AM-3" src="https://github.com/user-attachments/assets/434d0fc8-798d-4cba-89e2-ca3467572400" />
-
+<img  alt="ChatGPT Image Sep 22, 2026, 05_27_07 PM-3" src="https://github.com/user-attachments/assets/57da6637-2e3a-4a15-af82-ffc2f7963911" />
 
 No unaudited contract should control economically significant production funds.
 
