@@ -1,7 +1,5 @@
 <img alt="ChatGPT Image Sep 30, 2026, 05_51_56 AM" src="https://github.com/user-attachments/assets/ee23b359-867f-4c52-a912-dfdaab172654" />
 
-# Coxygen Global Cardano Partners Empowerment Programme
-
 ## Executive Strategic & Operating Framework | 2027-2031
 
 *A global grassroots programme connecting digital education, entrepreneurship, women empowerment and responsible blockchain innovation.*
