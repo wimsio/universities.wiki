@@ -1,7 +1,5 @@
 <img alt="ChatGPT Image Sep 30, 2026, 05_51_56 AM" src="https://github.com/user-attachments/assets/ee23b359-867f-4c52-a912-dfdaab172654" />
 
-[Coxygen-Global-Cardano-Partners-Empowerment-Programme](https://github.com/wimsio/universities/wiki/Coxygen-Global-Cardano-Partners-Empowerment-Programme)
-
 [COXYGEN-GLOBAL-PARTNERS-&-COUNTRY-CHAPTERS-OPERATING-FRAMEWORK](https://github.com/wimsio/universities/wiki/COXYGEN-GLOBAL-PARTNERS-&-COUNTRY-CHAPTERS-OPERATING-FRAMEWORK)
 
 [COXYGEN-GLOBAL-CARDANO-PARTNERS-EMPOWERMENT-PROGRAMME-STRATEGIC-PLAN](https://github.com/wimsio/universities/wiki/COXYGEN-GLOBAL-CARDANO-PARTNERS-EMPOWERMENT-PROGRAMME-STRATEGIC-PLAN)
