@@ -1,5 +1,36 @@
 <img alt="ChatGPT Image Sep 30, 2026, 05_51_56 AM" src="https://github.com/user-attachments/assets/ee23b359-867f-4c52-a912-dfdaab172654" />
 
+Reasons for this Videos Contests:
+
+* This promotes creative engagements of participants based on their Cardano education
+* Created videos will form educational materials for others for years to come
+* This is also a form of acknowledgement of participants contribution to the ecosystem as 133 participants who will enter will each claim 20 ada via smart contract - thus this improves wallet training they had.
+* This will strengthen participants bond with Cardano and even trigger further research about other Cardano possibilities.
+* This will further grow activities of Coxygen Global and dApp development like Coxy Wallet
+* This will improve Coxy Wallet into a future Cardano wallet with organic adoption
+
+**Examples of Videos on Cardano**
+
+1. * [One Wallet Many Chains - Coxy Wallet](https://youtu.be/rEEY5gTY3VI?si=ei8RHCE8fBdOVjle)
+
+1. * [Build Yourself Build Your Future](https://youtu.be/cyRHsI2yhdE?si=KtThjd93BqVhN23S)
+
+1. * [We Owe You Cardano](https://youtu.be/efbRjkkqTrk?si=dVSJFobNkBCu7pFR)
+
+1. * [Destiny](https://youtu.be/ZZDMtE552YE?si=OPAQkmYqEwz-RkBz)
+
+1. * [Mothers](https://youtu.be/l5bMC3Ju5V8?si=iz_7fhzkHni0ELZA)
+
+1. * [Coxygen - Helios Coxylib](https://youtu.be/YVZy66zOAL4?si=R-pvoIiEw1cJuTG8)
+
+1. * [Cardano 8 Ouroboros Years](https://youtu.be/wbIupq1bpqo?si=AjlU96gz9TtU2oTY)
+
+1. * [Global United Innovators](https://youtu.be/tMJzJjViMis?si=IaRt5cTO3QskvtGW)
+
+1. * [ELPIS FAI DUET - Ubuntu & Technology](https://youtu.be/Gvg2gueY26c?si=vYErDONupoO0b0Ic)
+
+**Coxygen Global Framework and Strategic Plan Further Reference Links**
+
 [COXYGEN-GLOBAL-PARTNERS-&-COUNTRY-CHAPTERS-OPERATING-FRAMEWORK](https://github.com/wimsio/universities/wiki/COXYGEN-GLOBAL-PARTNERS-&-COUNTRY-CHAPTERS-OPERATING-FRAMEWORK)
 
 [COXYGEN-GLOBAL-CARDANO-PARTNERS-EMPOWERMENT-PROGRAMME-STRATEGIC-PLAN](https://github.com/wimsio/universities/wiki/COXYGEN-GLOBAL-CARDANO-PARTNERS-EMPOWERMENT-PROGRAMME-STRATEGIC-PLAN)
