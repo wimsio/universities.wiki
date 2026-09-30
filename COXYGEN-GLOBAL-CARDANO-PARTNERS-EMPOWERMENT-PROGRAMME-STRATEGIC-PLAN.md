@@ -1,5 +1,11 @@
 ## Strategic Plan 2027–2031
 
+[Coxygen-Global-Cardano-Partners-Empowerment-Programme](https://github.com/wimsio/universities/wiki/Coxygen-Global-Cardano-Partners-Empowerment-Programme)
+
+[COXYGEN-GLOBAL-PARTNERS-&-COUNTRY-CHAPTERS-OPERATING-FRAMEWORK](https://github.com/wimsio/universities/wiki/COXYGEN-GLOBAL-PARTNERS-&-COUNTRY-CHAPTERS-OPERATING-FRAMEWORK)
+
+[COXYGEN-GLOBAL-CARDANO-PARTNERS-EMPOWERMENT-PROGRAMME-STRATEGIC-PLAN](https://github.com/wimsio/universities/wiki/COXYGEN-GLOBAL-CARDANO-PARTNERS-EMPOWERMENT-PROGRAMME-STRATEGIC-PLAN)
+
 ### Digital Transformation, Education, Entrepreneurship, Women Empowerment and Decentralised Technology Infrastructure
 
 **Planning Period:** January 2027 – December 2031  
