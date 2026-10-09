@@ -29,6 +29,52 @@ Reasons for this Videos Contests:
 
 1. * [ELPIS FAI DUET - Ubuntu & Technology](https://youtu.be/Gvg2gueY26c?si=vYErDONupoO0b0Ic)
 
+## What? — Empowering Everyone to Participate in the Cardano Ecosystem
+
+**Bringing new members into the Cardano ecosystem does not mean that everyone must become a software developer.** Cardano is much more than programming. It is an ecosystem of innovation, education, entrepreneurship, governance, creativity and economic opportunity.
+
+Attracting new members is only the beginning. **To retain them, we must provide meaningful value, opportunities to participate and practical ways to contribute**, regardless of their technical background, education, age or financial circumstances.
+
+### Our Approach: Learn, Create, Promote and Earn
+
+This initiative empowers participants to use everyday devices, including smartphones, tablets and computers, together with accessible Artificial Intelligence (AI) tools, to create **educational, entertaining and promotional content** in the form of images, audio and videos.
+
+Participants can develop creative content showcasing Cardano, blockchain technologies, community projects and real-world applications.
+
+### Areas of Participation
+
+1. **Stake Pool Operators (SPOs):** Create promotional and educational content explaining staking, decentralization, network security and the importance of supporting stake pools.
+
+2. **Delegated Representatives (DReps):** Promote Cardano governance, community participation, voting, transparency and decentralized decision-making.
+
+3. **Blockchain Wallets:** Produce tutorials, demonstrations and promotional content about Coxy Wallet, Eternl, Lace and other wallets, highlighting their features and practical uses.
+
+4. **Decentralized Identity (DID):** Explain self-sovereign identity, digital credentials, identity verification and privacy-preserving applications.
+
+5. **Smart Contract Development:** Create beginner-friendly educational content introducing Plutus/Haskell, Aiken, Lucid, Helios and other blockchain development tools.
+
+6. **Blockchain Infrastructure and DeFi:** Showcase Cardano nodes, the ledger, Ouroboros consensus, blockchain explorers, decentralized exchanges (DEXs), decentralized applications and related technologies.
+
+7. **Privacy and Midnight:** Promote Midnight, privacy-enhancing technologies, selective disclosure, data protection and privacy-preserving blockchain applications.
+
+8. **Cross-Chain Collaboration:** Encourage educational and creative content about other blockchains, interoperability and opportunities to collaborate with communities across the wider Web3 ecosystem.
+
+### Why This Matters
+
+The goal is to transform newcomers from passive observers into **active contributors, creators, educators, promoters and entrepreneurs**.
+
+A participant does not need to write smart contracts to contribute meaningfully to Cardano. Someone who creates an engaging educational video, explains how staking works, promotes a community stake pool or introduces blockchain technology in a local language is already contributing to ecosystem growth.
+
+Through AI-assisted creativity, participants can develop digital skills, build portfolios, discover entrepreneurial opportunities, support Cardano projects and potentially earn rewards through competitions, sponsorships and other approved initiatives.
+
+**Our vision is simple:**
+
+**Bring people to Cardano. Give them value. Equip them with skills. Create opportunities. Empower them to contribute. Give them reasons to stay.**
+
+Cardano's long-term success depends not only on the developers building its technology, but also on the communities that understand, use, promote and benefit from it.
+
+**Cardano is for everyone — not just developers.**
+
 **Coxygen Global Framework and Strategic Plan Further Reference Links**
 
 [COXYGEN-GLOBAL-PARTNERS-&-COUNTRY-CHAPTERS-OPERATING-FRAMEWORK](https://github.com/wimsio/universities/wiki/COXYGEN-GLOBAL-PARTNERS-&-COUNTRY-CHAPTERS-OPERATING-FRAMEWORK)
