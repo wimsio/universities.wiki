@@ -29,6 +29,52 @@ Raisons d’organiser ces concours vidéo :
 
 1. * [ELPIS FAI DUET – Ubuntu et technologie](https://youtu.be/Gvg2gueY26c?si=vYErDONupoO0b0Ic)
 
+## Quoi ? — Permettre à chacun de participer à l’écosystème Cardano
+
+**Attirer de nouveaux membres dans l’écosystème Cardano ne signifie pas que tout le monde doit devenir développeur de logiciels.** Cardano va bien au-delà de la programmation. C’est un écosystème d’innovation, d’éducation, d’entrepreneuriat, de gouvernance, de créativité et d’opportunités économiques.
+
+Attirer de nouveaux membres n’est que la première étape. **Pour les fidéliser, nous devons leur apporter une réelle valeur ajoutée, leur offrir des opportunités de participation et leur donner des moyens concrets de contribuer**, quels que soient leurs compétences techniques, leur niveau d’éducation, leur âge ou leur situation financière.
+
+### Notre approche : Apprendre, Créer, Promouvoir et Gagner
+
+Cette initiative permet aux participants d’utiliser des appareils courants, notamment des smartphones, des tablettes et des ordinateurs, ainsi que des outils accessibles d’intelligence artificielle (IA), pour créer **du contenu éducatif, divertissant et promotionnel** sous forme d’images, d’audios et de vidéos.
+
+Les participants peuvent produire des contenus créatifs mettant en valeur Cardano, les technologies blockchain, les projets communautaires et leurs applications concrètes dans la vie quotidienne.
+
+### Domaines de participation
+
+1. **Opérateurs de pools de staking (SPO) :** Créer des contenus promotionnels et éducatifs expliquant le staking, la décentralisation, la sécurité du réseau et l’importance de soutenir les pools de staking.
+
+2. **Représentants délégués (DReps) :** Promouvoir la gouvernance de Cardano, la participation communautaire, le vote, la transparence et la prise de décision décentralisée.
+
+3. **Portefeuilles blockchain :** Produire des tutoriels, des démonstrations et des contenus promotionnels sur Coxy Wallet, Eternl, Lace et d’autres portefeuilles, en présentant leurs fonctionnalités et leurs utilisations pratiques.
+
+4. **Identité décentralisée (DID) :** Expliquer l’identité numérique souveraine, les attestations numériques, la vérification d’identité et les applications respectueuses de la vie privée.
+
+5. **Développement de contrats intelligents :** Créer des contenus éducatifs accessibles aux débutants pour présenter Plutus/Haskell, Aiken, Lucid, Helios et d’autres outils de développement blockchain.
+
+6. **Infrastructure blockchain et finance décentralisée (DeFi) :** Présenter les nœuds Cardano, le registre distribué, le consensus Ouroboros, les explorateurs blockchain, les plateformes d’échange décentralisées (DEX), les applications décentralisées et les technologies associées.
+
+7. **Confidentialité et Midnight :** Promouvoir Midnight, les technologies de protection de la vie privée, la divulgation sélective, la protection des données et les applications blockchain préservant la confidentialité.
+
+8. **Collaboration inter-chaînes :** Encourager la création de contenus éducatifs et créatifs sur d’autres blockchains, l’interopérabilité et les possibilités de collaboration avec les communautés de l’écosystème Web3.
+
+### Pourquoi est-ce important ?
+
+L’objectif est de transformer les nouveaux arrivants, aujourd’hui simples observateurs, en **contributeurs actifs, créateurs, éducateurs, promoteurs et entrepreneurs**.
+
+Il n’est pas nécessaire de savoir programmer des contrats intelligents pour contribuer de manière significative à Cardano. Une personne qui crée une vidéo éducative captivante, explique le fonctionnement du staking, fait connaître un pool de staking communautaire ou présente la technologie blockchain dans une langue locale participe déjà au développement de l’écosystème.
+
+Grâce à la créativité assistée par l’intelligence artificielle, les participants peuvent acquérir des compétences numériques, constituer des portfolios, découvrir des opportunités entrepreneuriales, soutenir des projets Cardano et potentiellement obtenir des récompenses grâce à des concours, des parrainages et d’autres initiatives approuvées.
+
+### Notre vision est simple :
+
+**Attirer les gens vers Cardano. Leur apporter de la valeur. Les former. Créer des opportunités. Leur donner les moyens de contribuer. Leur donner des raisons de rester.**
+
+Le succès à long terme de Cardano dépend non seulement des développeurs qui construisent sa technologie, mais également des communautés qui la comprennent, l’utilisent, la promeuvent et en bénéficient.
+
+**Cardano est pour tout le monde — pas uniquement pour les développeurs.**
+
 **Liens de référence complémentaires sur le cadre et le plan stratégique de Coxygen Global**
 
 [CADRE OPÉRATIONNEL DES PARTENAIRES MONDIAUX ET DES CHAPITRES NATIONAUX DE COXYGEN](https://github.com/wimsio/universities/wiki/COXYGEN-GLOBAL-PARTNERS-&-COUNTRY-CHAPTERS-OPERATING-FRAMEWORK)
