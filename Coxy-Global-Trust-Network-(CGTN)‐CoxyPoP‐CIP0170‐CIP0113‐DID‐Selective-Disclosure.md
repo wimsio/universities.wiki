@@ -1,3 +1,5 @@
+<img  alt="image" src="https://github.com/user-attachments/assets/85f3ac7b-1623-4459-90f7-9fa36395f403" />
+
 ## Plug-and-play decentralized proof of personhood, cybersecurity, Midnight privacy and Cardano programmable asset controls
 
 **Architecture proposal:** v1.3.0 | **Date:** 2026-10-12 | **Status:** Design specification, not a deployed or audited implementation.
