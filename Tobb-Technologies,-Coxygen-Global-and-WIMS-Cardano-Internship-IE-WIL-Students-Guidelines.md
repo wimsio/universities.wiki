@@ -626,6 +626,115 @@ Where significant changes affect students, they will be communicated appropriate
 
 Continued participation in the programme remains subject to compliance with applicable organisational, institutional and legal requirements.
 
+# WORKPLACE DRESS CODE POLICY
+
+**Professional Appearance and Personal Grooming Standards**
+
+**Applies To:** All staff, management, interns, WIL/IE students and temporary staff.
+
+## 16. Purpose
+
+The purpose of this policy is to maintain a professional, respectable, clean, and welcoming workplace. All employees are expected to dress appropriately for their responsibilities while demonstrating professionalism, dignity, and respect for colleagues, customers, and visitors.
+
+## 17. Dress Code for Ladies
+
+**Acceptable Workplace Attire**
+
+- **Formal dresses:** Professional dresses suitable for an office environment.
+- **Skirts:** Smart, appropriately fitted skirts of a professional length.
+- **Trousers:** Tailored formal trousers, chinos, or smart office pants.
+- **Blouses and shirts:** Professional blouses, collared shirts, and smart tops.
+- **Jackets and blazers:** Formal jackets, blazers, and smart cardigans.
+- **Footwear:** Closed-toe formal shoes, smart flats, modest heels, and professional sandals where workplace safety permits.
+- **Accessories:** Tasteful jewellery, watches, handbags, and other professional accessories.
+- **Hair and grooming:** Clean, well-maintained hairstyles, including natural hair, braids, locs, and protective hairstyles.
+- **Makeup:** Optional; where worn, it should be appropriate for the work environment.
+- **Traditional attire:** Professional African and other cultural clothing is welcome.
+
+**Clothing Not Permitted**
+
+- Beachwear, sleepwear, and underwear worn as outerwear.
+- Transparent clothing without appropriate coverage.
+- Clothing that exposes intimate areas.
+- Severely ripped or distressed jeans.
+- Flip-flops or beach slippers in office environments.
+- Clothing displaying offensive language, images, or discriminatory messages.
+
+## 18. Dress Code for Gentlemen
+
+**Acceptable Workplace Attire**
+
+- **Formal suits:** Business suits for official meetings, corporate events, and formal occasions.
+- **Shirts:** Collared, button-down, formal, or smart business-casual shirts.
+- **Trousers:** Tailored trousers, chinos, or other smart business trousers.
+- **Jackets:** Business jackets, blazers, and smart sweaters.
+- **Ties:** Encouraged for formal occasions or where required by the employee's role.
+- **Footwear:** Polished formal shoes, loafers, or other appropriate smart closed-toe shoes.
+- **Belts and accessories:** Neat belts, watches, and professional accessories.
+- **Hair and beard:** Clean, well-maintained hairstyles, beards, and moustaches.
+- **Traditional attire:** Neat, professional African and other cultural attire is acceptable.
+
+**Clothing Not Permitted**
+
+- Vests or sleeveless undershirts worn alone as office attire.
+- Beach shorts, swimwear, and sleepwear.
+- Torn, excessively distressed, or dirty clothing.
+- Flip-flops or beach slippers in office environments.
+- Clothing exposing underwear or intimate areas.
+- Clothing displaying offensive language, images, or discriminatory messages.
+
+## 19. General Dress Code by Occasion
+
+| Occasion | Required Dress Standard |
+|---|---|
+| Monday–Thursday | Business professional or smart business casual |
+| Friday | Smart casual, where authorized |
+| Client meetings | Business professional |
+| Official events | Formal business attire or specified event attire |
+| Fieldwork and technical duties | Appropriate protective or approved work clothing |
+| Cultural celebrations | Neat traditional or cultural attire |
+| Virtual meetings | Professional appearance appropriate to the meeting |
+
+## 20. Personal Hygiene and Grooming
+
+All staff members are expected to:
+
+- Maintain good personal hygiene and wear clean clothing.
+- Ensure clothing is neat, properly fitted, and in good condition.
+- Keep footwear clean and suitable for their duties.
+- Maintain clean and groomed hair, facial hair, and nails.
+- Use fragrances considerately, especially around colleagues with sensitivities.
+- Wear their identification badges where required.
+
+## 21. Equality, Diversity, and Respect
+
+The organization respects individual identity, culture, religion, disability, pregnancy, and personal dignity.
+
+Dress requirements must be applied fairly and without discrimination. Employees may wear appropriate religious head coverings, cultural clothing, natural hairstyles, and other attire consistent with their beliefs or needs.
+
+Reasonable accommodations will be provided where necessary, subject to legitimate health, safety, and operational requirements.
+
+Employees may select the professional clothing options most appropriate to their gender identity and expression.
+
+## 22. Health and Safety
+
+Employees working in laboratories, workshops, construction areas, kitchens, healthcare environments, or other specialized workplaces must comply with applicable protective clothing and footwear requirements.
+
+Personal protective equipment (PPE) takes priority over ordinary fashion requirements whenever workplace safety demands it.
+
+## 23. Compliance and Responsibility
+
+- Employees are responsible for complying with this policy.
+- Supervisors and managers must lead by example.
+- Dress code concerns should be addressed privately, respectfully and consistently.
+- Staff should receive an opportunity to correct inappropriate attire.
+- Repeated non-compliance may be addressed through the organization's established disciplinary procedures.
+- Legitimate requests for religious, cultural, medical, or disability-related accommodations must be considered before action is taken.
+
+## 24. General Principle
+
+**Dress professionally. Be neat. Be comfortable. Respect others. Represent the organization with dignity.**
+
 # Our Expectation
 
 We want students to leave the programme with more than an assessment form.
@@ -638,7 +747,6 @@ Your university or college has given you the theoretical foundation.
 
 **WIL, IE and internships are your opportunity to convert that theory into real-world professional capability.**
 
----
 
 ## Student Acknowledgement
 
