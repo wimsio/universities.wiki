@@ -1,3 +1,5 @@
+[English Community](https://github.com/wimsio/universities/wiki/Coxygen-Global-Cardano-Empowerment-Programme:-Coxy-Events-Proposal)
+
 <img alt="ChatGPT Image Sep 30, 2026, 09_11_56 AM" src="https://github.com/user-attachments/assets/3245175b-4563-4bf7-ac57-c41ea05af9c5" />
 
 Raisons d’organiser ces concours vidéo :
