@@ -1,3 +1,5 @@
+[French Community](https://github.com/wimsio/universities/wiki/Coxygen-Global-Cardano-Empowerment-Programme:-Coxy-Events-Proposal-%E2%80%90-French)
+
 <img  alt="2" src="https://github.com/user-attachments/assets/9c322289-335b-4402-8ba2-795195e2de67" />
 
 Reasons for this Videos Contests:
