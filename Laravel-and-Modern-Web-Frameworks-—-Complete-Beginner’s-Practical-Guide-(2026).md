@@ -1,5 +1,7 @@
 *A single practical Markdown tutorial covering Laravel, MVC, local installation, cPanel deployment, Composer/autoloading, modules, frontend changes, troubleshooting, performance, and a 2026 comparison of leading web frameworks.*
 
+[Download Source Code Bulk-Emailer](https://coxygen.co/upload/)
+
 **Updated:** 18 October 2026. This guide uses the uploaded Bulk-Email-Sender project as an *illustration*, not a substitute for testing the installed version. Commands beginning with `php8.3` target the working Laravel 10 application on Ubuntu. For a brand-new Laravel 13 application, use a supported PHP version (PHP 8.4 is a practical default). This material contains no private database credentials or application secrets.
 
 **Reading map:** Sections 1–9 teach Laravel; section 10 covers database seeders; sections 11–16 compare frameworks and deployment choices; section 17 provides a troubleshooting reference. You can read it sequentially or jump to the part relevant to your project.
