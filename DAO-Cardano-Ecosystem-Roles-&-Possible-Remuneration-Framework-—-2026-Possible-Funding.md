@@ -1,6 +1,6 @@
 *A community discussion paper on rewarding meaningful work, building credible digital reputations, retaining skilled contributors, and financing useful blockchain products without depending permanently on grants.*
 
-**Publication date:** 17 October 2026  
+**Publication date:** 18 October 2026  
 **Status:** Independent, AI-assisted research and discussion draft; open to corrections.  
 **Scope:** Cardano as a practical example, with concepts potentially adaptable to other blockchain ecosystems.
 
@@ -10,7 +10,7 @@
 
 The Cardano ecosystem is more than traders and software developers. It relies on people who govern, research, secure, audit, document, train, translate, organise, maintain infrastructure, deliver products and support customers. Many of these contributions are essential, but the payment models differ: salaries, grants, service contracts, community rewards, protocol-derived income, bounties and voluntary work are not interchangeable. [1][2][9][18][19]
 
-This paper offers **40 possible contributor roles** and several ways those roles might be sustainably funded. The first 15 salary-style figures were reduced **by exactly 50% from an earlier illustrative comparison**; 25 additional roles use separate, conservative scenario budgets. Neither group constitutes an observed Cardano-wide remuneration survey. The tables are *conversation starters*, not offers or official scales.
+This paper presents **40 potential ecosystem roles in one integrated remuneration and funding table**, followed by practical avenues for building income from useful services, grants and responsible enterprise activity. The remuneration figures are **illustrative scenarios for community discussion**, not an observed Cardano-wide salary survey, verified job opportunities, salary recommendations or promises of funding. Every role is presented on equal footing, while the nature of its possible compensation is explicitly identified.
 
 The desired virtuous cycle is simple: **learn → contribute → demonstrate verifiable results → earn trust and reputation → win paid opportunities → deliver safer, higher-quality products → earn customer revenue → reinvest in people and infrastructure**. Funding proposals can start work; satisfied customers, responsible operating margins and repeatable services can keep it going.
 
@@ -23,93 +23,72 @@ In particular, a funding pathway is not an entitlement to treasury money. Approv
 ## 2. Research methodology and conversion rules
 
 - **Reference exchange rate:** `1 ADA = USD 0.2228` (therefore `1 USD ≈ 4.4883 ADA`), observed on **17 October 2026 at 10:30 UTC**. This is a time-specific conversion snapshot, **not** an assumed future ADA price. A public market-history cross-check is provided in the sources. [24]
-- **Original 15 roles:** annual USD figures are mechanically halved from the original comparison; the hour ranges are revised planning assumptions where roles are usually part-time or episodic. The original minimum hourly benchmark is also halved *separately*; it should **not** be inferred from the annual ranges.
-- **Additional 25 roles:** indicative annual budgets are newly proposed low-cost scenarios; they are **not** 50%-reduced survey observations or actual Cardano rates.
-- **ADA equivalent:** `annual USD ÷ 0.2228`, rounded to the nearest whole ADA. Actual payroll, invoices, taxes, payment-provider fees, local living costs, benefits and ADA/USD movements require fresh calculations.
+- **Scenario assumptions:** Annual funding envelopes, typical time commitments and available hourly reference figures are indicative research scenarios, **not** actual Cardano earnings, audited pay data or offers. Hourly and annual figures are separate models and must not be applied simultaneously to one contract.
+- **Different payment types:** Employment, grants, governance service, SPO operations, milestones, sponsorships and bug bounties have distinct economics. Actual payments may be zero, unpredictable or subject to approval.
+- **ADA equivalent:** `USD amount ÷ 0.2228`, rounded to the nearest whole ADA. Actual payroll, invoices, taxes, payment-provider fees, local living costs, benefits and ADA/USD movements require fresh calculations.
 - **Not a hiring plan:** 40 roles does **not** imply that one organisation should hire 40 people. One person can take on several non-conflicting responsibilities; different projects need different teams.
 
-### Table A — Original 15 roles, annual figures reduced by 50%
+### A unified ecosystem remuneration and funding scenario — 40 roles
 
-| Possible role | Indicative hours/month | Annual USD after 50% cut | ADA/year at snapshot | Potential payment basis |
-|:--|--:|--:|--:|:--|
-| Constitutional Committee | 20–80 | $40,000–$75,000+ | ₳179,533–₳336,625+ | Governance service / budget approval |
-| Intersect committee member | 5–20 | $2,100–$7,500 | ₳9,425–₳33,662 | Elected service reward (actual scheme differs) |
-| Delegated Representative (DRep) | 8–80 | $3,000–$25,000+ | ₳13,465–₳112,208+ | Disclosed optional support; not a salary |
-| Cardano Ambassador | 10–50 | $900–$3,600 | ₳4,039–₳16,158 | Contribution rewards / sponsored work |
-| Catalyst community reviewer | 5–15 | $500–$2,500 | ₳2,244–₳11,221 | Eligible review-based rewards; episodic |
-| Stake Pool Operator (SPO) | 10–60 | $1,400–$30,000+ | ₳6,284–₳134,650+ | Variable pool rewards, less operating costs |
-| Core infrastructure developer | 140–180 | $55,000–$110,000+ | ₳246,858–₳493,716+ | Employment / contracted engineering |
-| Open-source maintainer | 60–160 | $24,000–$60,000 | ₳107,720–₳269,300 | Maintainer retainer / contracts / grants |
-| Developer advocate | 140–160 | $42,500–$70,000 | ₳190,754–₳314,183 | Employment / services / funded outreach |
-| Researcher | 80–160 | $45,000–$80,000 | ₳201,975–₳359,066 | Academic / milestone contracts |
-| Trainer / educator | 40–160 | $32,500–$55,000 | ₳145,871–₳246,858 | Course revenue / cohorts / contracts |
-| Marketer / promoter | 60–160 | $22,500–$47,500 | ₳100,987–₳213,196 | Retainer / customer-funded campaigns |
-| Community builder | 60–120 | $12,000–$30,000 | ₳53,860–₳134,650 | Hubs / memberships / project contracts |
-| Events organiser | 20–120 | $8,000–$24,000+ | ₳35,907–₳107,720+ | Per-event income / sponsorships |
-| Bug bounty hunter | 0–160 | $250–$125,000+ | ₳1,122–₳561,041+ | Only accepted verified vulnerabilities |
+| Possible ecosystem role | Hours/month | Possible USD/year | ADA/year at reference rate | Hourly reference USD / ADA | Potential funding or payment basis |
+|:--|--:|--:|--:|--:|:--|
+| Bug bounty hunter | 0–160 | $250–$125,000+ | ₳1,122–₳561,041+ | $50 / ₳224 | Only accepted verified vulnerabilities |
+| Cardano Ambassador | 10–50 | $900–$3,600 | ₳4,039–₳16,158 | $5 / ₳22 | Contribution rewards / sponsored work |
+| Catalyst community reviewer | 5–15 | $500–$2,500 | ₳2,244–₳11,221 | $17.50 / ₳79 | Eligible review-based rewards; episodic |
+| Catalyst milestone reviewer | 5–30 | Fund-specific | Not fixed | — | Fund-specific work units; no flat annual quote |
+| Catalyst project delivery lead | 40–160 | $10,000–$40,000 | ₳44,883–₳179,533 | — | Project contract / milestone grant |
+| CIP editor / standards contributor | 10–40 | $2,000–$12,000 | ₳8,977–₳53,860 | — | Documented standards work / grants |
+| Community builder | 60–120 | $12,000–$30,000 | ₳53,860–₳134,650 | $12.50 / ₳56 | Hubs / memberships / project contracts |
+| Community moderator / customer support | 40–100 | $4,500–$18,000 | ₳20,197–₳80,790 | — | Service subscription / staffing |
+| Constitutional Committee | 20–80 | $40,000–$75,000+ | ₳179,533–₳336,625+ | $42.50 / ₳191 | Governance service / budget approval |
+| Core infrastructure developer | 140–180 | $55,000–$110,000+ | ₳246,858–₳493,716+ | $40 / ₳180 | Employment / contracted engineering |
+| Cross-chain / bridge engineer | 100–160 | $35,000–$85,000 | ₳157,092–₳381,508 | — | Engineering contract + audit budget |
+| Delegated Representative (DRep) | 8–80 | $3,000–$25,000+ | ₳13,465–₳112,208+ | $22.50 / ₳101 | Disclosed optional support; not a salary |
+| Developer advocate | 140–160 | $42,500–$70,000 | ₳190,754–₳314,183 | $30 / ₳135 | Employment / services / funded outreach |
+| Events organiser | 20–120 | $8,000–$24,000+ | ₳35,907–₳107,720+ | $22.50 / ₳101 | Per-event income / sponsorships |
+| Full-stack dApp engineer | 100–160 | $25,000–$65,000 | ₳112,208–₳291,741 | — | Product / service contract |
+| Hydra / Layer-2 engineer | 80–160 | $35,000–$80,000 | ₳157,092–₳359,066 | — | Engineering contract / grant |
+| Intersect committee member | 5–20 | $2,100–$7,500 | ₳9,425–₳33,662 | $32.50 / ₳146 | Elected service reward (actual scheme differs) |
+| Legal / regulatory adviser | 20–100 | $12,000–$40,000 | ₳53,860–₳179,533 | — | Jurisdiction-specific professional advice |
+| Marketer / promoter | 60–160 | $22,500–$47,500 | ₳100,987–₳213,196 | $20 / ₳90 | Retainer / customer-funded campaigns |
+| Multimedia / educational content creator | 40–120 | $6,000–$28,000 | ₳26,930–₳125,673 | — | Course sales / licensing / commissions |
+| Node DevOps / SRE | 80–160 | $28,000–$70,000 | ₳125,673–₳314,183 | — | SLA / infrastructure contract |
+| On-chain indexer / data engineer | 80–160 | $25,000–$70,000 | ₳112,208–₳314,183 | — | API subscription / data service |
+| Open-source maintainer | 60–160 | $24,000–$60,000 | ₳107,720–₳269,300 | $32.50 / ₳146 | Maintainer retainer / contracts / grants |
+| Oracle / DeFi integration engineer | 80–160 | $30,000–$70,000 | ₳134,650–₳314,183 | — | Integration and monitoring contracts |
+| Partnerships / business development lead | 60–160 | $18,000–$50,000 | ₳80,790–₳224,417 | — | Salary / disclosed legitimate commissions |
+| Plutus / Aiken smart-contract engineer | 80–160 | $30,000–$85,000 | ₳134,650–₳381,508 | — | Product contract / engineering salary |
+| QA / test-automation engineer | 60–160 | $15,000–$45,000 | ₳67,325–₳201,975 | — | Engineering contract / salary |
+| Researcher | 80–160 | $45,000–$80,000 | ₳201,975–₳359,066 | $37.50 / ₳168 | Academic / milestone contracts |
+| RWA / NFT tokenisation engineer | 80–160 | $24,000–$65,000 | ₳107,720–₳291,741 | — | Implementation / lifecycle support |
+| Security operations analyst | 40–120 | $18,000–$55,000 | ₳80,790–₳246,858 | — | Security subscription / SOC contract |
+| Smart-contract auditor / formal-methods specialist | 40–120 | $25,000–$85,000 | ₳112,208–₳381,508 | — | Independent audit / assessment fee |
+| Stake Pool Operator (SPO) | 10–60 | $1,400–$30,000+ | ₳6,284–₳134,650+ | $15 / ₳67 | Variable pool rewards, less operating costs |
+| Technical writer / documentation specialist | 40–100 | $10,000–$32,000 | ₳44,883–₳143,627 | — | Documentation contracts / retainers |
+| Tokenomics / protocol economist | 40–120 | $18,000–$55,000 | ₳80,790–₳246,858 | — | Model review / research services |
+| Trainer / educator | 40–160 | $32,500–$55,000 | ₳145,871–₳246,858 | $37.50 / ₳168 | Course revenue / cohorts / contracts |
+| Translator / localisation specialist | 10–60 | $1,500–$9,000 | ₳6,732–₳40,395 | — | Paid deliverables / campaign budget |
+| Treasury / governance analyst | 20–60 | $3,000–$14,000 | ₳13,465–₳62,837 | — | Analysis / commissioned research |
+| Treasury / grants operations specialist | 40–120 | $12,000–$35,000 | ₳53,860–₳157,092 | — | Reporting / administrative contract |
+| UX / UI designer | 60–140 | $18,000–$50,000 | ₳80,790–₳224,417 | — | Design contract / salary |
+| Wallet / SDK engineer | 100–160 | $30,000–$70,000 | ₳134,650–₳314,183 | — | Customer product / maintenance contract |
 
-**How to read Table A:** It preserves the requested **50% discount** for comparison, **not** a recommended wage. The governance, reviewer, SPO and bounty rows are especially unsuitable as guaranteed annual pay estimates: their actual payment rights, work volume or realised rewards are fundamentally different. The `+` sign indicates that the old comparison had an open upper end—not that higher earnings are likely or assured.
+**Reading the table:** These are **illustrative funding and remuneration scenarios**, not official salaries, verified job vacancies, contractual minimums or entitlements. The annual ranges are possible budget envelopes, **not evidence of actual earnings**. The `+` symbol marks an open-ended scenario, not a likely outcome. Governance service, community review, pool operation and bug bounties are often variable or episodic; their annual equivalents should not be interpreted as regular pay.
 
-### Table B — Reduced hourly reference figures from the original comparison
+**Hours/month:** An estimated period of activity rather than a guaranteed workload. Some events, reviews, security audits and incident responses occur in concentrated bursts.
 
-| Role | Original minimum USD/hour, cut 50% | ADA/hour at snapshot |
-|:--|--:|--:|
-| Constitutional Committee | $42.50 | ₳191 |
-| Intersect committee member | $32.50 | ₳146 |
-| Delegated Representative (DRep) | $22.50 | ₳101 |
-| Cardano Ambassador | $5 | ₳22 |
-| Catalyst community reviewer | $17.50 | ₳79 |
-| Stake Pool Operator (SPO) | $15 | ₳67 |
-| Core infrastructure developer | $40 | ₳180 |
-| Open-source maintainer | $32.50 | ₳146 |
-| Developer advocate | $30 | ₳135 |
-| Researcher | $37.50 | ₳168 |
-| Trainer / educator | $37.50 | ₳168 |
-| Marketer / promoter | $20 | ₳90 |
-| Community builder | $12.50 | ₳56 |
-| Events organiser | $22.50 | ₳101 |
-| Bug bounty hunter | $50 | ₳224 |
+**Annual USD scenarios:** Illustrative model budgets for discussion; no salary survey is being claimed. Funding should always be explicitly approved or earned before an organisation promises it.
 
-**Hourly consistency warning:** The annual ranges, workload ranges and hourly reference figures come from different assumptions and **do not necessarily reconcile**. For a real engagement, choose either (a) a stated hourly rate multiplied by contracted hours, or (b) a fixed price for measurable deliverables. Do not use both inconsistently. Minimum-wage, labour and tax laws may make some illustrative rates inappropriate in particular jurisdictions.
+**Hourly reference USD / ADA:** An independent planning benchmark where shown. `—` means no uniform hourly benchmark has been set; scope, qualifications, jurisdiction, deliverables and terms must be negotiated. **Do not assume that hourly references multiplied by monthly hours reconcile with the annual budget ranges.** For a live engagement, use either a defensible hourly contract with agreed hours or an accepted fixed-price deliverable schedule. Comply with local labour, tax and minimum-pay requirements.
 
-### Table C — 25 additional roles that Cardano projects may need
-
-| Additional role | Indicative hours/month | Possible annual USD budget | ADA/year at snapshot | Possible funding basis |
-|:--|--:|--:|--:|:--|
-| Treasury / governance analyst | 20–60 | $3,000–$14,000 | ₳13,465–₳62,837 | Analysis / commissioned research |
-| CIP editor / standards contributor | 10–40 | $2,000–$12,000 | ₳8,977–₳53,860 | Documented standards work / grants |
-| Catalyst milestone reviewer | 5–30 | Fund-specific | Not fixed | Fund-specific work units; no flat annual quote |
-| Catalyst project delivery lead | 40–160 | $10,000–$40,000 | ₳44,883–₳179,533 | Project contract / milestone grant |
-| Plutus / Aiken smart-contract engineer | 80–160 | $30,000–$85,000 | ₳134,650–₳381,508 | Product contract / engineering salary |
-| Smart-contract auditor / formal-methods specialist | 40–120 | $25,000–$85,000 | ₳112,208–₳381,508 | Independent audit / assessment fee |
-| Wallet / SDK engineer | 100–160 | $30,000–$70,000 | ₳134,650–₳314,183 | Customer product / maintenance contract |
-| Full-stack dApp engineer | 100–160 | $25,000–$65,000 | ₳112,208–₳291,741 | Product / service contract |
-| Node DevOps / SRE | 80–160 | $28,000–$70,000 | ₳125,673–₳314,183 | SLA / infrastructure contract |
-| QA / test-automation engineer | 60–160 | $15,000–$45,000 | ₳67,325–₳201,975 | Engineering contract / salary |
-| UX / UI designer | 60–140 | $18,000–$50,000 | ₳80,790–₳224,417 | Design contract / salary |
-| On-chain indexer / data engineer | 80–160 | $25,000–$70,000 | ₳112,208–₳314,183 | API subscription / data service |
-| Hydra / Layer-2 engineer | 80–160 | $35,000–$80,000 | ₳157,092–₳359,066 | Engineering contract / grant |
-| Cross-chain / bridge engineer | 100–160 | $35,000–$85,000 | ₳157,092–₳381,508 | Engineering contract + audit budget |
-| Oracle / DeFi integration engineer | 80–160 | $30,000–$70,000 | ₳134,650–₳314,183 | Integration and monitoring contracts |
-| Security operations analyst | 40–120 | $18,000–$55,000 | ₳80,790–₳246,858 | Security subscription / SOC contract |
-| Tokenomics / protocol economist | 40–120 | $18,000–$55,000 | ₳80,790–₳246,858 | Model review / research services |
-| Technical writer / documentation specialist | 40–100 | $10,000–$32,000 | ₳44,883–₳143,627 | Documentation contracts / retainers |
-| Translator / localisation specialist | 10–60 | $1,500–$9,000 | ₳6,732–₳40,395 | Paid deliverables / campaign budget |
-| Community moderator / customer support | 40–100 | $4,500–$18,000 | ₳20,197–₳80,790 | Service subscription / staffing |
-| Partnerships / business development lead | 60–160 | $18,000–$50,000 | ₳80,790–₳224,417 | Salary / disclosed legitimate commissions |
-| Treasury / grants operations specialist | 40–120 | $12,000–$35,000 | ₳53,860–₳157,092 | Reporting / administrative contract |
-| Legal / regulatory adviser | 20–100 | $12,000–$40,000 | ₳53,860–₳179,533 | Jurisdiction-specific professional advice |
-| RWA / NFT tokenisation engineer | 80–160 | $24,000–$65,000 | ₳107,720–₳291,741 | Implementation / lifecycle support |
-| Multimedia / educational content creator | 40–120 | $6,000–$28,000 | ₳26,930–₳125,673 | Course sales / licensing / commissions |
-
-**Hours note:** For events, reviews, incident response and audits, time may be concentrated into a few weeks. Annualisation can badly misrepresent available work or expected earnings. The rows are possible *roles/functions*, not independently verified job openings. Developer, Hydra, wallet, identity, infrastructure and documentation functions are supported by the Cardano developer resources and active contributor programmes. [15][18][21][22]
+**Conversion note:** `1 ADA = USD 0.2228` on 17 October 2026 at 10:30 UTC. ADA values are rounded. Future settlement must use a documented conversion rule and account for market volatility and fees. Developer, Hydra, wallet, infrastructure, education and community functions are illustrated by ecosystem programmes and public developer resources. [15][18][19][21]
 
 ## 3. Reality check: what Cardano programmes actually illustrate
 
 | Activity | Documented reference | Correct interpretation in 2026 |
 |:--|:--|:--|
 | **Constitutional Committee** | A **2025 draft governance-support budget** included **6,000 ADA per member/month** (72,000 ADA if sustained for 12 months). [11] | A **proposal example**, not evidence that every CC member is currently guaranteed that amount. The Constitution permits compensation subject to disclosure. [1] |
-| **Intersect elected committees** | Published 2026 election information describes **500 ADA/month** for elected members and an **additional 500 ADA/month** for chairs. [10] | A published service-reward arrangement, subject to eligibility, available funding and programme terms—not the Table A salary range. |
+| **Intersect elected committees** | Published 2026 election information describes **500 ADA/month** for elected members and an **additional 500 ADA/month** for chairs. [10] | A published service-reward arrangement, subject to eligibility, available funding and programme terms—not a universal salary expectation. |
 | **DReps** | CIP-0149 outlines **optional** delegation-linked reward sharing and is marked **Proposed**. [5] | There is **no universal guaranteed DRep salary**. Compensation must be disclosed and may not buy delegation or votes. [1][2] |
 | **Project Catalyst reviewers** | Legacy Fund15 documentation sets up to **12 ADA/valid allocated LV0 review**, **25 ADA/allocated LV1 review**, and up to **2.5 ADA/LV2 flag check**, with eligibility criteria. [13][14] | These are **documentation for the originally planned Fund15 format**, **not an active 2026 pay offer**. Fund15 and Fund16 did not proceed in their originally planned form. [6][7] |
 | **Project Catalyst project funding** | Stewardship shifted in 2026; a **2 million ADA pilot** was announced for August 2026. [6][8] | Pilot selection and scope differ from traditional public-vote rounds. Grants are conditional and usually milestone-oriented, not open-ended payroll. |
@@ -123,7 +102,7 @@ In particular, a funding pathway is not an entitlement to treasury money. Approv
 
 Funding should be matched to the kind of value provided. Revenue that customers voluntarily pay for useful products can be repeatable; grants, donations, token incentives, market speculation and prize awards are usually too uncertain to support permanent staffing alone.
 
-### Table D — A diversified funding menu
+### Diversified funding menu — 20 possible avenues
 
 | Avenue | Typical beneficiaries / work funded | How it can sustain contributors | Main dependency or risk |
 |:--|:--|:--|:--|
@@ -297,11 +276,13 @@ The opportunity is to welcome newcomers with practical routes into meaningful wo
 
 **Invitation to the community:** Which roles are under-represented? Which compensation examples are out of date? Which funding avenues have delivered measurable results? Which recommendations need stronger evidence or legal qualification? Constructive corrections, first-hand documented examples and source-backed updates are welcome.
 
+---
+
 ## Research integrity, corrections and reuse
 
-**AI research disclosure:** This discussion report was researched, cross-checked, structured, calculated and drafted **with the assistance of artificial intelligence**, using publicly available Cardano, Intersect, Catalyst and developer materials. AI can make mistakes; published sources can be revised; and the remuneration figures in Tables A–C are **author-generated illustrations**, not official statistics. Readers are encouraged to check the original links, provide corrections and contribute updated evidence. The author does not claim endorsement by Cardano, Intersect, the Cardano Foundation, Project Catalyst or any referenced organisation.
+**AI research disclosure:** This discussion report was researched, cross-checked, structured, calculated and drafted **with the assistance of artificial intelligence**, using publicly available Cardano, Intersect, Catalyst and developer materials. AI can make mistakes; published sources can be revised; and the remuneration figures in the **integrated 40-role table are illustrative planning scenarios**, not official statistics. Readers are encouraged to check the original links, provide corrections and contribute updated evidence. The author does not claim endorsement by Cardano, Intersect, the Cardano Foundation, Project Catalyst or any referenced organisation.
 
-**Sources checked:** 17 October 2026, except where sources clearly document earlier proposals or historic programmes. **Corrections welcome** through article responses/comments. Please specify the line, a verifiable source and the proposed correction.
+**Research snapshot:** October 2026, except where sources clearly document earlier proposals or historic programmes. **Corrections welcome** through article responses/comments. Please specify the line, a verifiable source and the proposed correction.
 
 ## Sources and further reading
 
