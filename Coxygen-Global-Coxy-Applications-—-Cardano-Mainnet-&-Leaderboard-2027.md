@@ -1,6 +1,9 @@
 ## Technical Specification and Strategic Implementation Roadmap 2027
 
-**Document ID:** COXY-CARDANO-2027-SPEC  
+<img alt="image" src="https://github.com/user-attachments/assets/f47c541b-99e2-46fd-a6ce-54ade650dc5a" />
+
+
+**Document ID:** COXY-CARDANO-2027-LEADERBOARD SPEC AND ROADMAP  
 **Version:** 1.0 — Proposed baseline  
 **Prepared:** 26 November 2026  
 **Planning period:** 1 January–31 December 2027  
@@ -40,6 +43,9 @@
 🎯 **Strategic outcome**
 
 By the end of 2027, the Coxy ecosystem should aim to operate a portfolio of independently useful, secure Cardano Mainnet applications, each with an appropriate public listing or protocol entry and independently verifiable transaction attribution wherever the official leaderboard supports it.
+
+<img alt="image" src="https://github.com/user-attachments/assets/582f0bd4-3692-437d-b3b0-ebbdbe2db51c" />
+
 
 The programme has four connected workstreams:
 
@@ -140,6 +146,9 @@ Route F is a presentation option, not a way to create tracking by itself. Route 
 7. Do not treat directory eligibility, registry inclusion, or PR submission as a guarantee of leaderboard ranking.
 
 ## 4. Application portfolio and registration strategy
+
+<img alt="image" src="https://github.com/user-attachments/assets/1628e173-ee24-4fe8-a07f-ee081a993fec" />
+
 
 🗂️ **Fourteen candidate applications**
 
