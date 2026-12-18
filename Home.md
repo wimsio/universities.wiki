@@ -1,6 +1,8 @@
-## Onboard Tertiary IT Students targeting 16 universities Globally : 1300148 [Cardano Catalyst](https://projectcatalyst.io/)
+## Essential Links
 
-[Home-French](https://github.com/wimsio/universities/wiki/Home-French)
+- Plinth/Plutus Development Tools and Templates updated to GHC v9.6.7 - 18-12-2026 : [Plutus Nix](https://github.com/wimsio/plutus-nix/tree/main)
+- Onboard Tertiary IT Students targeting 16 universities Globally : 1300148 [Cardano Catalyst](https://projectcatalyst.io/)
+- French Community [Home-French](https://github.com/wimsio/universities/wiki/Home-French)
 
 ![image](https://github.com/user-attachments/assets/89baab6f-2167-45ce-8179-765e77b896f5)
 
